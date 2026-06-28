@@ -1,0 +1,1001 @@
+respondent_id,segment,age,gender,occupation,nationality,area_in_dubai,preferred_cuisine,dietary_preference,preferred_meal_time,preferred_plan,preferred_payment,discovery_channel,monthly_food_budget_aed,meals_per_week,price_sensitivity,willingness_to_subscribe,health_importance,convenience_importance,current_satisfaction,likelihood_to_recommend,variety_importance,delivery_time_importance,engagement_score,churn_risk_score
+R0001,ConveniencePro,32,Male,Working Professional,Pakistani,Media City,Arabic,Non-Veg,Both,Daily,Card,Google Search,452,11,2,4,4,5,1,4,4,5,4.2,1.7
+R0002,Student_Budget,27,Female,Student,Indian,Sharjah,Indian,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,235,8,4,4,3,4,1,4,4,3,3.85,2.0
+R0003,Occasional,39,Male,Working Professional,Pakistani,Other,Other,Non-Veg,Dinner,Daily,Card,Word of Mouth,601,5,5,2,3,2,5,1,5,3,2.2,4.65
+R0004,ConveniencePro,27,Male,Freelancer,Indian,Sheikh Zayed Rd,Continental,Veg,Dinner,Weekly,Card,Google Search,504,8,2,4,3,5,2,4,3,4,3.95,2.0
+R0005,Student_Budget,20,Male,Student,Other,Sharjah,Sri Lankan,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,350,10,5,5,3,5,2,3,3,5,4.0,2.3
+R0006,HealthPro,30,Male,Student,Indian,JLT,Salads/Bowls,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,551,12,3,4,5,4,3,5,5,4,4.5,2.25
+R0007,Occasional,32,Male,Working Professional,Other,Deira,Other,Non-Veg,Dinner,Daily,Cash,Word of Mouth,185,3,4,2,3,2,4,4,2,3,2.65,3.6
+R0008,HealthPro,30,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Vegan,Both,Monthly,Digital Wallet,Word of Mouth,398,14,4,2,5,3,3,4,4,4,3.35,3.3
+R0009,ConveniencePro,34,Female,Freelancer,Bangladeshi,Sheikh Zayed Rd,Indian,Veg,Lunch,Daily,Cash,Instagram,555,10,3,4,3,5,3,3,3,5,3.7,2.65
+R0010,Student_Budget,25,Male,Part-time Worker,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,273,11,5,4,4,3,2,3,4,5,3.55,2.65
+R0011,HealthPro,35,Male,Working Professional,Bangladeshi,Business Bay,Mediterranean,Non-Veg,Lunch,Daily,Card,Word of Mouth,666,9,3,4,5,4,1,3,5,5,4.0,2.05
+R0012,Occasional,35,Male,Student,Indian,Deira,Arabic,Non-Veg,Dinner,Daily,Digital Wallet,Instagram,454,5,4,5,4,2,4,2,5,2,3.5,2.95
+R0013,Student_Budget,25,Male,Student,Indian,Academic City,Pakistani,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,348,10,5,5,2,3,1,4,4,3,3.8,1.8
+R0014,Occasional,34,Female,Working Professional,Bangladeshi,Al Nahda,Indian,Veg,Both,Monthly,Digital Wallet,Other,246,2,4,3,3,5,3,4,3,2,3.65,2.95
+R0015,HealthPro,37,Male,Working Professional,Sri Lankan,Business Bay,Indian,Non-Veg,Dinner,Monthly,Card,LinkedIn,591,11,2,5,5,4,2,4,5,3,4.55,1.65
+R0016,Occasional,37,Female,Student,Pakistani,Al Nahda,Mixed,Non-Veg,Dinner,Daily,Card,Word of Mouth,234,3,3,4,3,2,3,3,3,4,3.1,2.65
+R0017,Student_Budget,21,Male,Part-time Worker,Indian,Academic City,Indian,Vegan,Lunch,Weekly,Digital Wallet,Instagram,408,7,5,4,3,3,3,5,3,3,3.8,2.55
+R0018,HealthPro,35,Male,Working Professional,Pakistani,Marina,Salads/Bowls,Vegan,Both,Monthly,Card,Word of Mouth,740,14,4,4,5,5,3,3,5,4,4.2,2.8
+R0019,ConveniencePro,26,Female,Entrepreneur,Filipino,Media City,Mixed,Non-Veg,Dinner,Daily,Cash,Google Search,688,12,2,3,3,5,2,5,1,4,3.7,2.15
+R0020,Student_Budget,25,Male,Student,Sri Lankan,Academic City,Pakistani,Veg,Lunch,Weekly,Card,Instagram,323,12,5,3,3,4,2,5,4,4,3.8,2.6
+R0021,Student_Budget,26,Female,Student,Bangladeshi,Deira,Indian,Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,410,8,5,5,3,4,2,4,3,4,4.05,2.1
+R0022,Occasional,32,Prefer not to say,Working Professional,Pakistani,Deira,Mixed,Veg,Lunch,Daily,Digital Wallet,Word of Mouth,528,4,3,3,4,3,4,4,1,2,3.2,3.1
+R0023,Student_Budget,22,Male,Student,Arab (UAE/GCC),Academic City,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,637,10,5,4,3,4,2,4,2,3,3.65,2.45
+R0024,ConveniencePro,26,Female,Working Professional,Arab (UAE/GCC),DIFC,Mixed,Non-Veg,Dinner,Daily,Digital Wallet,Word of Mouth,708,8,3,4,3,5,3,5,3,4,4.2,2.25
+R0025,HealthPro,39,Male,Working Professional,Filipino,Business Bay,Salads/Bowls,Vegan,Dinner,Monthly,Digital Wallet,Word of Mouth,522,9,3,5,5,4,2,4,3,4,4.35,1.8
+R0026,Student_Budget,24,Male,Part-time Worker,Pakistani,Academic City,Pakistani,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,363,11,5,4,2,3,2,4,4,2,3.5,2.45
+R0027,Student_Budget,42,Male,Student,Filipino,Academic City,Sri Lankan,Non-Veg,Lunch,Weekly,Card,Other,288,14,3,5,3,4,1,4,4,5,4.15,1.5
+R0028,ConveniencePro,30,Prefer not to say,Working Professional,Bangladeshi,DIFC,Mixed,Veg,Both,Daily,Card,Google Search,536,7,3,4,3,5,1,3,3,4,3.7,2.05
+R0029,HealthPro,31,Female,Working Professional,Arab (UAE/GCC),Business Bay,Mediterranean,Vegan,Dinner,Weekly,Card,Other,640,11,2,5,4,4,2,5,4,4,4.55,1.45
+R0030,Student_Budget,23,Male,Student,Sri Lankan,Academic City,Indian,Vegan,Lunch,Weekly,Cash,Other,358,8,4,3,4,3,2,5,5,3,3.85,2.45
+R0031,Student_Budget,24,Female,Part-time Worker,Arab (UAE/GCC),Deira,Pakistani,Veg,Lunch,Monthly,Cash,WhatsApp Group,315,12,4,5,2,3,2,4,5,4,3.9,1.95
+R0032,Occasional,38,Male,Freelancer,Pakistani,Karama,Mixed,Non-Veg,Both,Daily,Card,Other,552,5,4,2,1,3,3,3,5,3,2.6,3.5
+R0033,HealthPro,36,Female,Working Professional,Pakistani,JLT,Salads/Bowls,Vegan,Lunch,Weekly,Card,Word of Mouth,1031,13,3,5,4,3,5,4,5,3,4.2,2.7
+R0034,Student_Budget,20,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Daily,Card,WhatsApp Group,380,7,5,4,1,4,2,3,4,3,3.3,2.65
+R0035,ConveniencePro,24,Male,Working Professional,Indian,Media City,Continental,Veg,Lunch,Monthly,Digital Wallet,Google Search,630,10,3,2,3,5,2,4,4,4,3.45,2.85
+R0036,HealthPro,32,Male,Working Professional,Pakistani,Business Bay,Mediterranean,Non-Veg,Dinner,Weekly,Digital Wallet,Instagram,693,12,3,5,4,5,4,5,4,4,4.75,2.2
+R0037,Occasional,28,Female,Working Professional,Sri Lankan,Al Nahda,Mixed,Non-Veg,Both,Weekly,Digital Wallet,Other,523,2,5,2,1,4,4,2,2,2,2.25,4.15
+R0038,HealthPro,33,Female,Freelancer,Bangladeshi,Downtown Dubai,Keto,Vegan,Both,Monthly,Digital Wallet,Word of Mouth,725,9,3,5,4,5,3,4,4,4,4.5,2.1
+R0039,ConveniencePro,31,Female,Entrepreneur,Arab (UAE/GCC),Sheikh Zayed Rd,Indian,Non-Veg,Dinner,Weekly,Digital Wallet,Instagram,608,7,3,3,4,5,3,4,3,5,3.8,2.8
+R0040,ConveniencePro,27,Male,Working Professional,Indian,DIFC,Indian,Veg,Lunch,Monthly,Card,Other,358,8,2,4,3,5,2,4,3,5,3.95,2.0
+R0041,Occasional,28,Female,Other,Bangladeshi,Al Nahda,Arabic,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,255,5,4,2,2,3,4,5,4,3,3.15,3.4
+R0042,Student_Budget,23,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,348,8,5,4,3,4,2,4,4,3,3.85,2.45
+R0043,HealthPro,25,Prefer not to say,Working Professional,Arab (UAE/GCC),Business Bay,Mediterranean,Keto,Both,Weekly,Card,LinkedIn,605,13,3,4,4,4,2,4,5,3,4.1,2.15
+R0044,ConveniencePro,29,Male,Working Professional,Indian,DIFC,Indian,Vegan,Lunch,Weekly,Card,Word of Mouth,496,9,3,4,4,5,2,5,3,5,4.35,1.95
+R0045,ConveniencePro,27,Male,Working Professional,Sri Lankan,JVC,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Google Search,516,4,3,4,3,5,2,4,3,4,3.95,2.15
+R0046,Occasional,46,Male,Working Professional,Pakistani,Karama,Arabic,Non-Veg,Lunch,Weekly,Card,Other,590,1,2,3,3,4,2,3,3,4,3.2,2.55
+R0047,ConveniencePro,23,Male,Freelancer,Pakistani,DIFC,Continental,Non-Veg,Lunch,Monthly,Card,Instagram,498,12,3,4,4,5,2,4,3,5,4.1,2.15
+R0048,Student_Budget,23,Female,Student,Bangladeshi,Sharjah,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,322,12,3,3,3,3,3,5,3,4,3.5,2.6
+R0049,Occasional,42,Female,Freelancer,Sri Lankan,Al Nahda,Mixed,Non-Veg,Dinner,Daily,Cash,Instagram,484,4,5,1,3,5,4,4,1,3,2.85,4.1
+R0050,ConveniencePro,29,Male,Working Professional,Arab (UAE/GCC),JVC,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,539,7,4,4,4,4,1,4,4,5,4.0,2.0
+R0051,ConveniencePro,24,Male,Working Professional,Indian,DIFC,Mixed,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,701,8,3,3,4,5,3,4,4,4,3.9,2.8
+R0052,Student_Budget,24,Female,Student,Indian,Deira,Sri Lankan,Non-Veg,Lunch,Weekly,Card,WhatsApp Group,362,12,4,4,2,4,2,3,3,4,3.35,2.5
+R0053,HealthPro,35,Female,Freelancer,Arab (UAE/GCC),Downtown Dubai,Mediterranean,Vegan,Lunch,Weekly,Card,Other,569,9,3,5,5,4,1,5,5,4,4.8,1.3
+R0054,HealthPro,29,Male,Working Professional,Indian,Downtown Dubai,Mediterranean,Non-Veg,Both,Monthly,Card,Instagram,759,13,3,5,5,4,3,4,4,3,4.45,2.1
+R0055,ConveniencePro,30,Prefer not to say,Working Professional,Indian,Sheikh Zayed Rd,Mixed,Vegan,Dinner,Weekly,Digital Wallet,Google Search,568,6,1,4,1,5,2,4,3,4,3.65,1.85
+R0056,Student_Budget,20,Female,Part-time Worker,Indian,Academic City,Indian,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,335,11,4,5,4,3,3,4,4,4,4.1,2.25
+R0057,Student_Budget,27,Male,Student,Indian,Academic City,Pakistani,Vegan,Lunch,Weekly,Cash,Word of Mouth,340,10,4,4,3,4,2,4,2,3,3.65,2.3
+R0058,ConveniencePro,20,Female,Working Professional,Indian,Sheikh Zayed Rd,Arabic,Veg,Lunch,Daily,Digital Wallet,Word of Mouth,1440,9,5,1,3,4,1,5,4,5,3.2,3.0
+R0059,Student_Budget,31,Female,Student,Arab (UAE/GCC),Academic City,Indian,Veg,Dinner,Daily,Card,Instagram,419,8,4,4,3,4,2,4,2,5,3.65,2.3
+R0060,HealthPro,30,Female,Working Professional,Arab (UAE/GCC),Business Bay,Indian,Veg,Both,Monthly,Card,Instagram,515,13,3,5,4,4,1,4,5,5,4.4,1.5
+R0061,Student_Budget,32,Female,Student,Filipino,Academic City,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,335,7,4,4,4,3,3,4,3,2,3.7,2.6
+R0062,HealthPro,35,Male,Working Professional,Indian,JLT,Indian,Non-Veg,Lunch,Weekly,Card,Word of Mouth,620,15,2,5,5,4,1,5,5,4,4.8,1.15
+R0063,Student_Budget,18,Male,Part-time Worker,Indian,Sharjah,Indian,Non-Veg,Dinner,Monthly,Card,Word of Mouth,297,11,5,4,1,4,3,4,4,3,3.55,2.75
+R0064,Student_Budget,26,Male,Student,Bangladeshi,Deira,Sri Lankan,Non-Veg,Dinner,Weekly,Cash,Instagram,260,3,5,4,4,3,3,4,4,5,3.8,2.75
+R0065,Student_Budget,20,Male,Part-time Worker,Filipino,Al Quoz,Indian,Veg,Lunch,Monthly,Card,Instagram,375,11,4,4,5,3,2,5,3,4,4.1,2.1
+R0066,Student_Budget,18,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,739,12,5,4,4,4,1,4,4,4,4.0,2.15
+R0067,Student_Budget,24,Male,Student,Indian,Academic City,Mixed,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,299,12,5,4,4,3,2,4,4,3,3.8,2.45
+R0068,Occasional,35,Male,Other,Indian,Al Nahda,Other,Vegan,Lunch,Weekly,Card,Other,571,1,1,5,4,4,4,5,3,4,4.45,1.9
+R0069,ConveniencePro,29,Female,Entrepreneur,Pakistani,Sheikh Zayed Rd,Continental,Veg,Lunch,Daily,Digital Wallet,Instagram,428,9,3,5,4,5,2,4,3,4,4.4,1.8
+R0070,Student_Budget,19,Male,Student,Pakistani,Academic City,Mixed,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,279,9,5,3,3,2,2,4,4,3,3.15,2.8
+R0071,HealthPro,34,Female,Working Professional,Indian,JLT,Mediterranean,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,639,11,2,4,5,3,2,4,3,4,3.85,2.0
+R0072,Student_Budget,19,Male,Student,Pakistani,Al Quoz,Sri Lankan,Veg,Lunch,Daily,Card,Instagram,250,10,4,5,2,4,2,3,5,4,3.85,2.15
+R0073,Student_Budget,18,Male,Student,Indian,Academic City,Pakistani,Non-Veg,Dinner,Monthly,Cash,WhatsApp Group,338,8,5,5,3,4,2,4,4,3,4.15,2.1
+R0074,HealthPro,31,Male,Working Professional,Indian,Business Bay,Salads/Bowls,Vegan,Lunch,Monthly,Card,Other,836,14,3,4,5,5,2,5,4,5,4.6,1.95
+R0075,HealthPro,29,Female,Working Professional,Indian,JLT,Salads/Bowls,Veg,Lunch,Weekly,Digital Wallet,Instagram,570,10,2,4,5,4,4,5,4,5,4.4,2.4
+R0076,Student_Budget,18,Male,Student,Arab (UAE/GCC),Academic City,Indian,Veg,Lunch,Monthly,Card,Word of Mouth,60,12,4,3,2,5,3,4,5,3,3.7,2.95
+R0077,Student_Budget,20,Female,Student,Arab (UAE/GCC),Al Quoz,Indian,Non-Veg,Lunch,Weekly,Card,Word of Mouth,393,9,4,3,5,4,2,4,3,3,3.75,2.65
+R0078,HealthPro,29,Female,Student,Arab (UAE/GCC),JLT,Salads/Bowls,Non-Veg,Lunch,Weekly,Card,Word of Mouth,754,15,3,5,5,4,2,5,3,2,4.6,1.6
+R0079,Student_Budget,21,Male,Student,Indian,Deira,Indian,Non-Veg,Lunch,Weekly,Card,Word of Mouth,382,12,4,5,4,3,2,5,4,3,4.35,1.75
+R0080,HealthPro,34,Male,Freelancer,Other,JLT,Salads/Bowls,Veg,Lunch,Weekly,Digital Wallet,Instagram,542,13,4,5,5,4,2,4,4,4,4.45,1.95
+R0081,Occasional,39,Male,Other,Other,Deira,Indian,Non-Veg,Dinner,Daily,Cash,Other,365,3,4,3,3,2,4,3,5,4,3.0,3.45
+R0082,Student_Budget,24,Female,Student,Sri Lankan,Deira,Indian,Vegan,Dinner,Weekly,Card,Word of Mouth,365,9,5,4,3,4,2,4,5,4,3.95,2.45
+R0083,HealthPro,34,Male,Working Professional,Other,Downtown Dubai,Salads/Bowls,Vegan,Lunch,Weekly,Card,Other,545,9,4,5,5,5,2,5,4,5,4.9,1.75
+R0084,ConveniencePro,28,Female,Working Professional,Indian,JVC,Indian,Veg,Both,Weekly,Digital Wallet,Instagram,668,10,4,5,3,5,2,4,4,4,4.35,1.95
+R0085,HealthPro,28,Prefer not to say,Freelancer,Pakistani,Marina,Mediterranean,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,785,12,3,4,4,4,1,4,4,3,4.0,1.85
+R0086,ConveniencePro,27,Female,Working Professional,Filipino,DIFC,Continental,Non-Veg,Lunch,Daily,Card,Word of Mouth,555,6,3,5,3,5,2,5,3,4,4.5,1.6
+R0087,ConveniencePro,24,Male,Working Professional,Indian,Sheikh Zayed Rd,Arabic,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,593,5,2,4,3,5,2,3,4,4,3.8,2.2
+R0088,Student_Budget,23,Female,Student,Indian,Al Quoz,Mixed,Non-Veg,Lunch,Weekly,Cash,Instagram,357,11,5,5,2,4,2,4,4,4,4.0,2.1
+R0089,Student_Budget,20,Male,Student,Indian,Deira,Indian,Veg,Lunch,Weekly,Digital Wallet,Instagram,378,11,5,3,4,4,1,3,4,4,3.45,2.7
+R0090,HealthPro,33,Male,Working Professional,Indian,JLT,Keto,Non-Veg,Both,Monthly,Card,Word of Mouth,667,13,3,4,5,4,1,5,4,3,4.4,1.65
+R0091,HealthPro,35,Male,Freelancer,Arab (UAE/GCC),Downtown Dubai,Mediterranean,Non-Veg,Both,Monthly,Card,Other,632,11,2,4,5,4,3,4,4,3,4.15,2.3
+R0092,Student_Budget,25,Female,Student,Indian,Sharjah,Indian,Veg,Dinner,Daily,Card,WhatsApp Group,376,7,4,3,2,5,2,5,2,2,3.65,2.45
+R0093,HealthPro,30,Male,Freelancer,Filipino,Marina,Salads/Bowls,Vegan,Both,Monthly,Digital Wallet,Word of Mouth,838,12,2,5,5,4,2,4,3,3,4.35,1.65
+R0094,Student_Budget,21,Male,Student,Filipino,Academic City,Sri Lankan,Non-Veg,Lunch,Monthly,Card,Other,2200,14,5,4,4,4,3,4,4,5,4.0,2.75
+R0095,Occasional,37,Female,Student,Indian,Al Nahda,Indian,Non-Veg,Dinner,Daily,Digital Wallet,Instagram,632,7,5,1,4,2,4,1,3,2,1.85,4.7
+R0096,HealthPro,32,Male,Working Professional,Pakistani,Business Bay,Indian,Veg,Lunch,Monthly,Card,Word of Mouth,401,13,4,4,4,3,3,4,4,5,3.8,2.6
+R0097,ConveniencePro,23,Male,Working Professional,Pakistani,Media City,Indian,Non-Veg,Both,Weekly,Digital Wallet,Instagram,630,7,2,3,5,5,2,4,4,5,4.05,2.35
+R0098,Occasional,39,Male,Freelancer,Arab (UAE/GCC),Karama,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,719,4,3,5,5,1,4,3,3,4,3.5,2.6
+R0099,HealthPro,38,Male,Working Professional,Arab (UAE/GCC),Downtown Dubai,Indian,Veg,Both,Weekly,Cash,Other,772,13,1,5,5,4,3,5,4,3,4.7,1.6
+R0100,Occasional,32,Male,Student,Indian,Al Nahda,Mixed,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,592,6,3,3,5,4,4,4,2,4,3.65,3.1
+R0101,HealthPro,33,Female,Working Professional,Indian,Business Bay,Indian,Veg,Dinner,Weekly,Card,Other,437,10,1,5,5,4,3,3,4,5,4.2,2.0
+R0102,HealthPro,28,Male,Freelancer,Sri Lankan,Business Bay,Mediterranean,Vegan,Lunch,Weekly,Digital Wallet,Other,739,12,3,4,4,4,4,4,4,4,4.0,2.75
+R0103,HealthPro,30,Male,Working Professional,Indian,Marina,Mediterranean,Veg,Lunch,Monthly,Card,Word of Mouth,443,13,3,4,5,4,3,4,5,4,4.25,2.45
+R0104,HealthPro,29,Female,Working Professional,Indian,JLT,Keto,Veg,Both,Monthly,Digital Wallet,Instagram,489,13,3,5,5,3,3,3,3,3,3.9,2.3
+R0105,HealthPro,30,Male,Student,Indian,Downtown Dubai,Salads/Bowls,Veg,Both,Weekly,Card,Instagram,588,10,2,5,5,3,1,4,3,4,4.15,1.35
+R0106,HealthPro,32,Male,Freelancer,Other,JLT,Keto,Veg,Dinner,Monthly,Card,LinkedIn,566,14,2,5,5,4,4,5,4,4,4.7,2.05
+R0107,ConveniencePro,24,Female,Working Professional,Indian,DIFC,Arabic,Non-Veg,Lunch,Weekly,Card,Word of Mouth,753,9,4,4,3,4,2,3,3,5,3.5,2.5
+R0108,ConveniencePro,30,Prefer not to say,Freelancer,Arab (UAE/GCC),Sheikh Zayed Rd,Indian,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,665,9,4,4,4,5,3,5,4,4,4.45,2.4
+R0109,Student_Budget,21,Male,Student,Filipino,Academic City,Mixed,Non-Veg,Dinner,Monthly,Card,Instagram,265,7,4,3,3,4,3,5,3,4,3.7,2.75
+R0110,Occasional,40,Female,Working Professional,Arab (UAE/GCC),Al Nahda,Indian,Non-Veg,Both,Weekly,Cash,Instagram,499,4,5,5,3,3,3,2,4,3,3.45,2.8
+R0111,ConveniencePro,39,Female,Working Professional,Sri Lankan,DIFC,Mixed,Veg,Lunch,Weekly,Card,Instagram,472,9,2,4,3,5,3,5,3,5,4.2,2.1
+R0112,HealthPro,31,Female,Working Professional,Bangladeshi,Downtown Dubai,Salads/Bowls,Non-Veg,Both,Daily,Card,Word of Mouth,600,14,1,4,5,4,3,5,5,4,4.5,1.95
+R0113,HealthPro,28,Male,Working Professional,Other,Business Bay,Salads/Bowls,Keto,Lunch,Weekly,Digital Wallet,Other,535,10,3,5,5,4,2,5,3,4,4.6,1.6
+R0114,HealthPro,31,Male,Student,Pakistani,Business Bay,Indian,Non-Veg,Dinner,Monthly,Digital Wallet,Other,587,12,2,5,4,4,3,5,5,4,4.65,1.75
+R0115,Student_Budget,22,Male,Student,Pakistani,Academic City,Indian,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,256,11,5,5,4,4,4,4,3,5,4.2,2.7
+R0116,Student_Budget,19,Male,Part-time Worker,Bangladeshi,Deira,Pakistani,Non-Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,436,10,5,4,4,4,3,4,5,3,4.1,2.75
+R0117,Student_Budget,25,Female,Student,Indian,Academic City,Sri Lankan,Non-Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,303,8,5,5,2,2,3,3,3,4,3.25,2.6
+R0118,ConveniencePro,27,Male,Working Professional,Pakistani,Sheikh Zayed Rd,Arabic,Non-Veg,Lunch,Monthly,Cash,Google Search,619,7,4,3,3,5,2,3,4,4,3.5,2.85
+R0119,Occasional,30,Male,Working Professional,Indian,Karama,Indian,Non-Veg,Dinner,Monthly,Card,Other,568,7,4,1,4,4,3,5,4,3,3.35,3.45
+R0120,Student_Budget,18,Male,Student,Bangladeshi,Al Quoz,Sri Lankan,Veg,Lunch,Weekly,Cash,Instagram,399,7,4,4,4,3,1,3,3,4,3.45,2.2
+R0121,Student_Budget,33,Female,Student,Pakistani,Academic City,Pakistani,Veg,Lunch,Weekly,Cash,Word of Mouth,286,10,4,4,4,3,1,4,3,4,3.7,2.0
+R0122,Student_Budget,20,Male,Part-time Worker,Bangladeshi,Academic City,Pakistani,Veg,Lunch,Monthly,Cash,WhatsApp Group,375,9,5,5,3,3,2,5,5,3,4.3,1.9
+R0123,Occasional,39,Female,Student,Other,Other,Other,Vegan,Lunch,Weekly,Card,Word of Mouth,184,8,3,2,3,2,3,2,2,2,2.15,3.55
+R0124,ConveniencePro,29,Female,Working Professional,Pakistani,JVC,Arabic,Veg,Lunch,Weekly,Card,Instagram,682,9,4,3,4,4,1,3,4,4,3.45,2.55
+R0125,ConveniencePro,28,Male,Working Professional,Sri Lankan,Media City,Indian,Non-Veg,Dinner,Daily,Card,Instagram,708,9,3,5,2,4,3,4,3,4,3.9,2.1
+R0126,Occasional,32,Male,Student,Other,Deira,Indian,Vegan,Both,Weekly,Card,Word of Mouth,660,1,4,1,2,3,4,1,3,3,1.75,4.55
+R0127,Student_Budget,21,Male,Student,Indian,Academic City,Mixed,Non-Veg,Lunch,Weekly,Card,Word of Mouth,318,12,5,5,2,4,2,5,3,3,4.15,1.9
+R0128,ConveniencePro,28,Male,Working Professional,Sri Lankan,Sheikh Zayed Rd,Indian,Veg,Lunch,Monthly,Card,Google Search,563,6,4,3,4,5,2,4,3,4,3.8,2.65
+R0129,HealthPro,35,Male,Freelancer,Filipino,Downtown Dubai,Keto,Vegan,Lunch,Monthly,Card,Word of Mouth,788,14,3,5,5,2,4,4,3,4,3.95,2.4
+R0130,Occasional,27,Female,Freelancer,Other,Al Nahda,Mixed,Veg,Dinner,Monthly,Cash,Word of Mouth,717,2,1,2,4,1,3,3,4,3,2.55,3.05
+R0131,Occasional,30,Male,Working Professional,Other,Deira,Indian,Non-Veg,Dinner,Daily,Digital Wallet,Instagram,500,4,3,1,3,4,4,3,1,5,2.4,4.0
+R0132,Student_Budget,36,Male,Student,Indian,Sharjah,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,362,12,4,5,1,2,3,3,3,4,3.1,2.45
+R0133,Student_Budget,25,Male,Student,Indian,Academic City,Indian,Vegan,Lunch,Weekly,Digital Wallet,Instagram,415,10,5,3,3,4,2,4,3,2,3.45,2.8
+R0134,Student_Budget,18,Male,Student,Filipino,Academic City,Indian,Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,296,10,5,4,2,3,3,5,4,4,3.75,2.55
+R0135,Occasional,36,Female,Working Professional,Pakistani,Al Nahda,Indian,Vegan,Dinner,Weekly,Digital Wallet,Instagram,419,3,2,4,2,3,4,3,3,3,3.15,2.8
+R0136,Occasional,45,Female,Other,Pakistani,Other,Mixed,Non-Veg,Both,Daily,Card,Word of Mouth,456,6,5,3,4,3,4,5,4,3,3.75,3.2
+R0137,HealthPro,28,Female,Student,Indian,Downtown Dubai,Mediterranean,Vegan,Both,Monthly,Card,Instagram,430,10,3,5,5,5,3,4,4,5,4.65,2.1
+R0138,ConveniencePro,29,Female,Working Professional,Indian,DIFC,Continental,Non-Veg,Both,Weekly,Card,Google Search,720,8,2,5,4,4,1,3,3,4,3.95,1.55
+R0139,Occasional,35,Prefer not to say,Working Professional,Arab (UAE/GCC),Other,Mixed,Vegan,Dinner,Monthly,Digital Wallet,Word of Mouth,233,8,2,2,3,2,3,1,3,3,2.0,3.6
+R0140,HealthPro,29,Male,Working Professional,Pakistani,Business Bay,Salads/Bowls,Vegan,Lunch,Monthly,Card,Instagram,497,14,2,4,5,4,2,5,4,4,4.4,1.8
+R0141,Student_Budget,24,Male,Student,Arab (UAE/GCC),Academic City,Mixed,Vegan,Lunch,Weekly,Card,Instagram,376,12,5,5,2,4,2,4,4,4,4.0,2.1
+R0142,Student_Budget,23,Male,Student,Filipino,Deira,Indian,Non-Veg,Dinner,Weekly,Card,Word of Mouth,279,11,4,4,4,4,1,3,4,4,3.75,2.2
+R0143,Occasional,38,Prefer not to say,Working Professional,Other,Al Nahda,Mixed,Non-Veg,Both,Daily,Cash,Instagram,234,3,3,2,3,5,3,4,3,4,3.35,3.15
+R0144,ConveniencePro,26,Female,Working Professional,Other,Media City,Arabic,Vegan,Lunch,Daily,Card,Instagram,405,4,3,3,3,5,1,5,5,5,4.1,2.0
+R0145,ConveniencePro,27,Female,Freelancer,Indian,DIFC,Mixed,Non-Veg,Dinner,Monthly,Card,Instagram,416,4,3,5,5,5,1,4,3,5,4.55,1.5
+R0146,ConveniencePro,35,Male,Working Professional,Arab (UAE/GCC),DIFC,Mixed,Non-Veg,Lunch,Monthly,Cash,Instagram,1123,6,3,2,3,2,2,4,4,5,2.85,2.85
+R0147,Occasional,39,Female,Working Professional,Other,Al Nahda,Other,Vegan,Lunch,Weekly,Cash,Word of Mouth,327,7,4,1,4,5,4,4,3,3,3.2,3.95
+R0148,Student_Budget,20,Male,Student,Arab (UAE/GCC),Academic City,Pakistani,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,404,14,4,5,3,3,3,5,3,3,4.1,2.05
+R0149,ConveniencePro,26,Female,Entrepreneur,Arab (UAE/GCC),Sheikh Zayed Rd,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,832,6,2,5,5,5,2,4,3,5,4.55,1.65
+R0150,Student_Budget,21,Female,Student,Other,Academic City,Indian,Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,799,11,5,5,5,2,2,4,4,2,4.05,2.1
+R0151,Student_Budget,22,Female,Part-time Worker,Indian,Al Quoz,Mixed,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,770,8,5,5,2,3,2,4,4,3,3.8,2.1
+R0152,Student_Budget,20,Male,Student,Filipino,Al Quoz,Pakistani,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,332,9,5,4,4,3,2,2,4,4,3.3,2.85
+R0153,HealthPro,34,Male,Student,Sri Lankan,Downtown Dubai,Indian,Keto,Lunch,Daily,Cash,Other,798,11,2,5,5,4,4,3,4,4,4.2,2.45
+R0154,Student_Budget,23,Prefer not to say,Student,Arab (UAE/GCC),Sharjah,Pakistani,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,380,10,5,4,3,4,2,4,3,5,3.75,2.45
+R0155,Student_Budget,23,Male,Student,Arab (UAE/GCC),Sharjah,Indian,Vegan,Lunch,Monthly,Cash,Other,314,7,5,5,1,3,2,4,4,5,3.65,2.1
+R0156,ConveniencePro,31,Male,Working Professional,Sri Lankan,DIFC,Arabic,Non-Veg,Both,Monthly,Cash,Instagram,622,9,4,4,2,5,3,3,3,5,3.55,2.8
+R0157,ConveniencePro,23,Female,Working Professional,Indian,Sheikh Zayed Rd,Indian,Non-Veg,Lunch,Monthly,Card,Other,405,9,2,4,4,5,3,4,5,4,4.3,2.3
+R0158,HealthPro,35,Male,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Keto,Lunch,Monthly,Digital Wallet,Word of Mouth,533,10,2,4,5,4,1,4,4,4,4.15,1.7
+R0159,HealthPro,30,Male,Working Professional,Filipino,Business Bay,Mediterranean,Veg,Dinner,Monthly,Cash,Other,669,15,2,4,5,2,4,5,4,5,4.0,2.4
+R0160,Student_Budget,38,Male,Student,Indian,Sharjah,Indian,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,301,10,4,3,2,3,2,5,4,4,3.45,2.45
+R0161,Occasional,30,Male,Student,Pakistani,Deira,Mixed,Non-Veg,Lunch,Daily,Cash,Instagram,237,5,5,2,4,2,4,3,2,3,2.55,3.95
+R0162,Student_Budget,19,Male,Student,Indian,Al Quoz,Indian,Veg,Lunch,Weekly,Card,Word of Mouth,358,11,5,4,2,3,1,5,3,5,3.65,1.95
+R0163,ConveniencePro,27,Male,Working Professional,Sri Lankan,Media City,Continental,Non-Veg,Lunch,Weekly,Digital Wallet,Other,606,8,3,4,4,4,2,4,3,4,3.9,2.15
+R0164,Occasional,22,Female,Freelancer,Other,Deira,Mixed,Non-Veg,Dinner,Daily,Card,Other,957,3,3,3,2,3,4,3,3,3,2.85,3.3
+R0165,Student_Budget,25,Female,Student,Sri Lankan,Sharjah,Sri Lankan,Veg,Lunch,Weekly,Card,Word of Mouth,419,11,4,4,4,5,3,4,4,4,4.2,2.6
+R0166,HealthPro,41,Female,Working Professional,Filipino,Business Bay,Indian,Keto,Both,Monthly,Card,Word of Mouth,828,17,2,4,5,3,2,5,4,4,4.2,1.8
+R0167,HealthPro,29,Male,Working Professional,Pakistani,Business Bay,Indian,Keto,Both,Monthly,Card,LinkedIn,731,11,3,5,5,4,3,4,4,5,4.45,2.1
+R0168,HealthPro,31,Prefer not to say,Working Professional,Arab (UAE/GCC),Business Bay,Salads/Bowls,Vegan,Lunch,Monthly,Digital Wallet,LinkedIn,645,14,2,4,5,4,2,4,5,4,4.25,2.0
+R0169,ConveniencePro,28,Female,Working Professional,Other,JVC,Continental,Non-Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,606,5,2,4,4,5,1,4,4,5,4.2,1.7
+R0170,HealthPro,36,Female,Working Professional,Indian,Downtown Dubai,Keto,Veg,Both,Weekly,Card,Word of Mouth,572,10,3,5,5,4,1,4,4,5,4.45,1.5
+R0171,Occasional,51,Male,Working Professional,Indian,Other,Indian,Veg,Dinner,Daily,Cash,Other,592,4,3,2,3,2,2,2,5,3,2.45,3.25
+R0172,ConveniencePro,27,Prefer not to say,Working Professional,Arab (UAE/GCC),JVC,Indian,Non-Veg,Both,Monthly,Digital Wallet,Other,468,7,3,4,4,5,2,5,4,4,4.45,1.95
+R0173,HealthPro,41,Prefer not to say,Freelancer,Pakistani,Marina,Salads/Bowls,Non-Veg,Both,Monthly,Digital Wallet,Instagram,466,14,3,5,5,3,2,4,3,3,4.15,1.8
+R0174,Student_Budget,22,Female,Student,Other,Academic City,Indian,Non-Veg,Lunch,Daily,Card,Word of Mouth,434,9,4,4,4,4,1,4,3,4,3.9,2.0
+R0175,Student_Budget,21,Female,Student,Indian,Academic City,Indian,Vegan,Lunch,Daily,Digital Wallet,Instagram,178,9,4,4,3,3,2,3,4,3,3.4,2.5
+R0176,Student_Budget,20,Male,Student,Arab (UAE/GCC),Deira,Sri Lankan,Veg,Lunch,Weekly,Card,Instagram,355,10,5,4,2,4,2,4,5,3,3.8,2.45
+R0177,ConveniencePro,29,Female,Working Professional,Arab (UAE/GCC),JVC,Continental,Non-Veg,Dinner,Monthly,Card,Google Search,446,5,3,4,4,5,2,3,4,4,3.95,2.35
+R0178,Student_Budget,21,Female,Student,Indian,Al Quoz,Indian,Veg,Dinner,Weekly,Cash,WhatsApp Group,332,8,4,4,2,4,3,5,4,3,3.95,2.4
+R0179,HealthPro,24,Male,Working Professional,Filipino,Marina,Salads/Bowls,Non-Veg,Lunch,Daily,Digital Wallet,Word of Mouth,564,11,3,4,4,3,2,3,4,4,3.55,2.35
+R0180,HealthPro,21,Female,Freelancer,Arab (UAE/GCC),Marina,Keto,Veg,Lunch,Monthly,Digital Wallet,Instagram,760,8,2,5,5,3,4,3,5,4,4.1,2.45
+R0181,Student_Budget,23,Female,Student,Indian,Deira,Pakistani,Veg,Lunch,Weekly,Cash,Other,382,12,4,4,3,2,2,4,3,2,3.35,2.3
+R0182,Student_Budget,22,Female,Student,Arab (UAE/GCC),Academic City,Indian,Non-Veg,Dinner,Weekly,Digital Wallet,WhatsApp Group,329,9,5,4,1,4,3,5,4,4,3.8,2.55
+R0183,HealthPro,27,Male,Working Professional,Arab (UAE/GCC),Downtown Dubai,Salads/Bowls,Veg,Dinner,Monthly,Card,Word of Mouth,644,13,2,4,5,5,2,5,4,4,4.6,1.8
+R0184,HealthPro,31,Female,Working Professional,Indian,Downtown Dubai,Keto,Keto,Lunch,Weekly,Digital Wallet,LinkedIn,722,9,4,5,5,4,3,4,3,4,4.35,2.25
+R0185,HealthPro,28,Male,Working Professional,Indian,Downtown Dubai,Mediterranean,Vegan,Both,Monthly,Card,Word of Mouth,629,12,2,5,5,4,2,5,4,5,4.7,1.45
+R0186,ConveniencePro,30,Female,Working Professional,Pakistani,Sheikh Zayed Rd,Mixed,Non-Veg,Lunch,Monthly,Card,Instagram,1037,10,2,5,2,5,3,5,4,5,4.45,1.75
+R0187,HealthPro,35,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Keto,Lunch,Weekly,Card,Word of Mouth,620,11,3,4,5,4,2,5,4,4,4.4,1.95
+R0188,HealthPro,34,Female,Working Professional,Pakistani,Marina,Mediterranean,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,500,11,3,5,5,4,2,5,4,4,4.7,1.6
+R0189,Occasional,47,Male,Working Professional,Filipino,Al Nahda,Mixed,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,606,6,3,4,2,4,3,1,2,3,2.75,3.05
+R0190,ConveniencePro,25,Male,Entrepreneur,Arab (UAE/GCC),DIFC,Indian,Vegan,Lunch,Weekly,Card,Other,440,7,4,5,2,4,2,5,2,5,4.05,1.75
+R0191,Student_Budget,20,Male,Student,Pakistani,Al Quoz,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,Other,303,6,4,4,4,4,3,4,5,4,4.1,2.6
+R0192,ConveniencePro,29,Prefer not to say,Working Professional,Sri Lankan,DIFC,Indian,Vegan,Lunch,Weekly,Digital Wallet,Word of Mouth,723,7,2,3,3,5,1,5,2,5,3.8,1.85
+R0193,Student_Budget,24,Female,Part-time Worker,Arab (UAE/GCC),Academic City,Indian,Veg,Dinner,Monthly,Card,WhatsApp Group,382,10,5,5,3,2,4,3,5,4,3.6,2.9
+R0194,ConveniencePro,32,Male,Working Professional,Filipino,Sheikh Zayed Rd,Indian,Non-Veg,Both,Daily,Card,Word of Mouth,535,5,4,5,3,5,2,4,4,5,4.35,1.95
+R0195,Student_Budget,20,Prefer not to say,Part-time Worker,Other,Deira,Pakistani,Non-Veg,Dinner,Weekly,Digital Wallet,Instagram,362,8,4,5,3,3,3,5,3,3,4.1,2.05
+R0196,ConveniencePro,31,Male,Working Professional,Pakistani,Media City,Mixed,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,739,9,3,4,4,5,2,5,3,5,4.35,1.95
+R0197,HealthPro,26,Female,Working Professional,Filipino,Business Bay,Keto,Non-Veg,Lunch,Monthly,Card,Instagram,716,12,2,4,5,5,3,5,4,5,4.6,2.1
+R0198,Occasional,41,Female,Student,Indian,Al Nahda,Mixed,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,2000,6,3,1,3,2,5,1,4,5,1.8,4.7
+R0199,Occasional,46,Male,Freelancer,Arab (UAE/GCC),Deira,Indian,Non-Veg,Dinner,Weekly,Cash,Other,546,6,4,1,3,3,5,3,2,3,2.3,4.45
+R0200,Occasional,41,Male,Working Professional,Indian,Karama,Indian,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,602,5,4,3,4,2,4,5,3,4,3.45,3.05
+R0201,ConveniencePro,26,Female,Working Professional,Pakistani,Media City,Indian,Veg,Lunch,Monthly,Digital Wallet,Instagram,598,4,3,4,4,5,1,5,3,4,4.35,1.65
+R0202,HealthPro,34,Female,Working Professional,Indian,Marina,Mediterranean,Keto,Dinner,Weekly,Digital Wallet,Word of Mouth,566,14,2,5,4,4,2,5,5,5,4.65,1.45
+R0203,Student_Budget,22,Male,Part-time Worker,Other,Academic City,Indian,Veg,Dinner,Monthly,Cash,WhatsApp Group,296,6,4,5,3,4,5,4,5,4,4.25,2.85
+R0204,ConveniencePro,33,Male,Entrepreneur,Indian,Media City,Indian,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,595,4,3,4,5,5,2,4,4,4,4.35,2.15
+R0205,ConveniencePro,27,Male,Working Professional,Filipino,Sheikh Zayed Rd,Continental,Veg,Lunch,Weekly,Digital Wallet,Google Search,712,5,2,4,2,5,2,5,3,5,4.05,1.8
+R0206,Student_Budget,23,Female,Student,Sri Lankan,Academic City,Sri Lankan,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,357,12,4,4,3,4,3,5,4,4,4.1,2.4
+R0207,Student_Budget,21,Male,Student,Pakistani,Deira,Mixed,Non-Veg,Both,Monthly,Card,WhatsApp Group,402,7,4,4,3,3,2,3,5,3,3.5,2.5
+R0208,Student_Budget,19,Male,Student,Filipino,Academic City,Sri Lankan,Veg,Dinner,Monthly,Card,Instagram,305,11,4,4,5,3,3,4,4,3,3.95,2.6
+R0209,HealthPro,32,Male,Student,Arab (UAE/GCC),Downtown Dubai,Indian,Non-Veg,Dinner,Weekly,Cash,LinkedIn,809,12,2,4,5,4,4,4,4,3,4.15,2.6
+R0210,Student_Budget,20,Male,Student,Sri Lankan,Al Quoz,Mixed,Veg,Dinner,Monthly,Card,Word of Mouth,262,11,5,4,1,4,1,4,4,4,3.55,2.15
+R0211,Occasional,34,Female,Other,Pakistani,Other,Indian,Non-Veg,Dinner,Monthly,Cash,Other,561,1,3,3,2,5,4,3,4,4,3.35,3.3
+R0212,Occasional,36,Prefer not to say,Student,Pakistani,Al Nahda,Indian,Veg,Lunch,Daily,Card,Instagram,448,5,2,1,5,3,3,2,3,4,2.45,3.75
+R0213,ConveniencePro,40,Female,Working Professional,Sri Lankan,Sheikh Zayed Rd,Indian,Veg,Both,Weekly,Card,Instagram,562,7,3,5,4,5,2,4,4,5,4.5,1.8
+R0214,HealthPro,28,Female,Working Professional,Filipino,JLT,Indian,Veg,Dinner,Monthly,Card,LinkedIn,557,9,2,4,5,3,2,4,3,5,3.85,2.0
+R0215,HealthPro,35,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Veg,Lunch,Monthly,Digital Wallet,LinkedIn,478,10,2,5,5,3,3,4,5,3,4.35,1.95
+R0216,HealthPro,41,Male,Working Professional,Bangladeshi,Downtown Dubai,Indian,Non-Veg,Lunch,Weekly,Card,Word of Mouth,487,12,3,4,4,3,2,5,5,4,4.15,1.95
+R0217,Student_Budget,24,Male,Student,Indian,Deira,Sri Lankan,Non-Veg,Dinner,Monthly,Digital Wallet,Instagram,225,7,5,5,4,2,2,5,5,4,4.25,1.9
+R0218,ConveniencePro,25,Male,Working Professional,Other,JVC,Arabic,Non-Veg,Both,Monthly,Cash,Other,603,8,3,4,4,5,2,4,3,5,4.1,2.15
+R0219,ConveniencePro,28,Female,Working Professional,Bangladeshi,Sheikh Zayed Rd,Mixed,Vegan,Lunch,Monthly,Card,Google Search,610,10,1,4,3,4,2,3,5,5,3.7,2.05
+R0220,Student_Budget,18,Female,Student,Sri Lankan,Al Quoz,Pakistani,Non-Veg,Lunch,Monthly,Cash,Instagram,332,11,4,5,3,4,2,3,4,3,3.9,2.15
+R0221,ConveniencePro,29,Male,Working Professional,Indian,JVC,Indian,Non-Veg,Dinner,Weekly,Digital Wallet,Instagram,553,11,3,4,4,4,2,3,4,4,3.75,2.35
+R0222,Student_Budget,22,Female,Student,Bangladeshi,Al Quoz,Indian,Non-Veg,Lunch,Weekly,Card,Word of Mouth,353,10,4,5,2,3,4,4,2,4,3.6,2.55
+R0223,HealthPro,32,Male,Working Professional,Filipino,Marina,Keto,Vegan,Lunch,Monthly,Card,Instagram,643,10,2,4,5,4,3,5,3,4,4.3,2.1
+R0224,HealthPro,36,Female,Working Professional,Arab (UAE/GCC),Marina,Salads/Bowls,Vegan,Both,Daily,Digital Wallet,Instagram,781,15,2,4,5,5,3,5,4,4,4.6,2.1
+R0225,Student_Budget,19,Female,Student,Bangladeshi,Sharjah,Indian,Veg,Dinner,Weekly,Card,Word of Mouth,265,11,5,4,2,3,3,4,4,4,3.5,2.75
+R0226,Student_Budget,22,Male,Student,Bangladeshi,Academic City,Pakistani,Non-Veg,Lunch,Weekly,Card,Instagram,347,11,4,4,3,4,4,3,3,3,3.5,3.1
+R0227,HealthPro,33,Male,Freelancer,Pakistani,Business Bay,Mediterranean,Non-Veg,Dinner,Monthly,Digital Wallet,LinkedIn,587,12,1,5,4,4,4,5,4,4,4.55,1.9
+R0228,Occasional,36,Male,Freelancer,Arab (UAE/GCC),Other,Indian,Non-Veg,Dinner,Daily,Card,Word of Mouth,418,7,4,3,5,4,4,5,4,2,4.1,3.05
+R0229,ConveniencePro,27,Female,Working Professional,Other,Sheikh Zayed Rd,Indian,Veg,Lunch,Monthly,Cash,Google Search,454,4,2,5,3,5,2,5,4,4,4.6,1.45
+R0230,HealthPro,32,Male,Working Professional,Bangladeshi,Marina,Salads/Bowls,Non-Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,475,14,3,4,5,4,1,4,3,4,4.05,1.85
+R0231,Student_Budget,22,Male,Student,Arab (UAE/GCC),Sharjah,Pakistani,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,455,12,5,5,4,4,2,4,3,3,4.2,2.1
+R0232,Student_Budget,22,Male,Student,Indian,Deira,Pakistani,Veg,Dinner,Monthly,Cash,Word of Mouth,420,17,5,3,5,2,2,5,3,3,3.6,2.6
+R0233,Student_Budget,33,Male,Part-time Worker,Filipino,Academic City,Indian,Vegan,Lunch,Daily,Card,WhatsApp Group,420,11,4,4,5,2,3,2,4,2,3.25,3.0
+R0234,Student_Budget,25,Male,Student,Pakistani,Sharjah,Sri Lankan,Non-Veg,Dinner,Weekly,Card,Word of Mouth,368,12,4,5,2,4,2,4,3,4,3.9,1.95
+R0235,Occasional,36,Male,Student,Other,Other,Mixed,Veg,Dinner,Daily,Cash,Other,481,1,3,1,5,2,4,3,4,4,2.6,4.0
+R0236,ConveniencePro,27,Female,Working Professional,Indian,Sheikh Zayed Rd,Arabic,Non-Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,535,7,4,4,3,4,3,4,3,5,3.75,2.6
+R0237,Student_Budget,20,Female,Student,Pakistani,Sharjah,Indian,Non-Veg,Dinner,Daily,Digital Wallet,WhatsApp Group,401,11,5,4,3,3,3,5,2,3,3.7,2.55
+R0238,ConveniencePro,31,Male,Working Professional,Indian,Sheikh Zayed Rd,Mixed,Non-Veg,Dinner,Weekly,Card,Instagram,479,5,3,4,4,5,1,5,4,5,4.45,1.65
+R0239,Student_Budget,22,Male,Part-time Worker,Sri Lankan,Al Quoz,Mixed,Vegan,Lunch,Weekly,Cash,WhatsApp Group,374,7,5,3,2,3,2,4,5,4,3.3,2.8
+R0240,HealthPro,38,Male,Working Professional,Arab (UAE/GCC),Business Bay,Mediterranean,Veg,Both,Monthly,Card,LinkedIn,433,8,2,4,5,4,2,4,4,4,4.15,2.0
+R0241,ConveniencePro,31,Male,Entrepreneur,Filipino,Sheikh Zayed Rd,Arabic,Non-Veg,Lunch,Weekly,Card,Google Search,571,7,3,3,4,5,3,4,3,4,3.8,2.8
+R0242,HealthPro,35,Female,Working Professional,Pakistani,Business Bay,Salads/Bowls,Non-Veg,Lunch,Monthly,Digital Wallet,LinkedIn,476,9,2,5,5,4,2,5,3,4,4.6,1.45
+R0243,ConveniencePro,26,Male,Working Professional,Indian,Media City,Mixed,Non-Veg,Both,Monthly,Card,Other,500,5,3,2,2,2,3,5,2,4,2.75,2.95
+R0244,ConveniencePro,24,Male,Entrepreneur,Filipino,JVC,Mixed,Non-Veg,Both,Monthly,Digital Wallet,Google Search,582,8,3,4,4,5,3,5,2,5,4.25,2.25
+R0245,Student_Budget,26,Female,Student,Indian,Sharjah,Mixed,Veg,Lunch,Monthly,Digital Wallet,Instagram,506,9,5,3,4,5,3,4,4,4,3.9,3.1
+R0246,HealthPro,36,Female,Freelancer,Indian,Marina,Salads/Bowls,Veg,Lunch,Daily,Digital Wallet,Other,679,10,2,4,5,4,4,4,4,3,4.15,2.6
+R0247,Student_Budget,22,Male,Student,Other,Deira,Indian,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,361,12,4,4,4,4,2,4,4,4,4.0,2.3
+R0248,HealthPro,19,Male,Working Professional,Indian,JLT,Salads/Bowls,Veg,Lunch,Weekly,Card,LinkedIn,551,10,1,4,5,3,2,4,4,4,3.95,1.85
+R0249,HealthPro,25,Female,Working Professional,Indian,Business Bay,Salads/Bowls,Veg,Lunch,Monthly,Card,Instagram,748,12,2,4,5,3,2,5,5,4,4.3,1.8
+R0250,Student_Budget,21,Male,Student,Filipino,Deira,Sri Lankan,Non-Veg,Dinner,Weekly,Cash,Word of Mouth,351,6,4,4,3,5,2,5,5,4,4.4,2.1
+R0251,ConveniencePro,24,Male,Entrepreneur,Other,DIFC,Mixed,Veg,Lunch,Monthly,Card,Google Search,560,5,3,3,3,5,3,4,4,5,3.75,2.8
+R0252,Occasional,40,Female,Working Professional,Indian,Al Nahda,Other,Non-Veg,Dinner,Daily,Card,Other,584,2,4,3,3,3,4,5,3,5,3.5,3.05
+R0253,HealthPro,35,Female,Working Professional,Indian,Business Bay,Mediterranean,Keto,Dinner,Weekly,Card,Instagram,1196,7,1,3,1,5,2,4,4,5,3.45,2.2
+R0254,ConveniencePro,32,Male,Entrepreneur,Indian,Sheikh Zayed Rd,Arabic,Veg,Lunch,Weekly,Digital Wallet,Other,626,6,3,4,3,5,3,3,4,4,3.8,2.65
+R0255,HealthPro,34,Male,Freelancer,Arab (UAE/GCC),Marina,Salads/Bowls,Non-Veg,Both,Monthly,Digital Wallet,Instagram,735,12,2,4,4,3,3,5,4,3,4.05,2.1
+R0256,Occasional,18,Male,Student,Arab (UAE/GCC),Al Nahda,Other,Non-Veg,Both,Daily,Card,Other,322,7,2,1,2,4,4,4,4,5,2.8,3.65
+R0257,ConveniencePro,23,Prefer not to say,Working Professional,Indian,Sheikh Zayed Rd,Continental,Non-Veg,Lunch,Weekly,Card,Instagram,2000,5,2,4,4,5,2,4,5,5,4.3,2.0
+R0258,Occasional,36,Male,Student,Indian,Other,Arabic,Veg,Both,Weekly,Cash,Other,1043,7,1,4,1,5,5,3,4,4,3.5,2.95
+R0259,Occasional,34,Female,Working Professional,Indian,Other,Mixed,Non-Veg,Lunch,Daily,Card,Instagram,599,6,2,2,4,1,5,3,3,3,2.45,3.8
+R0260,Student_Budget,22,Male,Student,Sri Lankan,Academic City,Sri Lankan,Non-Veg,Lunch,Weekly,Cash,Instagram,370,6,5,4,3,3,1,5,3,4,3.8,1.95
+R0261,Student_Budget,21,Female,Student,Indian,Academic City,Indian,Veg,Lunch,Daily,Card,Word of Mouth,419,8,5,3,3,2,3,4,3,4,3.05,3.1
+R0262,Occasional,35,Male,Working Professional,Arab (UAE/GCC),Al Nahda,Indian,Veg,Dinner,Daily,Card,Instagram,80,5,5,3,2,2,2,1,3,1,2.15,3.4
+R0263,Student_Budget,20,Male,Student,Indian,Academic City,Mixed,Veg,Dinner,Monthly,Card,Word of Mouth,373,9,5,4,3,3,2,4,4,3,3.65,2.45
+R0264,ConveniencePro,27,Prefer not to say,Working Professional,Other,Media City,Indian,Non-Veg,Lunch,Monthly,Card,Instagram,312,10,2,3,3,4,2,5,3,5,3.7,2.15
+R0265,Occasional,36,Prefer not to say,Working Professional,Filipino,Al Nahda,Indian,Veg,Dinner,Daily,Card,Instagram,443,9,4,3,3,1,3,3,3,2,2.6,3.15
+R0266,HealthPro,23,Female,Working Professional,Arab (UAE/GCC),Downtown Dubai,Indian,Vegan,Lunch,Monthly,Card,LinkedIn,1123,13,1,4,4,3,2,5,4,4,4.05,1.65
+R0267,HealthPro,29,Female,Working Professional,Filipino,Downtown Dubai,Salads/Bowls,Veg,Both,Weekly,Cash,LinkedIn,736,12,2,5,4,4,3,4,4,5,4.3,1.95
+R0268,Occasional,53,Male,Other,Arab (UAE/GCC),Karama,Other,Non-Veg,Dinner,Daily,Digital Wallet,Instagram,608,3,4,3,3,1,3,3,4,3,2.7,3.15
+R0269,Student_Budget,25,Male,Part-time Worker,Pakistani,Al Quoz,Mixed,Non-Veg,Lunch,Monthly,Card,Instagram,275,9,4,4,1,3,2,4,4,4,3.35,2.3
+R0270,HealthPro,33,Female,Working Professional,Indian,JLT,Keto,Keto,Lunch,Weekly,Digital Wallet,LinkedIn,754,12,3,4,4,3,3,5,5,5,4.15,2.25
+R0271,HealthPro,24,Female,Working Professional,Sri Lankan,Downtown Dubai,Salads/Bowls,Non-Veg,Lunch,Weekly,Card,Word of Mouth,329,13,3,4,5,3,3,5,5,4,4.3,2.25
+R0272,HealthPro,38,Male,Working Professional,Sri Lankan,Business Bay,Keto,Non-Veg,Both,Weekly,Card,Word of Mouth,494,10,3,5,5,4,2,4,4,3,4.45,1.8
+R0273,Occasional,38,Male,Working Professional,Indian,Other,Arabic,Non-Veg,Both,Weekly,Card,Instagram,785,5,3,4,4,4,4,5,3,4,4.15,2.55
+R0274,Occasional,25,Male,Working Professional,Bangladeshi,Deira,Indian,Veg,Lunch,Weekly,Card,Instagram,784,1,3,1,3,5,4,3,3,4,2.8,4.0
+R0275,Student_Budget,18,Male,Student,Indian,Al Quoz,Indian,Vegan,Lunch,Monthly,Card,Word of Mouth,279,10,5,4,3,4,3,5,5,4,4.2,2.55
+R0276,Student_Budget,21,Female,Part-time Worker,Indian,Academic City,Indian,Non-Veg,Dinner,Weekly,Digital Wallet,Other,349,10,4,4,3,2,1,4,4,3,3.45,2.0
+R0277,Student_Budget,18,Male,Student,Pakistani,Al Quoz,Indian,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,396,11,5,3,2,3,3,4,3,4,3.1,3.1
+R0278,HealthPro,42,Male,Working Professional,Other,JLT,Salads/Bowls,Keto,Lunch,Weekly,Cash,LinkedIn,755,12,2,4,4,3,4,4,4,5,3.8,2.6
+R0279,ConveniencePro,32,Prefer not to say,Freelancer,Indian,DIFC,Mixed,Veg,Both,Weekly,Card,Other,528,9,3,5,2,5,2,5,3,5,4.35,1.6
+R0280,Student_Budget,18,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,337,9,3,5,4,3,4,4,5,5,4.2,2.4
+R0281,ConveniencePro,36,Female,Freelancer,Indian,Sheikh Zayed Rd,Arabic,Non-Veg,Lunch,Daily,Digital Wallet,Word of Mouth,337,11,3,3,4,5,2,4,4,5,3.9,2.5
+R0282,Student_Budget,18,Male,Part-time Worker,Pakistani,Deira,Indian,Veg,Lunch,Weekly,Digital Wallet,Instagram,317,6,4,4,4,4,4,3,4,3,3.75,3.1
+R0283,Student_Budget,19,Female,Student,Arab (UAE/GCC),Academic City,Indian,Vegan,Dinner,Weekly,Cash,Instagram,327,10,4,3,5,4,2,3,3,4,3.5,2.85
+R0284,ConveniencePro,28,Female,Working Professional,Sri Lankan,Sheikh Zayed Rd,Indian,Non-Veg,Both,Monthly,Card,Instagram,783,8,3,4,4,5,2,5,4,5,4.45,1.95
+R0285,Occasional,30,Female,Student,Pakistani,Al Nahda,Arabic,Veg,Dinner,Daily,Digital Wallet,Instagram,621,6,3,3,3,3,4,3,5,4,3.2,3.3
+R0286,HealthPro,32,Female,Freelancer,Pakistani,Downtown Dubai,Salads/Bowls,Veg,Lunch,Weekly,Card,LinkedIn,762,15,5,4,1,2,1,5,3,4,3.3,1.95
+R0287,Student_Budget,18,Male,Student,Pakistani,Al Quoz,Indian,Veg,Dinner,Weekly,Digital Wallet,Instagram,419,11,4,3,2,4,2,4,3,3,3.3,2.65
+R0288,Student_Budget,23,Female,Part-time Worker,Indian,Deira,Sri Lankan,Non-Veg,Both,Monthly,Digital Wallet,Word of Mouth,376,10,3,5,2,3,3,4,4,4,3.8,2.1
+R0289,ConveniencePro,27,Male,Working Professional,Sri Lankan,DIFC,Mixed,Non-Veg,Dinner,Monthly,Card,Word of Mouth,751,13,3,3,3,5,1,4,3,5,3.65,2.2
+R0290,Occasional,43,Male,Student,Arab (UAE/GCC),Karama,Arabic,Veg,Lunch,Monthly,Card,Instagram,535,6,4,2,3,3,4,2,5,3,2.65,4.0
+R0291,Student_Budget,19,Male,Student,Indian,Al Quoz,Pakistani,Veg,Both,Monthly,Digital Wallet,Instagram,457,11,4,4,3,3,2,5,3,4,3.8,2.1
+R0292,Student_Budget,20,Male,Part-time Worker,Indian,Academic City,Indian,Veg,Dinner,Monthly,Card,Instagram,80,10,5,5,3,5,3,5,3,3,4.5,2.2
+R0293,HealthPro,25,Male,Working Professional,Sri Lankan,Marina,Indian,Keto,Lunch,Monthly,Card,Other,1263,12,3,5,4,4,3,3,5,5,4.15,2.3
+R0294,ConveniencePro,26,Female,Freelancer,Pakistani,DIFC,Mixed,Non-Veg,Lunch,Monthly,Card,Instagram,432,6,2,4,3,5,1,4,4,4,4.05,1.7
+R0295,Student_Budget,18,Female,Part-time Worker,Filipino,Deira,Pakistani,Veg,Lunch,Monthly,Cash,Instagram,354,9,5,5,3,4,1,3,3,3,3.8,2.0
+R0296,HealthPro,31,Male,Freelancer,Indian,Business Bay,Salads/Bowls,Non-Veg,Both,Monthly,Digital Wallet,Other,728,14,3,4,5,4,4,4,4,4,4.15,2.75
+R0297,Student_Budget,22,Male,Student,Filipino,Al Quoz,Indian,Vegan,Dinner,Weekly,Cash,Instagram,366,10,4,3,1,5,2,5,4,3,3.7,2.45
+R0298,Student_Budget,22,Female,Student,Pakistani,Academic City,Pakistani,Veg,Both,Weekly,Card,Word of Mouth,475,9,5,2,2,3,2,4,4,3,2.9,3.15
+R0299,HealthPro,32,Male,Working Professional,Other,Downtown Dubai,Indian,Vegan,Dinner,Monthly,Card,Word of Mouth,629,10,2,4,5,5,2,4,4,5,4.35,2.0
+R0300,Student_Budget,22,Female,Student,Filipino,Academic City,Indian,Non-Veg,Dinner,Daily,Digital Wallet,Word of Mouth,218,8,5,4,3,3,1,5,3,3,3.8,1.95
+R0301,HealthPro,28,Female,Working Professional,Bangladeshi,Marina,Indian,Non-Veg,Both,Weekly,Digital Wallet,Other,641,10,2,4,4,4,3,5,4,4,4.25,2.1
+R0302,Student_Budget,18,Male,Student,Indian,Al Quoz,Indian,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,353,12,4,4,4,3,3,4,3,3,3.7,2.6
+R0303,HealthPro,38,Female,Freelancer,Pakistani,Downtown Dubai,Mediterranean,Non-Veg,Lunch,Monthly,Card,Word of Mouth,793,12,3,4,4,4,4,4,5,5,4.1,2.75
+R0304,ConveniencePro,23,Female,Working Professional,Pakistani,Sheikh Zayed Rd,Mixed,Veg,Lunch,Monthly,Card,Word of Mouth,682,10,3,4,3,5,2,4,3,3,3.95,2.15
+R0305,Student_Budget,25,Male,Part-time Worker,Indian,Academic City,Indian,Veg,Both,Weekly,Cash,WhatsApp Group,424,7,4,3,3,3,2,4,5,3,3.45,2.65
+R0306,Student_Budget,24,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,330,11,5,3,2,4,1,4,4,4,3.4,2.5
+R0307,ConveniencePro,25,Female,Entrepreneur,Indian,JVC,Indian,Non-Veg,Dinner,Daily,Digital Wallet,Word of Mouth,485,4,3,3,3,5,2,4,5,4,3.85,2.5
+R0308,Student_Budget,23,Male,Student,Arab (UAE/GCC),Academic City,Indian,Vegan,Lunch,Monthly,Digital Wallet,WhatsApp Group,353,5,3,4,2,3,3,4,2,3,3.3,2.45
+R0309,HealthPro,35,Male,Working Professional,Indian,Marina,Salads/Bowls,Vegan,Both,Monthly,Card,LinkedIn,813,11,2,4,4,3,3,4,5,4,3.9,2.3
+R0310,Occasional,30,Male,Freelancer,Indian,Karama,Indian,Non-Veg,Dinner,Weekly,Card,Instagram,655,2,4,3,3,3,4,3,5,3,3.2,3.45
+R0311,HealthPro,31,Female,Working Professional,Indian,JLT,Indian,Non-Veg,Dinner,Monthly,Card,Other,560,13,2,5,5,4,2,5,4,3,4.7,1.45
+R0312,Student_Budget,27,Male,Student,Pakistani,Academic City,Indian,Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,344,9,5,5,3,2,1,4,4,4,3.75,1.8
+R0313,HealthPro,34,Female,Freelancer,Pakistani,JLT,Mediterranean,Non-Veg,Lunch,Weekly,Card,Other,864,11,2,5,5,3,2,4,4,3,4.25,1.65
+R0314,Student_Budget,21,Female,Student,Other,Academic City,Sri Lankan,Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,366,14,5,5,1,3,3,4,3,2,3.55,2.4
+R0315,Student_Budget,22,Female,Student,Indian,Academic City,Indian,Veg,Both,Weekly,Digital Wallet,Instagram,375,11,4,4,3,4,2,5,4,4,4.1,2.1
+R0316,Student_Budget,22,Male,Student,Bangladeshi,Academic City,Pakistani,Non-Veg,Both,Weekly,Card,WhatsApp Group,276,9,3,5,3,4,3,3,4,3,3.9,2.3
+R0317,ConveniencePro,25,Female,Working Professional,Pakistani,Sheikh Zayed Rd,Continental,Non-Veg,Both,Daily,Card,Google Search,565,6,3,4,4,5,2,3,4,5,3.95,2.35
+R0318,ConveniencePro,29,Male,Working Professional,Bangladeshi,Sheikh Zayed Rd,Continental,Vegan,Dinner,Daily,Digital Wallet,Word of Mouth,342,7,2,4,2,5,1,5,4,4,4.15,1.5
+R0319,Occasional,37,Prefer not to say,Working Professional,Arab (UAE/GCC),Karama,Arabic,Non-Veg,Both,Monthly,Card,Instagram,572,6,4,4,5,2,4,2,4,2,3.25,3.3
+R0320,HealthPro,25,Female,Working Professional,Indian,Marina,Indian,Non-Veg,Both,Weekly,Card,Other,445,15,4,5,5,4,2,4,4,5,4.45,1.95
+R0321,HealthPro,26,Male,Working Professional,Indian,JLT,Salads/Bowls,Non-Veg,Both,Monthly,Card,LinkedIn,880,8,3,4,5,5,2,5,4,4,4.6,1.95
+R0322,ConveniencePro,22,Male,Working Professional,Pakistani,DIFC,Mixed,Non-Veg,Both,Weekly,Card,Instagram,545,9,2,4,3,4,3,3,3,4,3.5,2.5
+R0323,HealthPro,34,Female,Working Professional,Indian,Downtown Dubai,Keto,Vegan,Both,Monthly,Card,Word of Mouth,847,9,2,4,4,3,3,5,4,5,4.05,2.1
+R0324,Occasional,40,Female,Freelancer,Arab (UAE/GCC),Deira,Indian,Non-Veg,Dinner,Daily,Digital Wallet,Word of Mouth,460,7,2,4,2,5,4,4,2,4,3.7,2.6
+R0325,Student_Budget,21,Male,Student,Sri Lankan,Sharjah,Indian,Non-Veg,Dinner,Monthly,Card,Instagram,753,9,4,5,2,3,4,5,4,3,4.05,2.35
+R0326,Student_Budget,19,Male,Student,Indian,Academic City,Mixed,Non-Veg,Both,Weekly,Digital Wallet,Word of Mouth,391,12,4,4,3,3,3,3,4,4,3.4,2.8
+R0327,Occasional,33,Female,Other,Other,Al Nahda,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,745,3,4,2,2,4,3,3,3,4,2.75,3.5
+R0328,Occasional,28,Male,Freelancer,Indian,Deira,Indian,Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,374,1,5,1,3,3,3,4,3,2,2.65,3.8
+R0329,Student_Budget,19,Male,Part-time Worker,Sri Lankan,Academic City,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,303,8,4,4,3,5,1,3,5,4,3.9,2.2
+R0330,ConveniencePro,30,Female,Working Professional,Arab (UAE/GCC),DIFC,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,721,9,3,3,4,5,3,3,4,4,3.65,3.0
+R0331,Student_Budget,21,Female,Student,Pakistani,Academic City,Sri Lankan,Non-Veg,Lunch,Monthly,Digital Wallet,Other,241,10,5,3,3,3,3,5,4,3,3.6,2.9
+R0332,ConveniencePro,36,Male,Working Professional,Filipino,Sheikh Zayed Rd,Indian,Veg,Both,Monthly,Digital Wallet,Google Search,608,6,3,4,4,4,2,3,3,4,3.65,2.35
+R0333,HealthPro,33,Male,Working Professional,Indian,Business Bay,Keto,Non-Veg,Lunch,Weekly,Card,Other,619,14,4,5,5,3,2,4,3,4,4.15,1.95
+R0334,HealthPro,29,Prefer not to say,Freelancer,Indian,JLT,Keto,Veg,Lunch,Monthly,Card,Instagram,726,10,3,5,5,4,4,3,3,5,4.1,2.6
+R0335,ConveniencePro,30,Male,Freelancer,Indian,Sheikh Zayed Rd,Continental,Non-Veg,Lunch,Monthly,Card,Google Search,541,6,2,4,4,5,2,3,4,4,3.95,2.2
+R0336,HealthPro,26,Male,Freelancer,Other,JLT,Salads/Bowls,Veg,Both,Monthly,Card,Instagram,455,8,3,4,5,4,2,5,5,5,4.5,1.95
+R0337,Student_Budget,24,Male,Student,Filipino,Academic City,Mixed,Vegan,Dinner,Monthly,Digital Wallet,Instagram,418,9,4,4,3,3,3,3,4,5,3.4,2.8
+R0338,Student_Budget,18,Male,Student,Pakistani,Academic City,Pakistani,Veg,Lunch,Monthly,Cash,WhatsApp Group,313,12,4,5,3,4,2,5,4,5,4.4,1.75
+R0339,Occasional,28,Female,Student,Indian,Al Nahda,Arabic,Non-Veg,Dinner,Daily,Card,Word of Mouth,506,5,5,3,3,4,4,3,4,3,3.3,3.6
+R0340,ConveniencePro,23,Male,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Indian,Non-Veg,Both,Monthly,Cash,Other,599,9,4,3,3,5,2,3,3,4,3.4,2.85
+R0341,HealthPro,27,Male,Working Professional,Indian,Business Bay,Mediterranean,Vegan,Both,Monthly,Digital Wallet,Instagram,782,10,2,4,5,4,4,5,4,5,4.4,2.4
+R0342,HealthPro,32,Male,Working Professional,Indian,JLT,Salads/Bowls,Veg,Dinner,Monthly,Digital Wallet,Instagram,586,9,2,4,5,4,3,4,5,4,4.25,2.3
+R0343,Student_Budget,21,Male,Student,Arab (UAE/GCC),Deira,Indian,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,424,11,5,5,3,4,1,4,4,3,4.15,1.8
+R0344,HealthPro,32,Male,Working Professional,Indian,JLT,Salads/Bowls,Keto,Both,Monthly,Card,LinkedIn,653,10,2,4,4,3,2,3,5,3,3.65,2.2
+R0345,Occasional,21,Female,Student,Bangladeshi,Karama,Other,Non-Veg,Lunch,Daily,Card,Instagram,565,1,2,4,4,3,4,4,2,2,3.6,2.6
+R0346,Student_Budget,19,Male,Student,Bangladeshi,Academic City,Indian,Veg,Dinner,Daily,Cash,Word of Mouth,881,8,5,1,3,4,2,3,4,4,2.7,3.7
+R0347,Student_Budget,22,Female,Student,Pakistani,Academic City,Pakistani,Vegan,Both,Monthly,Digital Wallet,Instagram,392,11,5,5,2,5,3,4,5,4,4.3,2.4
+R0348,HealthPro,34,Male,Working Professional,Indian,Business Bay,Indian,Keto,Both,Weekly,Digital Wallet,LinkedIn,597,10,3,5,4,3,2,4,4,4,4.1,1.8
+R0349,ConveniencePro,27,Female,Working Professional,Indian,Media City,Continental,Non-Veg,Both,Monthly,Digital Wallet,Google Search,561,8,3,3,3,5,1,4,2,4,3.55,2.2
+R0350,HealthPro,40,Male,Student,Indian,Business Bay,Mediterranean,Keto,Dinner,Monthly,Card,Instagram,564,11,4,4,4,3,2,3,5,4,3.65,2.5
+R0351,Student_Budget,25,Female,Part-time Worker,Arab (UAE/GCC),Al Quoz,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,321,9,4,4,2,3,2,4,3,3,3.4,2.3
+R0352,Occasional,47,Female,Other,Arab (UAE/GCC),Other,Other,Veg,Dinner,Monthly,Digital Wallet,Other,572,4,4,1,4,3,3,3,3,4,2.55,3.85
+R0353,HealthPro,28,Female,Working Professional,Other,Downtown Dubai,Mediterranean,Veg,Both,Monthly,Digital Wallet,Instagram,683,15,2,4,5,2,2,5,5,3,4.1,1.8
+R0354,Occasional,21,Male,Working Professional,Filipino,Other,Mixed,Veg,Dinner,Daily,Card,Word of Mouth,389,4,3,2,3,2,4,1,3,2,2.0,4.05
+R0355,ConveniencePro,33,Male,Entrepreneur,Bangladeshi,DIFC,Indian,Veg,Both,Monthly,Digital Wallet,Google Search,590,8,4,5,3,4,2,4,5,5,4.25,1.95
+R0356,Occasional,33,Male,Student,Filipino,Other,Indian,Non-Veg,Both,Daily,Card,Word of Mouth,427,2,3,2,3,3,2,3,4,2,2.8,3.05
+R0357,Student_Budget,19,Male,Student,Sri Lankan,Deira,Pakistani,Non-Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,379,9,5,5,1,2,2,4,4,3,3.45,2.1
+R0358,HealthPro,37,Male,Working Professional,Arab (UAE/GCC),Downtown Dubai,Keto,Non-Veg,Dinner,Daily,Card,Instagram,507,5,3,4,5,4,2,5,3,3,4.3,1.95
+R0359,ConveniencePro,23,Male,Working Professional,Indian,JVC,Continental,Non-Veg,Dinner,Daily,Digital Wallet,Google Search,512,6,4,4,3,5,2,4,4,5,4.05,2.3
+R0360,HealthPro,31,Female,Working Professional,Sri Lankan,Business Bay,Salads/Bowls,Vegan,Both,Weekly,Card,Other,623,14,2,4,5,3,2,5,5,4,4.3,1.8
+R0361,Student_Budget,18,Male,Part-time Worker,Indian,Academic City,Mixed,Non-Veg,Lunch,Weekly,Cash,Instagram,384,12,5,5,3,4,2,4,5,4,4.25,2.1
+R0362,HealthPro,31,Male,Freelancer,Indian,Business Bay,Indian,Veg,Both,Monthly,Card,LinkedIn,1800,12,2,5,5,5,2,4,5,3,4.75,1.65
+R0363,Student_Budget,22,Male,Student,Arab (UAE/GCC),Deira,Sri Lankan,Non-Veg,Dinner,Monthly,Digital Wallet,Other,1392,10,1,3,5,4,3,3,4,3,3.6,2.7
+R0364,Occasional,46,Male,Freelancer,Filipino,Other,Arabic,Veg,Both,Weekly,Card,Instagram,535,5,3,4,5,2,4,3,3,3,3.4,2.95
+R0365,ConveniencePro,23,Female,Working Professional,Filipino,Media City,Arabic,Non-Veg,Lunch,Monthly,Digital Wallet,Google Search,692,6,3,4,3,5,3,5,4,4,4.3,2.25
+R0366,ConveniencePro,28,Prefer not to say,Working Professional,Indian,Media City,Mixed,Vegan,Dinner,Monthly,Card,Google Search,551,9,2,4,2,5,1,4,4,5,3.9,1.7
+R0367,HealthPro,27,Female,Working Professional,Pakistani,Downtown Dubai,Mediterranean,Non-Veg,Lunch,Monthly,Card,Other,475,12,1,5,5,3,4,4,4,4,4.25,2.1
+R0368,ConveniencePro,25,Prefer not to say,Working Professional,Pakistani,Sheikh Zayed Rd,Continental,Non-Veg,Lunch,Monthly,Card,Google Search,609,10,4,3,4,5,3,4,3,5,3.8,2.95
+R0369,Student_Budget,29,Male,Student,Indian,Academic City,Indian,Non-Veg,Dinner,Weekly,Cash,WhatsApp Group,469,9,4,4,4,4,2,5,5,5,4.35,2.1
+R0370,HealthPro,28,Male,Working Professional,Arab (UAE/GCC),Downtown Dubai,Salads/Bowls,Keto,Lunch,Weekly,Card,Word of Mouth,708,14,2,4,5,3,1,4,3,4,3.85,1.7
+R0371,HealthPro,33,Male,Working Professional,Other,Marina,Salads/Bowls,Keto,Lunch,Weekly,Digital Wallet,LinkedIn,627,13,2,4,5,4,2,4,4,4,4.15,2.0
+R0372,Student_Budget,24,Male,Student,Bangladeshi,Academic City,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,381,9,4,5,3,4,3,2,4,4,3.65,2.65
+R0373,Student_Budget,18,Female,Student,Filipino,Academic City,Mixed,Non-Veg,Both,Monthly,Cash,Word of Mouth,302,11,5,4,2,4,2,4,3,3,3.6,2.45
+R0374,Student_Budget,19,Male,Student,Indian,Sharjah,Sri Lankan,Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,829,8,4,4,4,4,1,4,4,5,4.0,2.0
+R0375,HealthPro,31,Female,Student,Indian,Business Bay,Keto,Veg,Both,Weekly,Card,Instagram,776,10,2,5,4,4,2,3,4,4,4.05,1.85
+R0376,Occasional,28,Female,Student,Other,Al Nahda,Mixed,Non-Veg,Lunch,Monthly,Card,Word of Mouth,431,4,4,2,3,2,4,2,3,2,2.25,4.0
+R0377,ConveniencePro,25,Prefer not to say,Working Professional,Indian,Sheikh Zayed Rd,Mixed,Veg,Lunch,Monthly,Card,Word of Mouth,397,8,2,3,2,5,1,4,4,5,3.6,2.05
+R0378,HealthPro,32,Female,Working Professional,Sri Lankan,JLT,Indian,Veg,Both,Weekly,Card,LinkedIn,747,11,4,4,5,3,4,4,4,5,3.95,2.9
+R0379,ConveniencePro,29,Female,Working Professional,Filipino,Media City,Arabic,Veg,Dinner,Monthly,Cash,Instagram,560,7,3,4,5,5,2,4,3,5,4.25,2.15
+R0380,Occasional,29,Male,Other,Indian,Other,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Word of Mouth,479,4,1,1,3,4,3,1,2,5,2.0,3.8
+R0381,Student_Budget,19,Female,Student,Pakistani,Al Quoz,Indian,Veg,Lunch,Daily,Cash,Instagram,323,5,4,3,4,3,3,4,5,3,3.6,2.95
+R0382,Student_Budget,23,Female,Student,Arab (UAE/GCC),Academic City,Indian,Veg,Both,Weekly,Card,Instagram,611,10,5,4,2,5,2,3,4,5,3.65,2.65
+R0383,HealthPro,31,Male,Freelancer,Bangladeshi,JLT,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Other,509,9,2,5,5,4,3,5,4,4,4.7,1.75
+R0384,HealthPro,29,Female,Freelancer,Indian,JLT,Keto,Non-Veg,Lunch,Monthly,Card,Word of Mouth,873,14,3,4,5,4,1,5,4,4,4.4,1.65
+R0385,HealthPro,42,Female,Working Professional,Filipino,Downtown Dubai,Keto,Veg,Both,Monthly,Card,Instagram,664,13,3,5,5,3,4,5,5,5,4.6,2.2
+R0386,HealthPro,30,Prefer not to say,Working Professional,Filipino,JLT,Mediterranean,Non-Veg,Dinner,Weekly,Card,Word of Mouth,442,14,5,4,5,4,2,4,3,3,4.05,2.45
+R0387,ConveniencePro,31,Female,Working Professional,Arab (UAE/GCC),JVC,Continental,Non-Veg,Both,Monthly,Digital Wallet,Google Search,1004,11,3,4,2,4,1,5,4,5,3.95,1.65
+R0388,Occasional,47,Male,Freelancer,Sri Lankan,Al Nahda,Indian,Veg,Dinner,Monthly,Cash,Instagram,512,6,2,1,3,2,4,5,3,3,2.7,3.45
+R0389,Student_Budget,32,Male,Student,Other,Academic City,Pakistani,Non-Veg,Lunch,Daily,Cash,Word of Mouth,288,12,4,4,4,2,3,4,4,3,3.6,2.6
+R0390,Student_Budget,28,Male,Student,Sri Lankan,Deira,Indian,Non-Veg,Lunch,Weekly,Card,Other,232,10,5,4,4,4,2,4,3,4,3.9,2.45
+R0391,Occasional,41,Female,Student,Indian,Other,Mixed,Non-Veg,Dinner,Monthly,Card,Word of Mouth,358,5,5,2,2,3,3,3,3,2,2.55,3.65
+R0392,Student_Budget,24,Prefer not to say,Student,Filipino,Academic City,Indian,Non-Veg,Dinner,Daily,Card,WhatsApp Group,338,6,4,3,3,5,2,4,4,4,3.75,2.65
+R0393,ConveniencePro,26,Male,Freelancer,Arab (UAE/GCC),Media City,Indian,Veg,Lunch,Daily,Digital Wallet,Other,327,8,3,4,4,5,1,4,2,5,4.0,1.85
+R0394,Student_Budget,20,Female,Student,Arab (UAE/GCC),Sharjah,Sri Lankan,Non-Veg,Lunch,Monthly,Cash,Instagram,378,9,2,4,1,3,4,3,4,4,3.1,2.8
+R0395,HealthPro,25,Prefer not to say,Working Professional,Filipino,JLT,Salads/Bowls,Non-Veg,Lunch,Monthly,Card,Other,503,9,2,5,4,4,2,5,5,4,4.65,1.45
+R0396,HealthPro,29,Female,Working Professional,Indian,JLT,Mediterranean,Non-Veg,Dinner,Daily,Digital Wallet,Word of Mouth,646,10,1,5,5,4,3,5,4,3,4.7,1.6
+R0397,ConveniencePro,25,Male,Working Professional,Pakistani,Media City,Mixed,Non-Veg,Both,Monthly,Card,Word of Mouth,432,5,2,3,3,4,2,4,5,4,3.65,2.35
+R0398,HealthPro,31,Male,Freelancer,Indian,Downtown Dubai,Keto,Veg,Both,Weekly,Digital Wallet,Word of Mouth,731,10,2,4,4,3,3,5,5,4,4.15,2.1
+R0399,Student_Budget,19,Male,Student,Filipino,Academic City,Mixed,Non-Veg,Dinner,Weekly,Card,Instagram,515,11,5,5,3,3,3,3,4,3,3.7,2.6
+R0400,HealthPro,28,Female,Working Professional,Pakistani,JLT,Indian,Keto,Lunch,Daily,Digital Wallet,Other,569,11,2,5,5,3,2,4,4,3,4.25,1.65
+R0401,HealthPro,29,Male,Freelancer,Arab (UAE/GCC),Marina,Mediterranean,Veg,Lunch,Weekly,Digital Wallet,Instagram,714,9,3,5,4,4,2,4,5,5,4.4,1.8
+R0402,Student_Budget,23,Male,Part-time Worker,Indian,Academic City,Mixed,Non-Veg,Dinner,Daily,Card,WhatsApp Group,321,11,4,4,3,3,3,4,3,2,3.55,2.6
+R0403,ConveniencePro,20,Male,Entrepreneur,Pakistani,JVC,Indian,Vegan,Lunch,Daily,Digital Wallet,Instagram,571,9,2,4,4,5,1,4,4,5,4.2,1.7
+R0404,Occasional,52,Prefer not to say,Freelancer,Arab (UAE/GCC),Al Nahda,Other,Vegan,Both,Monthly,Digital Wallet,Instagram,393,6,4,1,3,3,4,5,3,5,2.9,3.75
+R0405,HealthPro,33,Female,Working Professional,Indian,JLT,Salads/Bowls,Veg,Both,Weekly,Card,LinkedIn,437,8,2,4,4,4,2,5,4,3,4.25,1.8
+R0406,ConveniencePro,20,Female,Working Professional,Indian,Media City,Continental,Non-Veg,Both,Daily,Digital Wallet,Instagram,547,7,3,4,4,5,3,4,4,5,4.2,2.45
+R0407,Student_Budget,24,Male,Student,Pakistani,Sharjah,Mixed,Non-Veg,Dinner,Weekly,Card,WhatsApp Group,412,8,4,5,3,4,2,4,3,4,4.05,1.95
+R0408,HealthPro,34,Male,Working Professional,Filipino,Downtown Dubai,Keto,Keto,Both,Daily,Digital Wallet,LinkedIn,625,15,3,5,5,4,4,4,3,4,4.35,2.4
+R0409,HealthPro,37,Female,Working Professional,Indian,JLT,Keto,Veg,Both,Weekly,Card,Other,725,11,4,5,5,4,3,5,4,4,4.7,2.05
+R0410,Student_Budget,19,Male,Part-time Worker,Indian,Academic City,Indian,Non-Veg,Both,Weekly,Digital Wallet,Other,351,10,5,4,5,4,2,5,3,4,4.3,2.25
+R0411,Occasional,41,Female,Student,Bangladeshi,Al Nahda,Arabic,Non-Veg,Dinner,Weekly,Card,Other,506,3,4,3,4,3,3,3,4,3,3.25,3.15
+R0412,ConveniencePro,25,Male,Working Professional,Indian,JVC,Arabic,Veg,Dinner,Daily,Digital Wallet,Other,457,5,3,3,4,5,2,4,4,3,3.9,2.5
+R0413,Occasional,40,Male,Working Professional,Bangladeshi,Al Nahda,Indian,Non-Veg,Dinner,Weekly,Cash,Other,249,6,3,2,2,1,2,5,1,2,2.45,2.65
+R0414,Student_Budget,21,Male,Student,Bangladeshi,Academic City,Indian,Vegan,Lunch,Weekly,Digital Wallet,Word of Mouth,338,12,4,5,2,3,1,3,3,5,3.45,1.85
+R0415,Student_Budget,21,Male,Student,Pakistani,Academic City,Mixed,Non-Veg,Lunch,Daily,Digital Wallet,Word of Mouth,306,11,4,4,4,3,3,4,4,3,3.8,2.6
+R0416,Student_Budget,21,Female,Student,Indian,Academic City,Indian,Veg,Dinner,Weekly,Cash,WhatsApp Group,295,6,5,4,3,4,2,5,4,2,4.1,2.25
+R0417,HealthPro,40,Male,Working Professional,Indian,Business Bay,Mediterranean,Vegan,Dinner,Monthly,Cash,LinkedIn,746,14,5,4,4,3,5,5,3,4,3.95,3.15
+R0418,HealthPro,35,Female,Working Professional,Indian,JLT,Indian,Non-Veg,Lunch,Monthly,Card,Other,551,10,2,3,4,3,2,4,4,5,3.5,2.35
+R0419,HealthPro,36,Female,Working Professional,Other,JLT,Indian,Veg,Both,Daily,Digital Wallet,Instagram,755,9,3,4,5,2,2,4,5,4,3.85,2.15
+R0420,Student_Budget,20,Female,Student,Sri Lankan,Deira,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,428,9,5,4,2,3,2,4,4,3,3.5,2.45
+R0421,Occasional,42,Male,Student,Indian,Karama,Other,Non-Veg,Dinner,Daily,Cash,Instagram,669,7,3,2,4,3,3,2,5,2,2.8,3.55
+R0422,Student_Budget,21,Female,Part-time Worker,Indian,Sharjah,Indian,Non-Veg,Dinner,Monthly,Digital Wallet,Other,378,10,5,5,4,5,3,4,4,2,4.5,2.4
+R0423,Student_Budget,23,Male,Student,Pakistani,Academic City,Pakistani,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,325,8,5,4,4,4,3,4,3,3,3.9,2.75
+R0424,Student_Budget,21,Female,Part-time Worker,Other,Academic City,Indian,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,344,11,5,4,1,4,2,4,4,4,3.55,2.45
+R0425,HealthPro,26,Female,Working Professional,Pakistani,JLT,Mediterranean,Vegan,Lunch,Monthly,Card,Word of Mouth,554,13,3,4,5,4,1,4,4,4,4.15,1.85
+R0426,HealthPro,30,Female,Working Professional,Pakistani,Business Bay,Mediterranean,Veg,Both,Weekly,Digital Wallet,Word of Mouth,648,12,2,5,5,3,3,4,3,4,4.15,1.95
+R0427,Student_Budget,18,Female,Part-time Worker,Indian,Academic City,Pakistani,Vegan,Lunch,Daily,Card,Word of Mouth,378,11,4,5,4,5,2,4,4,3,4.5,1.95
+R0428,Student_Budget,26,Male,Student,Pakistani,Deira,Pakistani,Vegan,Dinner,Weekly,Digital Wallet,WhatsApp Group,328,12,4,4,4,4,1,3,4,3,3.75,2.2
+R0429,HealthPro,24,Male,Student,Bangladeshi,Marina,Salads/Bowls,Non-Veg,Lunch,Monthly,Cash,Word of Mouth,632,13,2,5,4,3,2,4,5,4,4.2,1.65
+R0430,ConveniencePro,32,Female,Freelancer,Arab (UAE/GCC),Media City,Continental,Non-Veg,Both,Weekly,Digital Wallet,Instagram,454,9,3,5,5,5,2,5,3,4,4.8,1.6
+R0431,Student_Budget,22,Male,Student,Other,Deira,Pakistani,Vegan,Dinner,Monthly,Digital Wallet,WhatsApp Group,370,6,5,5,2,4,3,4,3,3,3.9,2.4
+R0432,Occasional,23,Male,Student,Arab (UAE/GCC),Deira,Other,Vegan,Both,Weekly,Card,Other,497,3,3,2,4,3,3,3,2,4,2.75,3.35
+R0433,Student_Budget,20,Female,Part-time Worker,Indian,Academic City,Indian,Non-Veg,Dinner,Weekly,Cash,Instagram,799,10,4,5,2,4,3,4,4,4,4.0,2.25
+R0434,Student_Budget,18,Male,Student,Bangladeshi,Sharjah,Mixed,Veg,Both,Monthly,Cash,WhatsApp Group,292,12,4,4,4,4,2,4,4,3,4.0,2.3
+R0435,HealthPro,28,Male,Working Professional,Filipino,Business Bay,Indian,Non-Veg,Lunch,Monthly,Card,Instagram,751,13,3,4,5,3,2,5,4,4,4.2,1.95
+R0436,Occasional,39,Female,Student,Pakistani,Al Nahda,Indian,Non-Veg,Dinner,Monthly,Card,Word of Mouth,826,5,2,4,4,4,4,2,3,5,3.4,3.0
+R0437,ConveniencePro,26,Male,Working Professional,Indian,Sheikh Zayed Rd,Indian,Non-Veg,Lunch,Daily,Card,Instagram,570,8,3,5,4,5,3,3,3,4,4.15,2.3
+R0438,Student_Budget,22,Male,Student,Filipino,Sharjah,Indian,Non-Veg,Dinner,Weekly,Card,Word of Mouth,276,10,4,5,3,4,3,4,5,3,4.25,2.25
+R0439,Occasional,43,Female,Freelancer,Indian,Other,Indian,Non-Veg,Both,Weekly,Cash,Other,452,6,5,2,4,4,5,4,3,3,3.3,4.05
+R0440,Student_Budget,22,Male,Student,Arab (UAE/GCC),Sharjah,Pakistani,Non-Veg,Lunch,Monthly,Card,Instagram,351,13,3,3,2,4,2,4,4,3,3.4,2.5
+R0441,HealthPro,31,Male,Working Professional,Bangladeshi,Downtown Dubai,Indian,Non-Veg,Lunch,Weekly,Card,LinkedIn,489,10,2,5,4,4,2,4,4,4,4.3,1.65
+R0442,HealthPro,31,Male,Working Professional,Indian,JLT,Mediterranean,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,727,11,3,4,5,4,3,5,5,4,4.5,2.25
+R0443,HealthPro,29,Female,Working Professional,Indian,Business Bay,Indian,Keto,Lunch,Weekly,Card,Instagram,783,13,2,5,4,2,3,4,5,5,4.0,1.95
+R0444,Occasional,30,Female,Other,Indian,Karama,Arabic,Vegan,Dinner,Weekly,Cash,Word of Mouth,567,3,4,4,4,3,4,3,3,3,3.45,3.1
+R0445,Student_Budget,23,Male,Student,Filipino,Academic City,Indian,Non-Veg,Both,Weekly,Card,Other,248,10,4,3,2,5,3,4,3,3,3.5,2.95
+R0446,Student_Budget,19,Male,Student,Pakistani,Sharjah,Indian,Non-Veg,Dinner,Daily,Cash,Word of Mouth,353,10,5,5,3,2,3,4,5,4,3.85,2.4
+R0447,ConveniencePro,26,Male,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Continental,Vegan,Both,Monthly,Digital Wallet,Word of Mouth,626,3,3,3,3,5,2,4,3,5,3.65,2.5
+R0448,Occasional,19,Female,Working Professional,Arab (UAE/GCC),Deira,Other,Veg,Dinner,Weekly,Digital Wallet,Other,395,2,4,2,2,4,3,3,4,1,2.85,3.5
+R0449,HealthPro,30,Male,Working Professional,Indian,Business Bay,Keto,Veg,Lunch,Weekly,Card,Instagram,656,9,1,4,5,4,2,5,4,4,4.4,1.65
+R0450,Student_Budget,21,Male,Student,Indian,Academic City,Sri Lankan,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,1194,11,3,4,1,2,2,4,4,3,3.15,2.15
+R0451,ConveniencePro,32,Female,Working Professional,Indian,Media City,Continental,Non-Veg,Lunch,Daily,Cash,Other,624,10,4,2,4,5,3,4,4,5,3.6,3.3
+R0452,ConveniencePro,26,Male,Working Professional,Other,Sheikh Zayed Rd,Arabic,Veg,Dinner,Monthly,Card,Instagram,1015,5,2,4,3,5,2,5,4,5,4.3,1.8
+R0453,Student_Budget,24,Female,Student,Sri Lankan,Al Quoz,Mixed,Non-Veg,Both,Daily,Card,Other,284,9,4,5,2,2,2,4,5,3,3.7,1.95
+R0454,ConveniencePro,28,Male,Working Professional,Pakistani,JVC,Indian,Veg,Lunch,Weekly,Cash,Word of Mouth,479,10,2,5,3,5,1,4,4,4,4.35,1.35
+R0455,Student_Budget,23,Female,Student,Indian,Sharjah,Indian,Veg,Lunch,Daily,Card,Word of Mouth,352,10,4,4,4,5,3,4,3,4,4.1,2.6
+R0456,Student_Budget,19,Female,Student,Indian,Deira,Sri Lankan,Veg,Dinner,Weekly,Card,Instagram,246,7,5,4,2,3,1,5,5,3,3.85,1.95
+R0457,Student_Budget,20,Male,Student,Indian,Sharjah,Indian,Veg,Dinner,Weekly,Cash,Other,397,9,5,4,5,5,2,5,4,4,4.6,2.25
+R0458,ConveniencePro,31,Female,Entrepreneur,Indian,DIFC,Arabic,Non-Veg,Lunch,Monthly,Cash,Google Search,786,3,2,4,3,5,2,4,3,5,3.95,2.0
+R0459,ConveniencePro,31,Male,Working Professional,Filipino,DIFC,Mixed,Non-Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,512,10,3,4,4,4,1,4,5,5,4.1,1.85
+R0460,HealthPro,33,Female,Freelancer,Sri Lankan,Marina,Salads/Bowls,Veg,Both,Monthly,Digital Wallet,Word of Mouth,555,8,4,5,5,5,3,5,5,4,5.0,2.05
+R0461,Student_Budget,19,Male,Student,Filipino,Sharjah,Sri Lankan,Non-Veg,Lunch,Monthly,Card,WhatsApp Group,352,11,5,5,3,5,2,4,4,2,4.35,2.1
+R0462,Student_Budget,18,Female,Student,Pakistani,Al Quoz,Indian,Veg,Lunch,Monthly,Card,Instagram,404,9,4,5,2,4,2,4,3,3,3.9,1.95
+R0463,ConveniencePro,27,Female,Working Professional,Pakistani,JVC,Mixed,Vegan,Both,Weekly,Cash,Instagram,60,11,3,5,4,5,2,4,2,4,4.3,1.8
+R0464,ConveniencePro,21,Male,Working Professional,Indian,Sheikh Zayed Rd,Continental,Vegan,Dinner,Monthly,Card,Word of Mouth,1004,10,2,3,4,5,2,4,5,5,4.0,2.35
+R0465,Student_Budget,23,Female,Student,Pakistani,Academic City,Pakistani,Non-Veg,Lunch,Monthly,Cash,Word of Mouth,301,11,5,4,5,4,3,4,3,3,4.05,2.75
+R0466,ConveniencePro,32,Female,Entrepreneur,Arab (UAE/GCC),Media City,Continental,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,487,8,1,3,5,5,1,5,3,5,4.2,1.7
+R0467,HealthPro,24,Female,Freelancer,Sri Lankan,Downtown Dubai,Salads/Bowls,Veg,Lunch,Monthly,Card,Word of Mouth,668,9,2,4,5,4,4,4,5,4,4.25,2.6
+R0468,Occasional,25,Male,Working Professional,Other,Other,Mixed,Non-Veg,Both,Weekly,Cash,Word of Mouth,215,4,5,3,4,4,3,3,3,3,3.35,3.3
+R0469,Student_Budget,20,Prefer not to say,Student,Bangladeshi,Al Quoz,Mixed,Veg,Both,Weekly,Cash,Word of Mouth,343,13,4,4,5,3,3,5,3,3,4.1,2.4
+R0470,HealthPro,30,Male,Freelancer,Indian,Downtown Dubai,Mediterranean,Non-Veg,Dinner,Monthly,Digital Wallet,LinkedIn,848,12,3,5,5,3,2,4,5,3,4.35,1.8
+R0471,Student_Budget,20,Male,Student,Pakistani,Academic City,Sri Lankan,Veg,Dinner,Monthly,Digital Wallet,WhatsApp Group,280,10,4,4,3,4,2,2,3,5,3.25,2.7
+R0472,HealthPro,29,Female,Working Professional,Bangladeshi,Downtown Dubai,Indian,Non-Veg,Both,Weekly,Digital Wallet,Other,697,10,2,4,5,5,3,5,4,3,4.6,2.1
+R0473,Student_Budget,21,Female,Student,Indian,Academic City,Mixed,Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,256,10,4,5,4,2,2,4,5,3,4.0,1.95
+R0474,HealthPro,28,Male,Freelancer,Bangladeshi,JLT,Keto,Keto,Lunch,Monthly,Cash,LinkedIn,594,8,2,4,5,3,2,3,4,3,3.7,2.2
+R0475,Student_Budget,19,Male,Student,Indian,Academic City,Pakistani,Non-Veg,Lunch,Monthly,Cash,Word of Mouth,283,11,3,4,3,3,2,3,4,3,3.4,2.35
+R0476,Student_Budget,24,Male,Student,Bangladeshi,Academic City,Indian,Veg,Lunch,Weekly,Card,Instagram,332,8,4,5,3,4,2,4,4,4,4.15,1.95
+R0477,ConveniencePro,30,Female,Working Professional,Bangladeshi,DIFC,Indian,Veg,Both,Monthly,Cash,Google Search,402,6,4,3,3,5,2,4,3,5,3.65,2.65
+R0478,HealthPro,31,Male,Freelancer,Bangladeshi,Downtown Dubai,Keto,Vegan,Lunch,Monthly,Card,Word of Mouth,623,11,3,4,4,5,2,5,5,3,4.55,1.95
+R0479,ConveniencePro,30,Male,Working Professional,Indian,DIFC,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Other,374,7,3,5,3,4,2,3,3,4,3.8,2.0
+R0480,Occasional,36,Male,Working Professional,Indian,Deira,Indian,Veg,Lunch,Daily,Digital Wallet,Instagram,620,4,4,4,2,1,4,3,3,3,2.75,3.1
+R0481,Student_Budget,24,Female,Student,Indian,Academic City,Sri Lankan,Veg,Lunch,Weekly,Digital Wallet,Instagram,357,8,5,4,2,3,1,4,3,4,3.4,2.15
+R0482,Student_Budget,22,Male,Student,Bangladeshi,Academic City,Pakistani,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,322,12,5,4,3,3,3,4,4,2,3.65,2.75
+R0483,Student_Budget,23,Male,Student,Other,Al Quoz,Indian,Non-Veg,Both,Weekly,Cash,Instagram,393,11,5,3,3,4,3,4,4,4,3.55,3.1
+R0484,Student_Budget,24,Female,Part-time Worker,Bangladeshi,Academic City,Pakistani,Veg,Dinner,Weekly,Cash,Other,383,8,5,5,3,3,1,3,4,3,3.7,2.0
+R0485,HealthPro,28,Male,Student,Indian,JLT,Mediterranean,Non-Veg,Both,Monthly,Digital Wallet,Instagram,579,12,3,5,5,5,2,4,5,3,4.75,1.8
+R0486,ConveniencePro,25,Female,Working Professional,Bangladeshi,Media City,Mixed,Non-Veg,Lunch,Weekly,Digital Wallet,Google Search,317,5,3,4,5,5,3,4,3,5,4.25,2.45
+R0487,Occasional,35,Male,Freelancer,Pakistani,Al Nahda,Mixed,Veg,Lunch,Weekly,Digital Wallet,Other,241,8,1,2,2,2,5,3,2,2,2.25,3.65
+R0488,HealthPro,28,Male,Working Professional,Filipino,JLT,Salads/Bowls,Veg,Lunch,Weekly,Digital Wallet,Other,664,14,4,5,4,3,3,4,4,3,4.1,2.25
+R0489,ConveniencePro,27,Female,Working Professional,Indian,DIFC,Indian,Vegan,Both,Weekly,Card,Instagram,636,8,2,2,3,4,3,4,3,4,3.15,3.0
+R0490,Student_Budget,20,Male,Student,Indian,Deira,Sri Lankan,Vegan,Lunch,Monthly,Digital Wallet,Word of Mouth,422,10,4,4,3,2,4,4,2,3,3.25,2.9
+R0491,Student_Budget,23,Female,Part-time Worker,Bangladeshi,Al Quoz,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,387,10,5,3,3,5,3,4,3,4,3.65,3.1
+R0492,Occasional,39,Female,Working Professional,Indian,Deira,Mixed,Vegan,Dinner,Weekly,Card,Instagram,520,2,3,1,5,3,5,2,3,1,2.45,4.5
+R0493,Student_Budget,21,Male,Student,Indian,Deira,Mixed,Veg,Lunch,Daily,Cash,Word of Mouth,347,12,5,4,3,4,2,5,5,4,4.2,2.25
+R0494,HealthPro,25,Female,Working Professional,Pakistani,Downtown Dubai,Salads/Bowls,Vegan,Dinner,Monthly,Digital Wallet,Other,625,11,2,5,5,4,2,5,3,5,4.6,1.45
+R0495,HealthPro,37,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Keto,Both,Monthly,Card,Word of Mouth,736,14,1,3,4,4,3,5,4,3,3.95,2.3
+R0496,ConveniencePro,31,Male,Working Professional,Indian,DIFC,Mixed,Non-Veg,Dinner,Weekly,Cash,Instagram,547,8,2,5,3,5,1,4,3,5,4.25,1.35
+R0497,Occasional,40,Male,Freelancer,Arab (UAE/GCC),Karama,Mixed,Vegan,Lunch,Daily,Cash,Other,342,5,5,3,4,4,3,2,3,5,3.1,3.5
+R0498,ConveniencePro,27,Male,Working Professional,Other,Media City,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,554,9,2,5,5,5,2,5,4,5,4.9,1.45
+R0499,ConveniencePro,28,Male,Working Professional,Other,Media City,Indian,Veg,Dinner,Monthly,Card,Word of Mouth,590,8,3,4,3,5,3,5,3,5,4.2,2.25
+R0500,HealthPro,30,Prefer not to say,Freelancer,Bangladeshi,Marina,Indian,Keto,Lunch,Monthly,Digital Wallet,Instagram,533,11,4,5,2,2,3,5,3,4,3.75,2.05
+R0501,HealthPro,31,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Veg,Both,Monthly,Cash,LinkedIn,684,12,4,4,5,3,3,4,5,4,4.05,2.6
+R0502,HealthPro,32,Female,Working Professional,Indian,Downtown Dubai,Indian,Vegan,Both,Weekly,Card,LinkedIn,718,15,1,4,5,4,2,4,5,4,4.25,1.85
+R0503,Student_Budget,18,Female,Student,Indian,Sharjah,Indian,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,303,12,5,5,3,4,3,5,5,5,4.5,2.2
+R0504,Student_Budget,25,Male,Student,Other,Deira,Sri Lankan,Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,388,12,5,4,3,3,2,4,5,4,3.75,2.45
+R0505,Occasional,41,Female,Student,Filipino,Deira,Mixed,Veg,Dinner,Weekly,Digital Wallet,Instagram,493,1,4,3,2,4,2,5,2,4,3.45,2.45
+R0506,Student_Budget,25,Female,Student,Arab (UAE/GCC),Academic City,Indian,Non-Veg,Dinner,Weekly,Card,WhatsApp Group,60,9,4,1,3,2,3,3,3,4,2.2,3.85
+R0507,Student_Budget,20,Prefer not to say,Student,Indian,Academic City,Sri Lankan,Non-Veg,Lunch,Weekly,Card,Other,302,7,5,3,3,4,2,3,5,3,3.4,3.0
+R0508,Student_Budget,26,Female,Student,Sri Lankan,Deira,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,300,8,5,4,2,3,2,4,5,2,3.6,2.45
+R0509,Occasional,37,Male,Other,Filipino,Other,Other,Non-Veg,Dinner,Weekly,Cash,Other,150,2,3,3,5,1,4,1,5,4,2.6,3.7
+R0510,Student_Budget,18,Male,Student,Pakistani,Al Quoz,Indian,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,323,11,5,4,2,2,2,3,4,4,3.05,2.65
+R0511,HealthPro,29,Male,Student,Pakistani,Downtown Dubai,Mediterranean,Veg,Both,Monthly,Card,Other,1221,13,2,5,5,4,3,5,5,3,4.8,1.75
+R0512,Student_Budget,24,Female,Student,Indian,Deira,Indian,Veg,Lunch,Monthly,Card,WhatsApp Group,385,12,4,4,3,4,3,4,3,3,3.75,2.6
+R0513,ConveniencePro,24,Female,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Mixed,Non-Veg,Lunch,Weekly,Digital Wallet,Google Search,636,6,2,5,3,4,1,5,5,5,4.5,1.15
+R0514,ConveniencePro,27,Female,Working Professional,Bangladeshi,Sheikh Zayed Rd,Continental,Veg,Dinner,Monthly,Digital Wallet,Instagram,533,9,2,3,4,4,2,4,4,5,3.7,2.35
+R0515,Student_Budget,34,Female,Student,Indian,Academic City,Indian,Non-Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,339,12,5,4,2,3,3,3,4,5,3.25,2.95
+R0516,Student_Budget,26,Female,Student,Indian,Sharjah,Pakistani,Non-Veg,Dinner,Weekly,Digital Wallet,Instagram,323,8,5,5,4,2,1,4,2,3,3.7,1.8
+R0517,ConveniencePro,28,Female,Entrepreneur,Other,Media City,Continental,Non-Veg,Lunch,Weekly,Digital Wallet,Google Search,455,4,3,3,4,5,3,5,2,4,3.95,2.6
+R0518,Student_Budget,38,Prefer not to say,Student,Arab (UAE/GCC),Al Quoz,Mixed,Non-Veg,Lunch,Monthly,Cash,Instagram,321,7,4,5,3,3,3,3,5,4,3.8,2.45
+R0519,HealthPro,34,Male,Working Professional,Indian,Business Bay,Keto,Vegan,Both,Monthly,Card,Word of Mouth,733,11,2,4,5,4,2,3,4,3,3.9,2.2
+R0520,Occasional,32,Male,Freelancer,Filipino,Other,Indian,Veg,Dinner,Daily,Card,Word of Mouth,575,5,5,2,5,1,4,4,3,2,2.85,3.75
+R0521,Student_Budget,24,Female,Part-time Worker,Arab (UAE/GCC),Sharjah,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,413,10,4,3,3,3,1,5,2,3,3.4,2.15
+R0522,ConveniencePro,26,Female,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Mixed,Veg,Lunch,Weekly,Cash,Google Search,631,5,3,3,3,5,2,4,4,5,3.75,2.5
+R0523,Occasional,51,Female,Other,Pakistani,Deira,Indian,Non-Veg,Lunch,Daily,Cash,Other,917,5,2,4,4,3,4,5,2,3,3.85,2.4
+R0524,ConveniencePro,24,Male,Entrepreneur,Indian,Sheikh Zayed Rd,Arabic,Vegan,Lunch,Monthly,Card,Word of Mouth,488,5,2,4,4,5,3,3,1,5,3.65,2.5
+R0525,Student_Budget,23,Prefer not to say,Student,Sri Lankan,Al Quoz,Pakistani,Veg,Lunch,Weekly,Card,WhatsApp Group,388,9,5,5,3,3,2,4,4,2,3.95,2.1
+R0526,Occasional,30,Female,Working Professional,Filipino,Karama,Mixed,Non-Veg,Lunch,Daily,Card,Instagram,571,4,2,2,2,3,4,3,4,2,2.65,3.5
+R0527,ConveniencePro,32,Female,Working Professional,Arab (UAE/GCC),Media City,Indian,Veg,Dinner,Daily,Digital Wallet,Word of Mouth,449,8,2,5,4,5,1,3,4,5,4.25,1.55
+R0528,Occasional,32,Female,Student,Arab (UAE/GCC),Al Nahda,Mixed,Veg,Dinner,Monthly,Card,Other,442,5,4,1,4,3,4,3,4,3,2.65,4.15
+R0529,ConveniencePro,25,Male,Working Professional,Indian,JVC,Mixed,Non-Veg,Dinner,Daily,Digital Wallet,Word of Mouth,588,9,4,3,5,5,2,5,3,5,4.2,2.45
+R0530,Student_Budget,23,Male,Student,Pakistani,Academic City,Sri Lankan,Non-Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,404,10,5,5,3,2,2,4,3,4,3.65,2.1
+R0531,ConveniencePro,30,Male,Entrepreneur,Other,DIFC,Mixed,Vegan,Dinner,Monthly,Card,Other,640,5,2,4,4,5,2,4,5,5,4.3,2.0
+R0532,Student_Budget,28,Male,Student,Other,Sharjah,Mixed,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,362,10,4,5,3,3,3,3,3,3,3.6,2.45
+R0533,HealthPro,39,Female,Working Professional,Other,Business Bay,Keto,Vegan,Dinner,Monthly,Card,LinkedIn,512,15,3,4,4,3,3,4,4,3,3.8,2.45
+R0534,ConveniencePro,25,Male,Working Professional,Filipino,Sheikh Zayed Rd,Mixed,Veg,Dinner,Daily,Card,Instagram,588,8,2,5,3,5,2,5,4,5,4.6,1.45
+R0535,Occasional,40,Female,Student,Sri Lankan,Karama,Mixed,Non-Veg,Both,Daily,Digital Wallet,Instagram,295,6,3,2,2,3,5,3,5,4,2.75,3.95
+R0536,Student_Budget,23,Female,Student,Indian,Al Quoz,Sri Lankan,Non-Veg,Dinner,Monthly,Digital Wallet,WhatsApp Group,351,11,4,5,3,2,1,3,3,4,3.4,1.85
+R0537,HealthPro,32,Male,Working Professional,Other,Downtown Dubai,Indian,Non-Veg,Dinner,Weekly,Card,Instagram,569,14,3,5,5,4,2,4,4,4,4.45,1.8
+R0538,Occasional,33,Male,Working Professional,Bangladeshi,Karama,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,745,4,5,2,3,2,3,4,3,2,2.75,3.45
+R0539,Occasional,28,Prefer not to say,Working Professional,Indian,Al Nahda,Indian,Non-Veg,Dinner,Daily,Digital Wallet,Word of Mouth,393,5,3,3,5,2,3,4,5,4,3.55,2.8
+R0540,Occasional,45,Female,Working Professional,Pakistani,Deira,Mixed,Vegan,Both,Weekly,Cash,Word of Mouth,331,9,4,3,2,3,4,3,2,3,2.75,3.45
+R0541,Student_Budget,25,Prefer not to say,Part-time Worker,Other,Academic City,Indian,Vegan,Both,Monthly,Cash,Word of Mouth,263,10,5,4,3,4,3,4,4,5,3.85,2.75
+R0542,Student_Budget,20,Male,Student,Indian,Deira,Indian,Non-Veg,Both,Monthly,Card,WhatsApp Group,329,11,4,4,3,3,2,3,3,3,3.3,2.5
+R0543,Student_Budget,21,Female,Part-time Worker,Indian,Deira,Pakistani,Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,419,8,4,4,3,3,3,4,5,4,3.75,2.6
+R0544,Student_Budget,22,Male,Student,Sri Lankan,Deira,Sri Lankan,Non-Veg,Dinner,Weekly,Cash,Instagram,325,13,4,4,3,5,3,3,2,4,3.6,2.8
+R0545,HealthPro,28,Male,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Non-Veg,Both,Monthly,Card,Other,667,9,2,4,5,5,2,5,4,4,4.6,1.8
+R0546,HealthPro,28,Female,Working Professional,Other,Downtown Dubai,Keto,Keto,Lunch,Monthly,Card,Instagram,282,11,1,3,1,1,4,3,4,4,2.4,3.0
+R0547,Occasional,41,Female,Working Professional,Filipino,Karama,Indian,Non-Veg,Both,Daily,Cash,Other,525,8,5,1,4,3,3,4,4,4,2.9,3.8
+R0548,Student_Budget,24,Female,Student,Indian,Deira,Indian,Veg,Lunch,Monthly,Card,Instagram,278,9,5,4,4,5,1,4,4,3,4.2,2.15
+R0549,HealthPro,32,Prefer not to say,Freelancer,Indian,Business Bay,Indian,Veg,Dinner,Daily,Card,LinkedIn,496,12,3,5,5,4,2,5,4,4,4.7,1.6
+R0550,Occasional,43,Male,Working Professional,Indian,Deira,Other,Non-Veg,Both,Daily,Cash,Other,556,3,3,1,3,4,4,2,3,4,2.35,4.2
+R0551,ConveniencePro,26,Male,Working Professional,Indian,JVC,Mixed,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,528,8,2,5,3,5,2,2,3,5,3.75,2.05
+R0552,Student_Budget,18,Male,Student,Indian,Sharjah,Indian,Veg,Lunch,Daily,Cash,Other,850,7,4,4,3,3,3,4,4,3,3.65,2.6
+R0553,Student_Budget,18,Female,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,385,9,5,4,3,3,3,5,4,4,3.9,2.55
+R0554,Occasional,30,Male,Freelancer,Indian,Other,Arabic,Non-Veg,Lunch,Monthly,Card,Other,751,8,4,2,4,4,3,3,2,3,2.95,3.5
+R0555,Occasional,44,Male,Working Professional,Indian,Deira,Other,Veg,Dinner,Daily,Cash,Word of Mouth,323,6,4,2,5,4,4,3,3,3,3.2,3.8
+R0556,HealthPro,28,Female,Freelancer,Indian,Downtown Dubai,Keto,Non-Veg,Both,Monthly,Cash,Word of Mouth,771,11,3,5,5,3,2,5,4,4,4.5,1.6
+R0557,Student_Budget,20,Male,Student,Filipino,Sharjah,Pakistani,Non-Veg,Both,Monthly,Card,Other,243,5,4,5,4,3,2,4,4,4,4.1,1.95
+R0558,Student_Budget,25,Female,Student,Indian,Deira,Indian,Non-Veg,Both,Weekly,Card,WhatsApp Group,719,11,4,4,3,4,3,4,3,3,3.75,2.6
+R0559,Student_Budget,22,Male,Part-time Worker,Arab (UAE/GCC),Deira,Sri Lankan,Non-Veg,Both,Monthly,Cash,Instagram,333,8,4,4,3,2,1,3,5,3,3.3,2.2
+R0560,HealthPro,28,Male,Working Professional,Indian,Downtown Dubai,Keto,Veg,Both,Weekly,Digital Wallet,LinkedIn,1043,14,4,5,5,3,3,4,4,4,4.25,2.25
+R0561,Student_Budget,19,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,302,7,5,4,1,3,3,5,4,3,3.6,2.55
+R0562,Student_Budget,19,Female,Part-time Worker,Indian,Academic City,Indian,Veg,Lunch,Monthly,Cash,Word of Mouth,277,8,4,4,2,3,2,4,2,3,3.3,2.3
+R0563,Occasional,48,Female,Student,Arab (UAE/GCC),Deira,Other,Non-Veg,Lunch,Daily,Cash,Instagram,450,3,3,4,3,4,4,2,4,2,3.35,3.15
+R0564,HealthPro,27,Male,Working Professional,Indian,JLT,Mediterranean,Veg,Both,Weekly,Digital Wallet,Word of Mouth,2200,15,1,4,5,3,4,3,5,4,3.8,2.65
+R0565,HealthPro,34,Female,Working Professional,Filipino,Downtown Dubai,Mediterranean,Vegan,Lunch,Weekly,Digital Wallet,Other,2200,13,4,4,5,3,4,5,5,4,4.3,2.7
+R0566,HealthPro,34,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Non-Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,619,14,3,4,5,4,2,3,4,4,3.9,2.35
+R0567,ConveniencePro,27,Male,Working Professional,Indian,JVC,Continental,Non-Veg,Dinner,Monthly,Cash,Other,521,6,2,3,4,5,2,3,4,4,3.65,2.55
+R0568,HealthPro,31,Prefer not to say,Working Professional,Pakistani,JLT,Salads/Bowls,Keto,Lunch,Weekly,Card,LinkedIn,486,10,2,4,5,4,3,4,5,3,4.25,2.3
+R0569,Student_Budget,19,Female,Part-time Worker,Indian,Academic City,Mixed,Non-Veg,Dinner,Weekly,Digital Wallet,Instagram,369,9,4,4,2,3,2,3,3,3,3.15,2.5
+R0570,Occasional,34,Female,Other,Arab (UAE/GCC),Al Nahda,Arabic,Non-Veg,Both,Weekly,Card,Word of Mouth,184,5,2,3,4,2,3,4,3,4,3.2,2.65
+R0571,Student_Budget,22,Female,Student,Indian,Academic City,Pakistani,Veg,Lunch,Monthly,Card,Word of Mouth,368,12,5,4,5,3,3,4,4,3,3.95,2.75
+R0572,HealthPro,37,Male,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Non-Veg,Both,Weekly,Card,Word of Mouth,587,8,2,5,5,4,4,5,4,4,4.7,2.05
+R0573,Student_Budget,25,Female,Student,Sri Lankan,Academic City,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,310,9,4,3,3,3,2,4,4,4,3.35,2.65
+R0574,Student_Budget,23,Male,Student,Other,Academic City,Pakistani,Non-Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,366,10,5,4,4,2,3,2,5,3,3.2,3.15
+R0575,Occasional,47,Male,Student,Pakistani,Other,Arabic,Veg,Dinner,Daily,Card,Instagram,679,2,2,1,3,3,2,4,4,2,2.75,3.05
+R0576,HealthPro,31,Female,Freelancer,Indian,Marina,Mediterranean,Vegan,Lunch,Monthly,Digital Wallet,LinkedIn,661,12,2,4,5,4,2,5,5,4,4.5,1.8
+R0577,HealthPro,29,Male,Working Professional,Indian,Downtown Dubai,Indian,Keto,Lunch,Monthly,Cash,LinkedIn,592,10,3,5,5,4,3,4,5,5,4.55,2.1
+R0578,Student_Budget,18,Male,Student,Bangladeshi,Deira,Indian,Non-Veg,Lunch,Daily,Card,Instagram,330,4,3,3,4,3,3,4,5,3,3.6,2.8
+R0579,HealthPro,30,Female,Working Professional,Arab (UAE/GCC),Business Bay,Salads/Bowls,Vegan,Lunch,Weekly,Card,LinkedIn,817,11,3,5,5,2,4,5,5,4,4.4,2.2
+R0580,ConveniencePro,30,Male,Working Professional,Pakistani,Media City,Mixed,Vegan,Both,Daily,Digital Wallet,Other,709,7,3,5,4,4,2,4,4,4,4.3,1.8
+R0581,HealthPro,21,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Keto,Both,Monthly,Card,Instagram,644,14,3,4,5,3,4,4,4,4,3.95,2.75
+R0582,HealthPro,39,Male,Student,Indian,Downtown Dubai,Keto,Non-Veg,Lunch,Daily,Card,Instagram,554,15,2,5,5,5,2,4,5,4,4.75,1.65
+R0583,Occasional,44,Prefer not to say,Student,Other,Al Nahda,Indian,Non-Veg,Both,Daily,Card,Word of Mouth,550,6,4,1,4,2,5,5,2,4,2.75,4.05
+R0584,HealthPro,39,Male,Working Professional,Other,Marina,Salads/Bowls,Vegan,Both,Monthly,Card,Other,558,13,3,5,5,3,2,4,4,4,4.25,1.8
+R0585,ConveniencePro,35,Female,Working Professional,Indian,Sheikh Zayed Rd,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Google Search,402,8,3,4,5,4,1,4,2,5,3.95,1.85
+R0586,Student_Budget,26,Male,Part-time Worker,Sri Lankan,Al Quoz,Sri Lankan,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,353,7,4,4,3,4,4,4,5,4,3.95,2.9
+R0587,Student_Budget,21,Male,Student,Pakistani,Academic City,Mixed,Non-Veg,Dinner,Weekly,Card,Word of Mouth,251,7,5,5,4,4,3,4,4,4,4.3,2.4
+R0588,HealthPro,37,Female,Student,Indian,Business Bay,Salads/Bowls,Veg,Lunch,Weekly,Card,Other,60,11,2,4,5,5,3,3,4,4,4.1,2.5
+R0589,Student_Budget,22,Male,Part-time Worker,Indian,Academic City,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,309,6,5,4,4,4,1,4,3,3,3.9,2.15
+R0590,Student_Budget,20,Male,Student,Pakistani,Academic City,Indian,Vegan,Dinner,Weekly,Digital Wallet,Instagram,365,7,3,4,2,5,2,4,5,3,4.0,2.15
+R0591,Occasional,31,Male,Working Professional,Indian,Other,Mixed,Veg,Dinner,Daily,Digital Wallet,Other,472,6,2,3,4,3,5,4,2,2,3.3,3.25
+R0592,Student_Budget,23,Male,Student,Pakistani,Academic City,Pakistani,Non-Veg,Dinner,Weekly,Cash,Instagram,270,9,5,3,3,3,3,4,3,3,3.25,3.1
+R0593,Student_Budget,24,Male,Student,Pakistani,Al Quoz,Indian,Non-Veg,Both,Weekly,Cash,WhatsApp Group,361,8,5,5,4,3,2,5,3,4,4.25,1.9
+R0594,ConveniencePro,46,Male,Working Professional,Indian,Media City,Indian,Non-Veg,Lunch,Monthly,Cash,Google Search,544,5,3,4,3,4,3,3,4,5,3.6,2.65
+R0595,ConveniencePro,32,Female,Entrepreneur,Indian,Media City,Mixed,Non-Veg,Dinner,Weekly,Cash,Google Search,562,6,3,4,1,5,2,5,4,5,4.0,1.95
+R0596,Occasional,35,Female,Working Professional,Indian,Other,Indian,Veg,Lunch,Daily,Card,Word of Mouth,570,2,3,1,3,2,4,2,3,1,1.95,4.2
+R0597,Student_Budget,23,Female,Student,Sri Lankan,Academic City,Sri Lankan,Non-Veg,Dinner,Weekly,Card,Word of Mouth,359,12,4,3,4,4,2,3,4,3,3.45,2.85
+R0598,Student_Budget,22,Male,Student,Pakistani,Academic City,Indian,Non-Veg,Lunch,Monthly,Cash,Other,310,10,5,4,2,4,1,4,4,3,3.7,2.15
+R0599,Student_Budget,20,Male,Part-time Worker,Arab (UAE/GCC),Al Quoz,Indian,Veg,Dinner,Weekly,Digital Wallet,WhatsApp Group,391,9,4,5,3,3,2,4,4,3,3.95,1.95
+R0600,Student_Budget,21,Male,Student,Indian,Deira,Mixed,Non-Veg,Lunch,Weekly,Card,Word of Mouth,300,10,5,5,3,3,1,4,3,2,3.85,1.8
+R0601,Student_Budget,20,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,355,11,5,4,2,4,2,3,4,3,3.45,2.65
+R0602,HealthPro,36,Male,Working Professional,Indian,Business Bay,Mediterranean,Keto,Both,Monthly,Card,Instagram,598,9,3,4,4,5,2,5,4,4,4.45,1.95
+R0603,Student_Budget,22,Male,Student,Indian,Academic City,Indian,Non-Veg,Dinner,Monthly,Card,WhatsApp Group,468,11,5,3,4,3,2,5,3,3,3.65,2.6
+R0604,HealthPro,22,Male,Working Professional,Indian,Marina,Mediterranean,Veg,Both,Monthly,Card,Instagram,805,9,1,4,4,4,2,5,3,4,4.15,1.65
+R0605,Student_Budget,24,Female,Student,Pakistani,Al Quoz,Pakistani,Veg,Both,Weekly,Cash,Instagram,354,8,4,4,3,4,3,4,3,4,3.75,2.6
+R0606,Student_Budget,21,Female,Student,Indian,Deira,Indian,Veg,Both,Monthly,Cash,Other,322,8,5,5,3,4,2,5,3,3,4.3,1.9
+R0607,Student_Budget,22,Male,Student,Other,Academic City,Sri Lankan,Vegan,Dinner,Daily,Card,Instagram,381,8,5,4,3,3,3,3,4,5,3.4,2.95
+R0608,Occasional,33,Female,Student,Arab (UAE/GCC),Karama,Indian,Non-Veg,Lunch,Daily,Card,Instagram,666,6,5,3,2,4,4,2,3,4,2.8,3.8
+R0609,HealthPro,33,Female,Working Professional,Filipino,Marina,Salads/Bowls,Non-Veg,Dinner,Weekly,Card,Instagram,507,6,2,4,5,4,3,5,5,4,4.5,2.1
+R0610,HealthPro,26,Male,Student,Indian,Business Bay,Keto,Non-Veg,Both,Monthly,Card,Instagram,660,10,2,5,5,4,1,5,5,4,4.8,1.15
+R0611,HealthPro,31,Male,Working Professional,Arab (UAE/GCC),Downtown Dubai,Salads/Bowls,Veg,Both,Weekly,Cash,Word of Mouth,737,9,2,4,4,3,2,4,5,4,3.9,2.0
+R0612,HealthPro,31,Male,Working Professional,Indian,JLT,Indian,Vegan,Both,Monthly,Cash,Instagram,751,13,2,4,5,5,3,4,3,4,4.25,2.3
+R0613,ConveniencePro,26,Prefer not to say,Entrepreneur,Other,Sheikh Zayed Rd,Arabic,Vegan,Dinner,Monthly,Card,Word of Mouth,578,7,4,3,3,5,1,4,3,3,3.65,2.35
+R0614,HealthPro,29,Male,Freelancer,Arab (UAE/GCC),JLT,Salads/Bowls,Vegan,Dinner,Monthly,Card,Word of Mouth,372,12,3,5,5,4,3,5,4,4,4.7,1.9
+R0615,Student_Budget,20,Female,Student,Sri Lankan,Academic City,Sri Lankan,Non-Veg,Both,Monthly,Card,Instagram,412,8,4,4,4,3,3,4,3,3,3.7,2.6
+R0616,Occasional,27,Male,Freelancer,Bangladeshi,Al Nahda,Other,Veg,Dinner,Weekly,Card,Other,412,3,2,1,3,5,3,3,4,2,2.9,3.55
+R0617,Student_Budget,19,Female,Student,Indian,Academic City,Pakistani,Veg,Dinner,Weekly,Card,WhatsApp Group,292,13,4,4,3,3,2,4,5,3,3.75,2.3
+R0618,Student_Budget,36,Female,Student,Other,Sharjah,Indian,Non-Veg,Both,Monthly,Cash,WhatsApp Group,293,10,5,3,4,3,2,5,4,2,3.75,2.6
+R0619,Student_Budget,22,Male,Student,Bangladeshi,Al Quoz,Indian,Veg,Dinner,Weekly,Card,WhatsApp Group,369,10,4,5,3,3,2,5,3,4,4.1,1.75
+R0620,Student_Budget,23,Female,Student,Sri Lankan,Deira,Pakistani,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,216,9,4,4,4,5,2,5,4,5,4.45,2.1
+R0621,Occasional,33,Female,Student,Arab (UAE/GCC),Other,Arabic,Veg,Lunch,Daily,Cash,Other,206,3,2,3,4,4,4,5,5,2,4.05,2.75
+R0622,Student_Budget,22,Male,Part-time Worker,Indian,Sharjah,Indian,Non-Veg,Dinner,Monthly,Card,Instagram,251,14,3,4,3,2,3,5,4,3,3.7,2.25
+R0623,Occasional,31,Male,Student,Filipino,Other,Indian,Non-Veg,Dinner,Daily,Cash,Instagram,530,6,5,4,3,2,5,2,4,2,2.95,3.75
+R0624,HealthPro,30,Male,Working Professional,Bangladeshi,Downtown Dubai,Mediterranean,Vegan,Both,Weekly,Card,Word of Mouth,727,9,2,4,5,4,2,5,5,5,4.5,1.8
+R0625,Student_Budget,18,Female,Part-time Worker,Arab (UAE/GCC),Academic City,Mixed,Non-Veg,Lunch,Monthly,Cash,Word of Mouth,285,7,4,5,1,3,2,4,4,5,3.65,1.95
+R0626,ConveniencePro,29,Prefer not to say,Entrepreneur,Indian,Media City,Mixed,Veg,Dinner,Weekly,Card,Google Search,556,5,3,3,3,5,2,4,3,5,3.65,2.5
+R0627,Student_Budget,24,Female,Student,Bangladeshi,Al Quoz,Indian,Veg,Lunch,Weekly,Cash,Word of Mouth,323,7,4,4,2,4,1,4,4,4,3.7,2.0
+R0628,HealthPro,34,Female,Working Professional,Filipino,Downtown Dubai,Salads/Bowls,Non-Veg,Lunch,Monthly,Card,LinkedIn,764,11,2,4,5,2,2,4,5,3,3.85,2.0
+R0629,Student_Budget,34,Male,Student,Indian,Sharjah,Sri Lankan,Non-Veg,Lunch,Monthly,Cash,Word of Mouth,332,9,4,3,4,3,2,4,5,4,3.6,2.65
+R0630,Student_Budget,19,Male,Part-time Worker,Indian,Al Quoz,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,274,5,4,5,4,3,1,5,4,4,4.35,1.45
+R0631,Student_Budget,22,Male,Student,Indian,Academic City,Mixed,Non-Veg,Dinner,Weekly,Cash,Word of Mouth,1133,11,2,2,5,5,2,3,5,4,3.6,2.9
+R0632,ConveniencePro,23,Male,Entrepreneur,Pakistani,DIFC,Arabic,Non-Veg,Lunch,Daily,Cash,Word of Mouth,582,6,3,5,4,5,1,3,3,4,4.15,1.7
+R0633,Student_Budget,21,Female,Student,Pakistani,Academic City,Pakistani,Non-Veg,Both,Weekly,Cash,Instagram,308,11,5,5,3,4,1,3,4,5,3.9,2.0
+R0634,Student_Budget,21,Prefer not to say,Student,Filipino,Academic City,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,Other,265,10,4,4,3,4,3,4,4,3,3.85,2.6
+R0635,Student_Budget,23,Female,Student,Sri Lankan,Academic City,Indian,Non-Veg,Dinner,Weekly,Card,Word of Mouth,181,7,5,5,3,3,2,4,5,3,4.05,2.1
+R0636,ConveniencePro,26,Male,Entrepreneur,Filipino,Media City,Mixed,Vegan,Dinner,Monthly,Digital Wallet,Instagram,523,4,2,3,3,5,3,4,4,4,3.75,2.65
+R0637,Student_Budget,21,Male,Student,Indian,Academic City,Mixed,Non-Veg,Dinner,Weekly,Card,Other,393,10,4,5,5,5,3,4,4,5,4.65,2.25
+R0638,Occasional,23,Female,Student,Indian,Al Nahda,Indian,Non-Veg,Both,Daily,Cash,Instagram,572,5,4,4,3,4,1,2,4,5,3.35,2.4
+R0639,ConveniencePro,30,Female,Working Professional,Indian,Sheikh Zayed Rd,Indian,Veg,Both,Monthly,Digital Wallet,Google Search,516,6,3,3,4,4,2,3,4,4,3.45,2.7
+R0640,Student_Budget,25,Male,Student,Filipino,Sharjah,Pakistani,Vegan,Lunch,Weekly,Card,Instagram,382,7,5,4,4,3,2,4,4,4,3.8,2.45
+R0641,ConveniencePro,37,Male,Working Professional,Arab (UAE/GCC),JVC,Arabic,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,484,7,2,4,4,5,2,4,3,4,4.1,2.0
+R0642,HealthPro,24,Male,Working Professional,Filipino,Downtown Dubai,Salads/Bowls,Veg,Dinner,Monthly,Digital Wallet,Instagram,650,12,2,4,5,4,2,4,4,3,4.15,2.0
+R0643,Occasional,34,Male,Other,Indian,Deira,Indian,Non-Veg,Dinner,Daily,Cash,Instagram,550,3,4,2,3,4,5,3,4,1,3.0,4.1
+R0644,Student_Budget,19,Female,Student,Indian,Deira,Indian,Non-Veg,Dinner,Weekly,Card,Word of Mouth,260,12,5,5,1,4,2,5,4,4,4.1,1.9
+R0645,HealthPro,32,Male,Student,Indian,Downtown Dubai,Mediterranean,Veg,Lunch,Monthly,Digital Wallet,Other,1136,14,2,5,5,4,4,5,5,3,4.8,2.05
+R0646,HealthPro,27,Male,Working Professional,Arab (UAE/GCC),Business Bay,Mediterranean,Keto,Both,Weekly,Digital Wallet,Word of Mouth,554,14,4,4,4,4,2,4,3,3,3.9,2.3
+R0647,Student_Budget,22,Female,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Daily,Card,Word of Mouth,357,10,5,4,4,3,1,5,3,4,3.95,1.95
+R0648,Student_Budget,20,Female,Student,Filipino,Academic City,Pakistani,Vegan,Both,Weekly,Cash,Instagram,313,8,5,4,4,4,2,4,5,3,4.1,2.45
+R0649,Student_Budget,26,Female,Part-time Worker,Indian,Academic City,Indian,Non-Veg,Dinner,Weekly,Card,WhatsApp Group,390,9,4,4,3,5,2,4,3,4,3.95,2.3
+R0650,HealthPro,33,Male,Working Professional,Pakistani,Business Bay,Indian,Veg,Lunch,Monthly,Card,Instagram,450,12,3,5,4,3,3,5,5,5,4.45,1.9
+R0651,Occasional,33,Male,Freelancer,Indian,Karama,Indian,Non-Veg,Lunch,Daily,Card,Instagram,431,7,5,3,3,3,4,3,3,2,3.0,3.6
+R0652,ConveniencePro,26,Male,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Indian,Veg,Lunch,Monthly,Card,Other,483,10,4,3,5,4,2,4,3,5,3.75,2.65
+R0653,HealthPro,28,Male,Working Professional,Filipino,JLT,Mediterranean,Non-Veg,Both,Monthly,Card,Instagram,580,15,2,4,5,5,3,5,4,5,4.6,2.1
+R0654,Student_Budget,23,Male,Student,Sri Lankan,Sharjah,Pakistani,Vegan,Dinner,Weekly,Cash,Word of Mouth,384,8,4,4,2,3,2,4,3,3,3.4,2.3
+R0655,Student_Budget,36,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,315,11,4,5,3,4,3,4,3,2,4.05,2.25
+R0656,Student_Budget,21,Male,Part-time Worker,Indian,Academic City,Sri Lankan,Veg,Both,Weekly,Card,Instagram,473,10,4,4,4,4,2,4,4,3,4.0,2.3
+R0657,Occasional,34,Male,Freelancer,Indian,Al Nahda,Other,Non-Veg,Dinner,Daily,Card,Other,404,3,4,2,4,4,3,4,5,2,3.5,3.3
+R0658,Student_Budget,28,Prefer not to say,Part-time Worker,Filipino,Sharjah,Indian,Veg,Lunch,Weekly,Cash,Word of Mouth,421,9,5,4,3,4,2,4,4,4,3.85,2.45
+R0659,Student_Budget,19,Male,Part-time Worker,Other,Sharjah,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,379,11,4,4,4,4,2,4,4,3,4.0,2.3
+R0660,Student_Budget,22,Male,Student,Sri Lankan,Academic City,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,421,6,4,5,3,4,1,4,4,3,4.15,1.65
+R0661,HealthPro,31,Female,Freelancer,Arab (UAE/GCC),Downtown Dubai,Salads/Bowls,Non-Veg,Both,Monthly,Digital Wallet,Word of Mouth,551,14,2,5,5,4,2,5,4,4,4.7,1.45
+R0662,HealthPro,29,Female,Student,Indian,Business Bay,Salads/Bowls,Keto,Lunch,Monthly,Digital Wallet,Other,660,11,1,4,4,3,1,4,4,4,3.8,1.55
+R0663,Student_Budget,18,Male,Part-time Worker,Bangladeshi,Sharjah,Sri Lankan,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,448,10,5,4,3,4,2,4,5,4,3.95,2.45
+R0664,ConveniencePro,28,Female,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Mixed,Veg,Lunch,Monthly,Card,Other,604,6,3,3,4,4,2,4,3,5,3.6,2.5
+R0665,HealthPro,32,Female,Freelancer,Pakistani,Business Bay,Mediterranean,Keto,Both,Monthly,Digital Wallet,Other,577,11,3,4,5,2,3,5,5,4,4.1,2.25
+R0666,Occasional,39,Male,Working Professional,Arab (UAE/GCC),Karama,Arabic,Veg,Dinner,Daily,Cash,Instagram,581,5,2,1,3,3,4,3,4,2,2.5,3.85
+R0667,ConveniencePro,31,Male,Working Professional,Pakistani,DIFC,Mixed,Veg,Lunch,Daily,Card,Word of Mouth,646,9,3,3,4,5,2,4,3,5,3.8,2.5
+R0668,Student_Budget,21,Female,Part-time Worker,Other,Academic City,Pakistani,Non-Veg,Lunch,Weekly,Card,WhatsApp Group,408,8,4,4,4,4,2,5,4,3,4.25,2.1
+R0669,ConveniencePro,26,Male,Working Professional,Pakistani,Media City,Continental,Vegan,Both,Weekly,Digital Wallet,Google Search,481,8,3,5,4,5,2,4,3,4,4.4,1.8
+R0670,Student_Budget,25,Male,Student,Indian,Sharjah,Mixed,Non-Veg,Dinner,Weekly,Card,WhatsApp Group,1800,12,5,3,4,3,2,4,4,3,3.5,2.8
+R0671,ConveniencePro,33,Male,Working Professional,Indian,JVC,Continental,Veg,Dinner,Monthly,Digital Wallet,Instagram,622,10,3,4,3,5,3,2,3,4,3.45,2.85
+R0672,HealthPro,32,Prefer not to say,Working Professional,Other,Downtown Dubai,Keto,Veg,Both,Weekly,Digital Wallet,LinkedIn,577,10,4,4,5,3,4,5,4,3,4.2,2.7
+R0673,Student_Budget,19,Female,Student,Sri Lankan,Academic City,Indian,Veg,Lunch,Daily,Card,Word of Mouth,513,10,4,4,3,3,1,5,4,3,3.9,1.8
+R0674,Student_Budget,19,Male,Student,Pakistani,Academic City,Mixed,Non-Veg,Both,Monthly,Card,Instagram,324,12,4,3,2,5,2,4,4,3,3.6,2.65
+R0675,HealthPro,22,Female,Working Professional,Indian,JLT,Salads/Bowls,Non-Veg,Lunch,Monthly,Card,Instagram,580,11,2,5,5,4,4,4,4,3,4.45,2.25
+R0676,HealthPro,33,Female,Working Professional,Indian,Marina,Salads/Bowls,Vegan,Dinner,Daily,Card,Instagram,804,12,2,5,5,4,1,4,5,4,4.55,1.35
+R0677,Occasional,45,Female,Working Professional,Indian,Other,Arabic,Non-Veg,Dinner,Monthly,Card,Other,478,3,4,3,3,2,5,1,3,4,2.3,4.15
+R0678,Occasional,34,Male,Working Professional,Pakistani,Al Nahda,Arabic,Non-Veg,Both,Weekly,Cash,Instagram,281,7,4,1,3,3,2,2,5,3,2.35,3.75
+R0679,Student_Budget,21,Male,Student,Indian,Deira,Indian,Veg,Dinner,Weekly,Card,WhatsApp Group,397,9,4,5,5,4,2,4,5,3,4.55,1.95
+R0680,HealthPro,30,Female,Student,Indian,Downtown Dubai,Mediterranean,Non-Veg,Both,Monthly,Card,Instagram,610,13,1,4,5,4,1,4,4,5,4.15,1.55
+R0681,HealthPro,27,Female,Working Professional,Indian,Downtown Dubai,Indian,Veg,Both,Weekly,Card,Instagram,652,6,2,4,5,5,3,3,5,4,4.2,2.5
+R0682,HealthPro,20,Female,Freelancer,Pakistani,Downtown Dubai,Salads/Bowls,Keto,Dinner,Monthly,Card,Instagram,576,11,3,5,5,3,3,4,5,4,4.35,2.1
+R0683,Student_Budget,21,Male,Student,Sri Lankan,Academic City,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,297,4,5,5,5,2,1,4,4,4,4.05,1.8
+R0684,ConveniencePro,28,Male,Entrepreneur,Sri Lankan,Media City,Continental,Non-Veg,Dinner,Monthly,Digital Wallet,Instagram,646,7,3,3,5,5,2,4,5,5,4.15,2.5
+R0685,Student_Budget,20,Prefer not to say,Student,Bangladeshi,Academic City,Indian,Veg,Dinner,Weekly,Cash,Other,397,11,4,5,3,3,2,3,4,4,3.7,2.15
+R0686,Student_Budget,18,Male,Student,Bangladeshi,Academic City,Pakistani,Non-Veg,Dinner,Monthly,Digital Wallet,Instagram,373,7,4,3,4,4,2,2,4,3,3.2,3.05
+R0687,Student_Budget,22,Male,Student,Indian,Academic City,Indian,Vegan,Dinner,Weekly,Digital Wallet,Word of Mouth,310,11,5,4,2,4,3,5,3,2,3.85,2.55
+R0688,Student_Budget,24,Male,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,357,11,4,4,3,3,2,4,4,3,3.65,2.3
+R0689,ConveniencePro,31,Male,Working Professional,Indian,DIFC,Arabic,Veg,Both,Monthly,Digital Wallet,Google Search,446,8,3,1,4,5,2,5,4,5,3.55,3.0
+R0690,Occasional,43,Male,Student,Bangladeshi,Al Nahda,Indian,Non-Veg,Dinner,Monthly,Cash,Instagram,410,6,4,2,3,4,3,4,4,3,3.25,3.3
+R0691,Occasional,38,Female,Student,Arab (UAE/GCC),Al Nahda,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Other,2200,8,3,3,2,4,4,3,2,1,2.95,3.3
+R0692,ConveniencePro,23,Male,Working Professional,Pakistani,Media City,Continental,Veg,Lunch,Weekly,Card,Google Search,476,6,2,3,5,5,3,5,3,4,4.2,2.45
+R0693,Student_Budget,23,Prefer not to say,Student,Arab (UAE/GCC),Academic City,Indian,Non-Veg,Lunch,Weekly,Cash,Instagram,309,12,5,4,2,4,2,3,4,4,3.45,2.65
+R0694,Student_Budget,23,Prefer not to say,Student,Indian,Academic City,Pakistani,Veg,Lunch,Weekly,Card,Word of Mouth,401,10,5,4,2,3,4,5,3,3,3.65,2.85
+R0695,Student_Budget,30,Female,Student,Bangladeshi,Academic City,Sri Lankan,Non-Veg,Dinner,Weekly,Digital Wallet,WhatsApp Group,313,8,3,4,1,4,2,3,4,3,3.3,2.35
+R0696,Student_Budget,19,Male,Part-time Worker,Other,Al Quoz,Sri Lankan,Veg,Dinner,Monthly,Digital Wallet,WhatsApp Group,328,9,5,5,3,4,2,4,5,4,4.25,2.1
+R0697,Occasional,24,Male,Working Professional,Indian,Karama,Indian,Vegan,Both,Daily,Cash,Word of Mouth,647,4,4,2,3,4,2,5,2,1,3.3,2.8
+R0698,ConveniencePro,27,Female,Working Professional,Indian,DIFC,Arabic,Non-Veg,Both,Daily,Card,Google Search,660,9,4,3,4,5,3,5,3,5,4.05,2.75
+R0699,Student_Budget,22,Male,Student,Indian,Sharjah,Indian,Non-Veg,Lunch,Weekly,Card,Word of Mouth,266,11,4,5,3,5,2,4,3,2,4.25,1.95
+R0700,Student_Budget,23,Male,Student,Bangladeshi,Sharjah,Pakistani,Veg,Dinner,Weekly,Cash,WhatsApp Group,307,9,4,4,2,3,3,5,4,2,3.75,2.4
+R0701,Occasional,40,Female,Working Professional,Other,Al Nahda,Arabic,Veg,Dinner,Monthly,Cash,Word of Mouth,314,4,5,3,5,4,4,4,4,2,3.85,3.4
+R0702,Student_Budget,22,Male,Student,Indian,Al Quoz,Sri Lankan,Veg,Lunch,Monthly,Cash,Instagram,343,7,4,3,3,3,1,5,2,4,3.4,2.15
+R0703,Student_Budget,26,Female,Student,Indian,Academic City,Pakistani,Veg,Dinner,Weekly,Digital Wallet,WhatsApp Group,50,10,5,4,3,4,2,5,4,3,4.1,2.25
+R0704,Occasional,28,Female,Working Professional,Other,Karama,Mixed,Veg,Lunch,Daily,Cash,Word of Mouth,362,3,3,1,4,3,5,3,4,4,2.65,4.3
+R0705,Student_Budget,24,Female,Student,Filipino,Al Quoz,Pakistani,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,299,9,4,4,4,2,1,4,4,5,3.6,2.0
+R0706,ConveniencePro,29,Female,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Mixed,Non-Veg,Lunch,Weekly,Cash,Instagram,649,4,3,3,5,5,2,5,3,5,4.2,2.3
+R0707,Student_Budget,24,Female,Student,Other,Academic City,Indian,Non-Veg,Lunch,Monthly,Card,WhatsApp Group,421,10,5,4,3,5,2,4,3,4,3.95,2.45
+R0708,Student_Budget,24,Male,Part-time Worker,Indian,Al Quoz,Mixed,Non-Veg,Lunch,Monthly,Cash,WhatsApp Group,347,8,4,5,3,3,3,5,4,4,4.2,2.05
+R0709,Student_Budget,20,Male,Student,Pakistani,Academic City,Indian,Veg,Lunch,Monthly,Cash,Word of Mouth,298,9,5,5,3,3,1,4,5,3,4.05,1.8
+R0710,HealthPro,34,Male,Working Professional,Pakistani,Marina,Mediterranean,Non-Veg,Both,Monthly,Card,Instagram,635,12,3,4,5,4,4,4,4,4,4.15,2.75
+R0711,ConveniencePro,29,Female,Working Professional,Indian,DIFC,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,747,4,2,4,3,5,3,5,3,4,4.2,2.1
+R0712,ConveniencePro,26,Female,Working Professional,Filipino,JVC,Mixed,Veg,Dinner,Monthly,Card,Google Search,344,8,3,3,4,4,2,5,4,3,3.95,2.3
+R0713,Occasional,33,Female,Student,Indian,Al Nahda,Arabic,Non-Veg,Lunch,Daily,Cash,Word of Mouth,572,4,4,3,3,2,3,4,1,4,2.85,2.95
+R0714,HealthPro,21,Female,Freelancer,Indian,Business Bay,Mediterranean,Veg,Dinner,Daily,Card,Word of Mouth,1281,13,3,2,3,4,3,4,4,4,3.25,3.15
+R0715,Student_Budget,22,Female,Student,Bangladeshi,Academic City,Sri Lankan,Veg,Lunch,Daily,Cash,Word of Mouth,332,8,4,4,4,3,2,3,4,4,3.55,2.5
+R0716,ConveniencePro,28,Male,Entrepreneur,Sri Lankan,Sheikh Zayed Rd,Mixed,Non-Veg,Both,Weekly,Card,Instagram,420,7,3,3,4,5,1,4,3,4,3.8,2.2
+R0717,Student_Budget,21,Male,Student,Bangladeshi,Academic City,Indian,Non-Veg,Dinner,Monthly,Card,Instagram,386,13,5,4,2,4,3,4,4,3,3.7,2.75
+R0718,Occasional,35,Female,Freelancer,Indian,Karama,Arabic,Vegan,Dinner,Weekly,Digital Wallet,Other,425,2,3,2,5,4,4,2,4,4,3.05,3.85
+R0719,Student_Budget,24,Female,Student,Filipino,Academic City,Pakistani,Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,180,11,4,4,3,3,2,4,4,3,3.65,2.3
+R0720,Occasional,44,Male,Student,Indian,Karama,Mixed,Non-Veg,Dinner,Weekly,Cash,Instagram,301,3,3,4,4,3,4,4,4,2,3.8,2.75
+R0721,Student_Budget,21,Female,Student,Pakistani,Sharjah,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,303,5,5,5,3,3,1,5,2,3,4.0,1.6
+R0722,HealthPro,38,Male,Working Professional,Other,Marina,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,470,11,3,5,5,4,2,4,4,4,4.45,1.8
+R0723,ConveniencePro,26,Female,Working Professional,Sri Lankan,Sheikh Zayed Rd,Arabic,Veg,Both,Weekly,Digital Wallet,Other,434,4,2,4,4,4,2,5,3,4,4.15,1.8
+R0724,ConveniencePro,33,Female,Entrepreneur,Indian,Sheikh Zayed Rd,Mixed,Non-Veg,Lunch,Monthly,Card,Word of Mouth,448,8,2,5,4,5,2,5,4,4,4.75,1.45
+R0725,HealthPro,30,Male,Working Professional,Indian,Business Bay,Salads/Bowls,Non-Veg,Dinner,Weekly,Card,Instagram,616,12,2,5,5,4,2,5,5,4,4.8,1.45
+R0726,Student_Budget,25,Female,Student,Indian,Academic City,Mixed,Vegan,Both,Weekly,Cash,Instagram,353,12,4,4,3,3,2,3,4,3,3.4,2.5
+R0727,Occasional,30,Male,Student,Indian,Al Nahda,Other,Non-Veg,Lunch,Daily,Cash,Word of Mouth,281,6,3,1,4,2,4,4,3,3,2.6,3.8
+R0728,Student_Budget,21,Female,Part-time Worker,Arab (UAE/GCC),Deira,Indian,Veg,Lunch,Weekly,Cash,Word of Mouth,644,10,5,4,3,3,2,4,5,4,3.75,2.45
+R0729,HealthPro,29,Female,Working Professional,Bangladeshi,Marina,Salads/Bowls,Non-Veg,Dinner,Daily,Digital Wallet,Other,725,10,1,4,5,3,3,4,5,4,4.05,2.15
+R0730,Occasional,29,Female,Student,Indian,Other,Mixed,Veg,Dinner,Weekly,Cash,Instagram,652,4,2,1,5,4,3,4,5,4,3.35,3.35
+R0731,Student_Budget,18,Female,Student,Indian,Deira,Mixed,Non-Veg,Both,Monthly,Digital Wallet,Instagram,319,12,4,4,4,2,3,4,5,3,3.7,2.6
+R0732,ConveniencePro,29,Male,Working Professional,Filipino,Media City,Indian,Non-Veg,Dinner,Monthly,Card,Google Search,523,6,4,4,3,5,2,5,3,5,4.2,2.1
+R0733,Student_Budget,22,Female,Student,Filipino,Al Quoz,Pakistani,Veg,Both,Daily,Digital Wallet,Instagram,393,12,4,4,3,3,2,5,5,4,4.0,2.1
+R0734,ConveniencePro,38,Male,Working Professional,Indian,Media City,Indian,Non-Veg,Dinner,Monthly,Card,Google Search,689,8,3,4,5,4,2,4,4,5,4.15,2.15
+R0735,ConveniencePro,31,Male,Freelancer,Indian,DIFC,Continental,Non-Veg,Lunch,Weekly,Card,Google Search,220,7,2,4,3,4,2,3,4,4,3.6,2.2
+R0736,HealthPro,32,Female,Working Professional,Pakistani,Business Bay,Indian,Keto,Dinner,Weekly,Digital Wallet,Word of Mouth,655,9,2,4,5,4,1,5,5,4,4.5,1.5
+R0737,HealthPro,23,Male,Freelancer,Indian,Downtown Dubai,Salads/Bowls,Vegan,Lunch,Monthly,Digital Wallet,Word of Mouth,497,13,4,5,5,3,3,5,4,4,4.5,2.05
+R0738,HealthPro,32,Female,Working Professional,Arab (UAE/GCC),Downtown Dubai,Mediterranean,Vegan,Lunch,Daily,Digital Wallet,Instagram,615,9,2,4,4,5,2,3,4,4,3.95,2.2
+R0739,Occasional,32,Female,Freelancer,Arab (UAE/GCC),Deira,Indian,Non-Veg,Dinner,Weekly,Cash,Word of Mouth,266,1,3,1,5,4,3,4,3,3,3.15,3.5
+R0740,Student_Budget,19,Male,Student,Indian,Al Quoz,Sri Lankan,Veg,Lunch,Weekly,Cash,Instagram,358,8,4,4,2,3,3,4,4,4,3.5,2.6
+R0741,HealthPro,30,Female,Working Professional,Other,Business Bay,Salads/Bowls,Keto,Both,Monthly,Card,Word of Mouth,925,12,2,5,5,3,5,4,5,4,4.35,2.55
+R0742,HealthPro,31,Prefer not to say,Working Professional,Filipino,Business Bay,Indian,Veg,Both,Monthly,Cash,LinkedIn,668,14,2,4,4,4,1,4,5,4,4.1,1.7
+R0743,Student_Budget,25,Female,Student,Pakistani,Academic City,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,359,10,5,3,2,3,3,4,4,2,3.2,3.1
+R0744,ConveniencePro,28,Male,Entrepreneur,Indian,Sheikh Zayed Rd,Mixed,Non-Veg,Lunch,Monthly,Card,Instagram,638,11,1,4,4,5,2,4,4,4,4.2,1.85
+R0745,HealthPro,29,Male,Freelancer,Indian,Business Bay,Salads/Bowls,Keto,Both,Monthly,Digital Wallet,Word of Mouth,734,12,2,4,5,4,3,5,4,5,4.4,2.1
+R0746,ConveniencePro,25,Male,Working Professional,Indian,DIFC,Indian,Veg,Both,Monthly,Card,Word of Mouth,536,10,2,5,3,4,1,5,4,5,4.4,1.15
+R0747,HealthPro,32,Male,Student,Sri Lankan,Downtown Dubai,Mediterranean,Non-Veg,Lunch,Monthly,Digital Wallet,Other,491,13,3,4,4,5,1,4,3,4,4.1,1.85
+R0748,Student_Budget,23,Male,Student,Indian,Academic City,Indian,Vegan,Lunch,Monthly,Card,Instagram,159,9,2,1,1,4,1,3,3,4,2.3,2.95
+R0749,Student_Budget,18,Male,Student,Pakistani,Academic City,Pakistani,Non-Veg,Lunch,Monthly,Card,Word of Mouth,434,9,4,3,2,2,3,5,3,4,3.15,2.75
+R0750,Student_Budget,21,Male,Student,Arab (UAE/GCC),Al Quoz,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,325,10,4,4,2,4,2,4,3,4,3.6,2.3
+R0751,Student_Budget,20,Female,Part-time Worker,Other,Sharjah,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,243,10,5,3,3,3,2,4,4,2,3.35,2.8
+R0752,Student_Budget,33,Male,Part-time Worker,Bangladeshi,Academic City,Indian,Veg,Dinner,Weekly,Card,WhatsApp Group,308,13,5,4,4,4,5,2,4,4,3.5,3.75
+R0753,ConveniencePro,23,Female,Entrepreneur,Indian,Sheikh Zayed Rd,Indian,Non-Veg,Both,Daily,Digital Wallet,Google Search,483,9,3,5,4,5,2,5,3,4,4.65,1.6
+R0754,Occasional,41,Female,Student,Indian,Deira,Indian,Veg,Dinner,Weekly,Card,Word of Mouth,671,3,1,2,2,1,4,4,3,3,2.4,3.15
+R0755,HealthPro,32,Female,Student,Indian,JLT,Salads/Bowls,Veg,Both,Weekly,Digital Wallet,LinkedIn,548,10,2,5,5,3,2,5,5,3,4.6,1.45
+R0756,Student_Budget,19,Male,Student,Indian,Al Quoz,Indian,Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,347,6,4,4,4,4,2,4,2,3,3.8,2.3
+R0757,HealthPro,39,Male,Working Professional,Arab (UAE/GCC),Business Bay,Indian,Vegan,Lunch,Monthly,Digital Wallet,Word of Mouth,511,11,4,5,5,5,3,5,5,4,5.0,2.05
+R0758,HealthPro,31,Male,Working Professional,Bangladeshi,Downtown Dubai,Salads/Bowls,Veg,Lunch,Monthly,Digital Wallet,Instagram,726,11,1,4,5,4,4,4,4,3,4.15,2.45
+R0759,ConveniencePro,32,Male,Working Professional,Indian,Sheikh Zayed Rd,Arabic,Non-Veg,Dinner,Monthly,Digital Wallet,Google Search,700,7,2,3,3,5,2,3,3,5,3.4,2.55
+R0760,Occasional,26,Female,Student,Pakistani,Karama,Indian,Vegan,Both,Weekly,Cash,Word of Mouth,725,6,3,3,3,1,5,3,4,4,2.7,3.6
+R0761,ConveniencePro,33,Male,Working Professional,Filipino,Media City,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,501,4,4,3,4,5,1,5,4,4,4.15,2.15
+R0762,HealthPro,32,Male,Working Professional,Other,Marina,Mediterranean,Non-Veg,Lunch,Weekly,Card,LinkedIn,635,13,3,5,4,5,3,3,5,4,4.35,2.3
+R0763,HealthPro,25,Female,Working Professional,Sri Lankan,JLT,Keto,Non-Veg,Both,Monthly,Digital Wallet,LinkedIn,696,10,3,4,5,3,2,4,4,3,3.95,2.15
+R0764,ConveniencePro,28,Male,Working Professional,Filipino,Sheikh Zayed Rd,Mixed,Veg,Lunch,Monthly,Card,Other,408,7,4,5,4,5,1,4,5,4,4.6,1.65
+R0765,Occasional,33,Female,Working Professional,Filipino,Deira,Other,Non-Veg,Dinner,Daily,Digital Wallet,Other,470,5,3,2,2,2,3,4,1,5,2.4,3.15
+R0766,Occasional,42,Female,Working Professional,Filipino,Deira,Indian,Veg,Dinner,Weekly,Digital Wallet,Other,537,5,2,1,1,3,4,3,4,4,2.2,3.85
+R0767,HealthPro,39,Female,Working Professional,Pakistani,Business Bay,Keto,Keto,Lunch,Monthly,Card,Instagram,651,10,1,5,5,4,2,4,4,3,4.45,1.5
+R0768,HealthPro,27,Male,Freelancer,Arab (UAE/GCC),Business Bay,Salads/Bowls,Vegan,Dinner,Daily,Card,Word of Mouth,724,13,3,5,5,3,2,4,4,5,4.25,1.8
+R0769,HealthPro,35,Prefer not to say,Working Professional,Bangladeshi,JLT,Salads/Bowls,Vegan,Both,Weekly,Digital Wallet,Word of Mouth,736,9,4,5,5,4,3,5,4,4,4.7,2.05
+R0770,HealthPro,32,Female,Working Professional,Sri Lankan,Business Bay,Indian,Non-Veg,Both,Weekly,Cash,Word of Mouth,553,14,3,4,5,4,2,4,5,4,4.25,2.15
+R0771,ConveniencePro,31,Male,Working Professional,Indian,Sheikh Zayed Rd,Mixed,Non-Veg,Both,Weekly,Card,Word of Mouth,724,9,4,4,3,5,2,4,5,4,4.15,2.3
+R0772,ConveniencePro,35,Prefer not to say,Entrepreneur,Indian,Sheikh Zayed Rd,Mixed,Veg,Lunch,Daily,Card,Google Search,550,11,4,4,4,5,2,4,3,5,4.1,2.3
+R0773,Student_Budget,22,Male,Student,Pakistani,Sharjah,Indian,Vegan,Dinner,Weekly,Card,WhatsApp Group,420,8,5,4,3,3,3,5,3,4,3.8,2.55
+R0774,Student_Budget,20,Male,Part-time Worker,Indian,Al Quoz,Pakistani,Veg,Dinner,Monthly,Digital Wallet,Instagram,385,8,5,5,1,4,3,5,2,5,3.9,2.2
+R0775,HealthPro,33,Male,Working Professional,Other,Business Bay,Keto,Vegan,Lunch,Monthly,Card,Other,609,14,2,5,5,3,2,5,5,5,4.6,1.45
+R0776,Student_Budget,18,Male,Student,Indian,Deira,Indian,Non-Veg,Both,Monthly,Cash,Instagram,373,11,4,3,5,2,2,4,4,2,3.45,2.65
+R0777,Occasional,29,Female,Working Professional,Other,Karama,Mixed,Veg,Both,Monthly,Card,Other,651,4,3,2,4,5,3,5,4,2,3.85,2.95
+R0778,ConveniencePro,30,Male,Working Professional,Indian,Media City,Indian,Non-Veg,Lunch,Weekly,Cash,Google Search,348,10,2,4,2,5,1,4,3,4,3.8,1.7
+R0779,Occasional,32,Female,Working Professional,Indian,Other,Arabic,Veg,Dinner,Daily,Cash,Word of Mouth,283,4,3,3,2,4,5,1,4,3,2.65,4.0
+R0780,ConveniencePro,27,Female,Working Professional,Sri Lankan,Sheikh Zayed Rd,Indian,Non-Veg,Dinner,Monthly,Digital Wallet,Instagram,538,7,3,1,4,5,2,4,4,5,3.3,3.2
+R0781,ConveniencePro,27,Male,Working Professional,Other,Media City,Arabic,Non-Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,1025,6,2,4,4,5,2,4,3,5,4.1,2.0
+R0782,HealthPro,33,Male,Working Professional,Other,Marina,Mediterranean,Vegan,Lunch,Weekly,Digital Wallet,LinkedIn,412,10,2,5,5,4,3,5,4,3,4.7,1.75
+R0783,Student_Budget,22,Male,Student,Pakistani,Deira,Pakistani,Non-Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,377,9,4,4,2,3,3,3,3,4,3.15,2.8
+R0784,Student_Budget,24,Female,Part-time Worker,Other,Al Quoz,Indian,Non-Veg,Dinner,Monthly,Digital Wallet,Instagram,288,12,5,3,4,3,1,4,4,5,3.5,2.5
+R0785,Student_Budget,23,Male,Part-time Worker,Pakistani,Sharjah,Sri Lankan,Non-Veg,Lunch,Monthly,Card,Word of Mouth,321,11,4,3,2,3,4,4,4,4,3.2,3.25
+R0786,Occasional,38,Male,Working Professional,Indian,Al Nahda,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,1128,7,1,5,3,3,2,3,5,3,3.8,1.7
+R0787,Student_Budget,20,Female,Student,Indian,Academic City,Pakistani,Veg,Lunch,Monthly,Cash,Word of Mouth,368,9,4,3,3,3,3,5,3,4,3.5,2.75
+R0788,ConveniencePro,27,Male,Working Professional,Other,Sheikh Zayed Rd,Arabic,Veg,Lunch,Monthly,Card,Other,536,5,2,5,4,5,2,4,2,4,4.3,1.65
+R0789,HealthPro,38,Prefer not to say,Freelancer,Indian,JLT,Mediterranean,Non-Veg,Dinner,Monthly,Digital Wallet,Instagram,836,10,1,5,5,3,4,5,5,4,4.6,1.9
+R0790,HealthPro,44,Prefer not to say,Student,Indian,Marina,Keto,Veg,Lunch,Monthly,Digital Wallet,Other,712,11,3,4,5,5,3,3,4,3,4.1,2.65
+R0791,Occasional,34,Male,Working Professional,Pakistani,Other,Indian,Veg,Both,Weekly,Cash,Instagram,275,5,4,4,4,2,4,4,4,3,3.6,2.9
+R0792,HealthPro,32,Male,Student,Indian,Downtown Dubai,Salads/Bowls,Veg,Lunch,Monthly,Digital Wallet,Instagram,786,11,2,4,5,5,3,4,4,4,4.35,2.3
+R0793,Student_Budget,21,Female,Student,Other,Al Quoz,Indian,Non-Veg,Lunch,Daily,Card,Instagram,80,13,2,5,2,4,2,3,5,4,3.85,1.85
+R0794,Student_Budget,24,Male,Student,Pakistani,Al Quoz,Pakistani,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,852,13,4,4,4,4,3,5,3,4,4.15,2.4
+R0795,HealthPro,26,Male,Freelancer,Bangladeshi,Downtown Dubai,Indian,Keto,Lunch,Weekly,Card,LinkedIn,516,13,2,4,5,4,2,4,5,5,4.25,2.0
+R0796,HealthPro,33,Female,Working Professional,Bangladeshi,JLT,Keto,Veg,Both,Monthly,Digital Wallet,Word of Mouth,603,12,2,5,4,3,3,5,4,5,4.35,1.75
+R0797,Student_Budget,38,Female,Part-time Worker,Bangladeshi,Academic City,Indian,Non-Veg,Lunch,Weekly,Cash,WhatsApp Group,754,8,5,4,4,3,2,4,4,2,3.8,2.45
+R0798,HealthPro,28,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Veg,Lunch,Monthly,Digital Wallet,Other,590,11,2,5,5,4,2,4,4,4,4.45,1.65
+R0799,Student_Budget,23,Male,Student,Arab (UAE/GCC),Al Quoz,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,340,8,5,5,4,2,2,3,4,4,3.65,2.3
+R0800,Student_Budget,19,Male,Student,Arab (UAE/GCC),Academic City,Indian,Veg,Lunch,Monthly,Card,Word of Mouth,331,8,4,4,5,5,2,4,3,4,4.25,2.3
+R0801,Occasional,47,Female,Freelancer,Arab (UAE/GCC),Deira,Indian,Veg,Dinner,Weekly,Cash,Other,656,6,5,2,3,2,4,3,4,5,2.6,3.95
+R0802,ConveniencePro,30,Female,Working Professional,Indian,Sheikh Zayed Rd,Indian,Veg,Dinner,Monthly,Card,Google Search,478,9,4,3,4,5,1,4,4,4,3.9,2.35
+R0803,ConveniencePro,33,Male,Working Professional,Pakistani,Sheikh Zayed Rd,Indian,Vegan,Dinner,Monthly,Cash,Instagram,408,8,3,3,3,5,2,4,4,4,3.75,2.5
+R0804,Student_Budget,18,Male,Part-time Worker,Filipino,Deira,Pakistani,Non-Veg,Lunch,Weekly,Cash,Instagram,339,8,5,4,3,3,1,4,3,4,3.55,2.15
+R0805,Student_Budget,20,Female,Student,Other,Academic City,Sri Lankan,Veg,Lunch,Weekly,Card,Other,315,10,4,5,4,3,2,4,3,2,4.0,1.95
+R0806,Occasional,37,Female,Student,Filipino,Karama,Indian,Veg,Lunch,Weekly,Card,Word of Mouth,612,7,1,4,2,3,3,4,4,3,3.5,2.15
+R0807,Student_Budget,19,Male,Student,Sri Lankan,Academic City,Pakistani,Veg,Dinner,Weekly,Cash,Word of Mouth,319,10,3,4,3,3,1,3,4,3,3.4,2.05
+R0808,Student_Budget,26,Male,Student,Arab (UAE/GCC),Academic City,Mixed,Veg,Dinner,Monthly,Card,Instagram,366,10,5,5,2,3,3,4,4,4,3.8,2.4
+R0809,HealthPro,34,Female,Working Professional,Indian,Marina,Keto,Vegan,Lunch,Weekly,Card,Word of Mouth,868,12,3,5,5,4,2,5,4,4,4.7,1.6
+R0810,HealthPro,35,Female,Freelancer,Arab (UAE/GCC),JLT,Salads/Bowls,Veg,Dinner,Weekly,Card,Instagram,687,13,4,5,4,3,1,5,4,4,4.35,1.45
+R0811,Student_Budget,24,Female,Student,Filipino,Al Quoz,Sri Lankan,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,316,7,4,4,3,4,3,5,4,4,4.1,2.4
+R0812,Student_Budget,25,Male,Student,Sri Lankan,Al Quoz,Sri Lankan,Veg,Dinner,Daily,Card,Instagram,385,8,5,4,4,5,2,3,4,4,3.95,2.65
+R0813,Student_Budget,25,Female,Part-time Worker,Arab (UAE/GCC),Al Quoz,Indian,Veg,Dinner,Monthly,Digital Wallet,Word of Mouth,326,8,4,5,3,3,2,3,4,2,3.7,2.15
+R0814,Occasional,41,Female,Working Professional,Indian,Deira,Indian,Vegan,Dinner,Weekly,Cash,Instagram,551,7,4,3,3,3,4,2,3,2,2.75,3.65
+R0815,ConveniencePro,32,Male,Working Professional,Pakistani,Sheikh Zayed Rd,Arabic,Veg,Lunch,Daily,Card,Other,532,7,2,5,4,5,3,4,4,4,4.5,1.95
+R0816,ConveniencePro,23,Female,Entrepreneur,Bangladeshi,DIFC,Continental,Vegan,Lunch,Daily,Digital Wallet,Other,473,5,2,2,3,5,2,4,4,4,3.45,2.7
+R0817,ConveniencePro,28,Male,Working Professional,Pakistani,Sheikh Zayed Rd,Mixed,Veg,Both,Monthly,Digital Wallet,Instagram,473,10,4,3,4,5,2,4,3,4,3.8,2.65
+R0818,Occasional,25,Female,Student,Filipino,Karama,Indian,Non-Veg,Dinner,Daily,Cash,Other,436,1,4,3,3,3,3,4,4,3,3.35,2.95
+R0819,HealthPro,34,Male,Working Professional,Indian,Downtown Dubai,Indian,Non-Veg,Both,Monthly,Card,LinkedIn,669,12,4,5,4,4,2,4,4,3,4.3,1.95
+R0820,Occasional,31,Female,Freelancer,Pakistani,Al Nahda,Other,Veg,Lunch,Daily,Cash,Instagram,596,1,4,3,3,4,3,1,3,4,2.7,3.55
+R0821,HealthPro,35,Female,Working Professional,Bangladeshi,JLT,Salads/Bowls,Keto,Both,Weekly,Card,Word of Mouth,499,13,1,5,3,3,3,3,5,5,3.8,2.0
+R0822,HealthPro,29,Male,Working Professional,Bangladeshi,Marina,Indian,Vegan,Lunch,Monthly,Cash,LinkedIn,446,11,1,4,5,4,2,4,4,3,4.15,1.85
+R0823,Student_Budget,20,Female,Student,Indian,Sharjah,Sri Lankan,Non-Veg,Lunch,Monthly,Cash,WhatsApp Group,341,7,5,4,4,2,4,3,4,3,3.35,3.25
+R0824,HealthPro,32,Male,Working Professional,Filipino,Downtown Dubai,Indian,Non-Veg,Dinner,Monthly,Card,Instagram,516,11,3,4,5,4,2,5,4,3,4.4,1.95
+R0825,Occasional,40,Male,Student,Indian,Karama,Mixed,Vegan,Lunch,Weekly,Card,Other,419,8,5,2,3,1,5,3,2,3,2.2,4.25
+R0826,ConveniencePro,27,Male,Working Professional,Indian,Media City,Mixed,Veg,Lunch,Monthly,Cash,Other,357,9,3,4,3,5,2,3,2,5,3.6,2.35
+R0827,Student_Budget,25,Male,Part-time Worker,Indian,Academic City,Sri Lankan,Non-Veg,Lunch,Weekly,Cash,Instagram,294,11,3,4,3,2,2,4,4,4,3.45,2.15
+R0828,Student_Budget,21,Male,Student,Pakistani,Academic City,Indian,Non-Veg,Dinner,Monthly,Card,Other,50,12,4,4,2,4,3,4,4,3,3.7,2.6
+R0829,HealthPro,33,Female,Freelancer,Other,Downtown Dubai,Mediterranean,Keto,Both,Daily,Digital Wallet,LinkedIn,707,14,3,4,5,4,3,5,4,4,4.4,2.25
+R0830,ConveniencePro,30,Female,Working Professional,Indian,DIFC,Continental,Veg,Dinner,Monthly,Card,Word of Mouth,613,6,2,3,3,4,1,4,3,5,3.45,2.05
+R0831,HealthPro,32,Male,Freelancer,Indian,Downtown Dubai,Keto,Keto,Lunch,Weekly,Card,Other,652,9,3,5,5,4,2,4,5,4,4.55,1.8
+R0832,Student_Budget,25,Male,Student,Sri Lankan,Deira,Pakistani,Non-Veg,Lunch,Monthly,Digital Wallet,WhatsApp Group,337,8,5,4,3,5,1,4,1,3,3.75,2.15
+R0833,Student_Budget,20,Male,Student,Indian,Academic City,Pakistani,Veg,Dinner,Daily,Card,Instagram,208,7,4,5,3,4,2,4,4,4,4.15,1.95
+R0834,ConveniencePro,23,Male,Working Professional,Sri Lankan,Sheikh Zayed Rd,Arabic,Non-Veg,Both,Daily,Digital Wallet,Word of Mouth,505,7,2,3,4,4,2,5,4,5,3.95,2.15
+R0835,Student_Budget,20,Female,Part-time Worker,Indian,Deira,Indian,Vegan,Dinner,Weekly,Card,Word of Mouth,358,14,4,4,2,4,3,5,5,4,4.05,2.4
+R0836,HealthPro,29,Male,Working Professional,Indian,Downtown Dubai,Mediterranean,Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,459,12,3,4,5,3,3,5,5,4,4.3,2.25
+R0837,ConveniencePro,27,Male,Freelancer,Filipino,DIFC,Indian,Veg,Dinner,Daily,Digital Wallet,Google Search,889,9,2,4,4,5,2,5,4,5,4.45,1.8
+R0838,Occasional,34,Female,Working Professional,Indian,Deira,Arabic,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,397,5,3,1,4,2,3,2,4,5,2.2,3.9
+R0839,HealthPro,23,Male,Working Professional,Pakistani,Marina,Indian,Veg,Dinner,Weekly,Card,Other,761,7,1,4,5,4,3,4,4,5,4.15,2.15
+R0840,Student_Budget,21,Male,Student,Indian,Academic City,Sri Lankan,Veg,Lunch,Weekly,Card,Other,348,11,5,3,3,4,1,4,3,2,3.45,2.5
+R0841,ConveniencePro,27,Male,Working Professional,Indian,Sheikh Zayed Rd,Continental,Non-Veg,Lunch,Daily,Digital Wallet,Google Search,608,10,2,3,2,5,2,3,3,5,3.25,2.55
+R0842,HealthPro,32,Female,Student,Pakistani,Business Bay,Keto,Non-Veg,Both,Monthly,Digital Wallet,Instagram,488,12,2,5,5,5,2,4,5,4,4.75,1.65
+R0843,HealthPro,33,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Keto,Dinner,Monthly,Digital Wallet,Word of Mouth,701,10,3,4,5,4,1,5,4,4,4.4,1.65
+R0844,ConveniencePro,34,Female,Working Professional,Other,JVC,Indian,Vegan,Dinner,Monthly,Digital Wallet,Word of Mouth,441,7,3,3,3,4,2,4,4,4,3.55,2.5
+R0845,ConveniencePro,29,Female,Entrepreneur,Indian,Sheikh Zayed Rd,Arabic,Non-Veg,Both,Monthly,Digital Wallet,Word of Mouth,907,8,3,3,4,4,2,5,3,4,3.85,2.3
+R0846,Student_Budget,25,Male,Part-time Worker,Indian,Sharjah,Indian,Veg,Dinner,Monthly,Cash,Instagram,339,8,5,4,4,4,2,3,4,4,3.75,2.65
+R0847,Occasional,44,Male,Student,Indian,Deira,Indian,Veg,Lunch,Daily,Digital Wallet,Other,588,4,3,4,5,3,4,3,2,4,3.5,2.95
+R0848,ConveniencePro,24,Male,Working Professional,Indian,Sheikh Zayed Rd,Arabic,Veg,Lunch,Daily,Card,Other,326,9,2,3,3,5,1,4,2,5,3.55,2.05
+R0849,Student_Budget,25,Prefer not to say,Student,Other,Al Quoz,Pakistani,Non-Veg,Lunch,Monthly,Cash,Instagram,387,10,5,4,3,3,2,4,3,3,3.55,2.45
+R0850,Student_Budget,18,Female,Student,Filipino,Academic City,Indian,Vegan,Dinner,Weekly,Card,Word of Mouth,283,11,4,5,4,3,3,4,3,2,4.0,2.25
+R0851,Student_Budget,23,Female,Student,Pakistani,Deira,Mixed,Non-Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,434,11,5,4,3,3,1,4,3,2,3.55,2.15
+R0852,HealthPro,30,Female,Working Professional,Indian,Downtown Dubai,Mediterranean,Non-Veg,Both,Monthly,Digital Wallet,Instagram,688,12,2,4,5,4,3,3,4,4,3.9,2.5
+R0853,HealthPro,24,Male,Working Professional,Filipino,Downtown Dubai,Keto,Vegan,Both,Weekly,Card,LinkedIn,836,11,2,4,5,2,2,5,4,4,4.0,1.8
+R0854,HealthPro,27,Male,Working Professional,Indian,JLT,Indian,Veg,Both,Weekly,Digital Wallet,Word of Mouth,530,14,4,4,4,4,2,5,4,4,4.25,2.1
+R0855,HealthPro,31,Female,Working Professional,Indian,JLT,Salads/Bowls,Veg,Lunch,Monthly,Digital Wallet,LinkedIn,712,12,3,4,5,4,2,4,3,4,4.05,2.15
+R0856,Student_Budget,18,Male,Student,Pakistani,Deira,Mixed,Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,453,9,5,3,4,4,2,4,4,3,3.7,2.8
+R0857,ConveniencePro,27,Male,Working Professional,Arab (UAE/GCC),Sheikh Zayed Rd,Arabic,Veg,Lunch,Daily,Digital Wallet,Instagram,441,9,4,4,3,5,2,4,3,4,3.95,2.3
+R0858,Student_Budget,25,Female,Student,Indian,Academic City,Pakistani,Veg,Dinner,Daily,Cash,Word of Mouth,409,7,5,2,4,4,3,4,3,3,3.3,3.45
+R0859,HealthPro,30,Male,Working Professional,Indian,JLT,Keto,Keto,Both,Monthly,Digital Wallet,LinkedIn,460,12,2,4,5,4,2,4,4,4,4.15,2.0
+R0860,Occasional,36,Male,Working Professional,Sri Lankan,Deira,Arabic,Veg,Both,Daily,Digital Wallet,Word of Mouth,250,3,4,3,3,2,3,2,4,1,2.65,3.35
+R0861,HealthPro,31,Female,Working Professional,Indian,Marina,Mediterranean,Veg,Lunch,Weekly,Card,Other,624,13,2,5,5,4,4,4,4,4,4.45,2.25
+R0862,Student_Budget,20,Male,Student,Arab (UAE/GCC),Academic City,Indian,Non-Veg,Dinner,Monthly,Cash,Word of Mouth,1273,8,3,5,2,1,1,3,3,1,3.05,1.7
+R0863,Student_Budget,19,Female,Student,Pakistani,Academic City,Pakistani,Non-Veg,Dinner,Monthly,Card,Instagram,231,12,4,4,2,3,2,4,3,4,3.4,2.3
+R0864,Occasional,29,Female,Student,Pakistani,Karama,Mixed,Non-Veg,Both,Daily,Card,Word of Mouth,579,4,3,2,2,3,4,3,4,3,2.65,3.65
+R0865,Occasional,44,Female,Working Professional,Indian,Al Nahda,Other,Non-Veg,Dinner,Weekly,Card,Other,465,4,3,2,3,4,4,2,3,3,2.65,3.85
+R0866,Student_Budget,22,Female,Part-time Worker,Arab (UAE/GCC),Academic City,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,361,9,5,5,4,3,2,4,4,4,4.1,2.1
+R0867,Occasional,28,Male,Student,Indian,Karama,Indian,Veg,Both,Monthly,Cash,Other,643,2,2,4,4,3,4,3,3,3,3.45,2.8
+R0868,Student_Budget,21,Female,Student,Pakistani,Academic City,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,436,10,4,5,3,2,4,4,5,5,3.85,2.55
+R0869,Student_Budget,22,Female,Student,Pakistani,Academic City,Indian,Veg,Dinner,Weekly,Digital Wallet,Word of Mouth,50,9,5,5,3,4,3,4,4,3,4.15,2.4
+R0870,ConveniencePro,30,Male,Working Professional,Pakistani,Sheikh Zayed Rd,Indian,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,702,10,2,4,5,5,2,3,3,5,4.0,2.2
+R0871,ConveniencePro,28,Male,Working Professional,Pakistani,Sheikh Zayed Rd,Arabic,Vegan,Lunch,Daily,Cash,Instagram,515,7,3,4,3,5,1,5,4,5,4.3,1.65
+R0872,ConveniencePro,26,Female,Entrepreneur,Other,DIFC,Indian,Non-Veg,Lunch,Monthly,Card,Instagram,879,9,2,5,5,5,3,5,4,4,4.9,1.75
+R0873,Occasional,31,Female,Freelancer,Indian,Al Nahda,Arabic,Non-Veg,Lunch,Monthly,Card,Other,568,7,4,3,2,2,3,4,4,3,3.0,2.95
+R0874,ConveniencePro,23,Female,Entrepreneur,Pakistani,Sheikh Zayed Rd,Mixed,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,467,6,3,3,3,4,1,4,5,4,3.65,2.2
+R0875,HealthPro,27,Female,Working Professional,Arab (UAE/GCC),Marina,Salads/Bowls,Veg,Dinner,Monthly,Card,Other,640,9,3,5,4,3,2,4,4,5,4.1,1.8
+R0876,ConveniencePro,22,Female,Working Professional,Sri Lankan,Media City,Indian,Vegan,Both,Monthly,Card,Word of Mouth,705,7,4,3,3,5,1,4,3,4,3.65,2.35
+R0877,ConveniencePro,26,Male,Working Professional,Indian,Sheikh Zayed Rd,Arabic,Vegan,Dinner,Weekly,Digital Wallet,Other,387,7,3,3,3,5,1,4,3,4,3.65,2.2
+R0878,HealthPro,32,Male,Working Professional,Arab (UAE/GCC),Business Bay,Keto,Veg,Both,Weekly,Cash,Instagram,765,11,3,5,4,4,2,5,3,5,4.45,1.6
+R0879,Occasional,37,Female,Working Professional,Arab (UAE/GCC),Other,Mixed,Vegan,Both,Daily,Digital Wallet,Other,150,6,3,1,3,3,4,4,3,5,2.65,3.8
+R0880,HealthPro,19,Male,Working Professional,Indian,Business Bay,Salads/Bowls,Vegan,Both,Weekly,Digital Wallet,Other,637,13,4,4,4,3,2,4,5,4,3.9,2.3
+R0881,HealthPro,32,Prefer not to say,Freelancer,Filipino,JLT,Keto,Vegan,Lunch,Weekly,Card,LinkedIn,537,15,2,5,4,4,1,4,5,3,4.4,1.35
+R0882,Student_Budget,21,Male,Student,Sri Lankan,Academic City,Indian,Vegan,Lunch,Daily,Card,Word of Mouth,340,10,5,4,1,3,2,5,4,2,3.6,2.25
+R0883,Occasional,30,Female,Student,Arab (UAE/GCC),Deira,Indian,Veg,Dinner,Daily,Card,Word of Mouth,375,5,4,2,3,3,4,3,3,2,2.7,3.8
+R0884,ConveniencePro,30,Female,Working Professional,Indian,DIFC,Indian,Non-Veg,Dinner,Monthly,Card,Word of Mouth,507,7,3,4,4,4,3,5,3,4,4.15,2.25
+R0885,HealthPro,33,Male,Working Professional,Pakistani,Business Bay,Salads/Bowls,Non-Veg,Both,Monthly,Card,Instagram,736,12,2,4,5,4,2,4,5,3,4.25,2.0
+R0886,Occasional,44,Female,Student,Other,Al Nahda,Other,Non-Veg,Lunch,Daily,Cash,Other,458,4,3,2,3,2,4,3,3,4,2.5,3.65
+R0887,Student_Budget,27,Female,Student,Indian,Sharjah,Pakistani,Non-Veg,Dinner,Weekly,Card,Instagram,391,10,4,3,2,3,2,3,2,4,2.75,2.85
+R0888,Student_Budget,21,Female,Student,Indian,Academic City,Indian,Veg,Lunch,Monthly,Card,WhatsApp Group,378,11,4,4,3,3,1,4,3,4,3.55,2.0
+R0889,HealthPro,30,Female,Freelancer,Indian,Business Bay,Indian,Non-Veg,Both,Monthly,Card,Instagram,544,12,3,5,5,5,2,4,5,4,4.75,1.8
+R0890,HealthPro,28,Male,Working Professional,Filipino,JLT,Salads/Bowls,Vegan,Both,Monthly,Card,LinkedIn,804,8,3,5,5,4,4,4,5,4,4.55,2.4
+R0891,Student_Budget,18,Female,Student,Filipino,Sharjah,Pakistani,Non-Veg,Dinner,Monthly,Cash,Other,288,7,4,4,3,3,2,5,4,3,3.9,2.1
+R0892,Student_Budget,20,Male,Student,Pakistani,Deira,Sri Lankan,Veg,Lunch,Monthly,Cash,Other,366,6,5,5,3,3,2,3,3,4,3.6,2.3
+R0893,HealthPro,35,Prefer not to say,Working Professional,Indian,JLT,Indian,Keto,Dinner,Weekly,Card,Instagram,685,13,3,5,5,4,1,5,4,4,4.7,1.3
+R0894,Student_Budget,21,Male,Student,Indian,Deira,Sri Lankan,Veg,Lunch,Monthly,Card,Word of Mouth,493,12,3,5,3,4,2,5,4,4,4.4,1.6
+R0895,HealthPro,35,Male,Working Professional,Sri Lankan,Business Bay,Keto,Vegan,Dinner,Monthly,Digital Wallet,LinkedIn,605,10,2,5,5,4,4,5,5,4,4.8,2.05
+R0896,HealthPro,26,Male,Working Professional,Other,Downtown Dubai,Salads/Bowls,Vegan,Lunch,Daily,Digital Wallet,Other,703,10,1,5,5,4,4,5,5,5,4.8,1.9
+R0897,ConveniencePro,29,Female,Working Professional,Sri Lankan,Media City,Indian,Veg,Lunch,Daily,Card,Other,531,10,2,4,4,5,2,3,3,4,3.85,2.2
+R0898,HealthPro,34,Male,Freelancer,Arab (UAE/GCC),Downtown Dubai,Salads/Bowls,Non-Veg,Lunch,Weekly,Digital Wallet,Other,592,11,3,4,5,5,3,4,5,4,4.45,2.45
+R0899,ConveniencePro,30,Male,Working Professional,Indian,Media City,Mixed,Veg,Lunch,Monthly,Card,Instagram,490,7,5,4,5,5,2,4,3,5,4.25,2.45
+R0900,Student_Budget,18,Female,Part-time Worker,Indian,Deira,Mixed,Non-Veg,Dinner,Daily,Cash,WhatsApp Group,278,9,5,4,4,3,2,4,3,3,3.7,2.45
+R0901,Student_Budget,23,Female,Student,Sri Lankan,Al Quoz,Pakistani,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,284,12,5,4,3,4,3,5,4,3,4.1,2.55
+R0902,Student_Budget,24,Female,Part-time Worker,Filipino,Academic City,Indian,Non-Veg,Lunch,Monthly,Cash,Word of Mouth,270,12,4,4,1,3,2,4,3,4,3.25,2.3
+R0903,Student_Budget,22,Male,Student,Pakistani,Deira,Indian,Veg,Lunch,Weekly,Cash,Word of Mouth,287,13,5,4,3,3,2,4,5,3,3.75,2.45
+R0904,HealthPro,24,Male,Working Professional,Filipino,Business Bay,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Instagram,487,14,2,5,5,4,2,5,5,4,4.8,1.45
+R0905,HealthPro,28,Prefer not to say,Working Professional,Bangladeshi,JLT,Salads/Bowls,Keto,Both,Monthly,Digital Wallet,Instagram,1450,11,2,4,4,3,2,3,3,4,3.45,2.2
+R0906,Student_Budget,18,Female,Student,Other,Sharjah,Mixed,Veg,Lunch,Monthly,Cash,WhatsApp Group,305,12,5,4,3,3,1,3,4,3,3.4,2.35
+R0907,ConveniencePro,21,Female,Working Professional,Bangladeshi,DIFC,Continental,Non-Veg,Both,Daily,Card,Google Search,557,10,4,3,4,5,2,4,2,5,3.7,2.65
+R0908,HealthPro,27,Female,Freelancer,Arab (UAE/GCC),Business Bay,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,726,14,1,4,5,5,3,4,4,4,4.35,2.15
+R0909,ConveniencePro,23,Male,Working Professional,Pakistani,Sheikh Zayed Rd,Indian,Veg,Lunch,Weekly,Digital Wallet,Instagram,50,9,3,4,3,4,3,4,4,4,3.85,2.45
+R0910,Student_Budget,20,Female,Student,Indian,Deira,Indian,Non-Veg,Dinner,Monthly,Card,Word of Mouth,317,10,4,4,2,3,1,4,4,2,3.5,2.0
+R0911,HealthPro,29,Male,Working Professional,Pakistani,JLT,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,LinkedIn,566,11,2,4,4,3,2,5,5,5,4.15,1.8
+R0912,ConveniencePro,27,Male,Entrepreneur,Arab (UAE/GCC),JVC,Continental,Non-Veg,Lunch,Daily,Digital Wallet,Google Search,692,6,3,4,2,5,2,4,4,5,3.9,2.15
+R0913,HealthPro,32,Prefer not to say,Freelancer,Filipino,Business Bay,Mediterranean,Non-Veg,Lunch,Weekly,Card,LinkedIn,769,13,3,5,5,3,4,4,4,4,4.25,2.4
+R0914,HealthPro,33,Male,Working Professional,Arab (UAE/GCC),Business Bay,Salads/Bowls,Non-Veg,Both,Monthly,Card,Instagram,573,14,2,5,5,5,2,5,5,4,5.0,1.45
+R0915,Student_Budget,22,Female,Part-time Worker,Indian,Sharjah,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Other,387,10,5,4,4,4,4,3,3,4,3.65,3.25
+R0916,HealthPro,32,Male,Working Professional,Bangladeshi,Marina,Mediterranean,Veg,Dinner,Monthly,Digital Wallet,LinkedIn,711,8,2,4,5,4,3,4,4,5,4.15,2.3
+R0917,Student_Budget,20,Female,Student,Arab (UAE/GCC),Deira,Indian,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,427,10,4,4,3,4,2,4,3,5,3.75,2.3
+R0918,ConveniencePro,30,Male,Working Professional,Pakistani,DIFC,Mixed,Non-Veg,Lunch,Monthly,Card,Other,602,9,3,4,5,5,2,3,3,4,4.0,2.35
+R0919,ConveniencePro,29,Male,Entrepreneur,Indian,Sheikh Zayed Rd,Continental,Vegan,Both,Weekly,Cash,Other,791,6,2,1,5,4,2,3,4,5,3.0,3.25
+R0920,ConveniencePro,29,Female,Working Professional,Indian,Sheikh Zayed Rd,Mixed,Non-Veg,Dinner,Weekly,Digital Wallet,Instagram,407,8,3,4,3,5,2,5,4,4,4.3,1.95
+R0921,Occasional,26,Female,Working Professional,Indian,Al Nahda,Other,Non-Veg,Dinner,Weekly,Cash,Word of Mouth,217,2,5,1,4,3,3,2,4,2,2.4,4.2
+R0922,HealthPro,40,Male,Student,Arab (UAE/GCC),Downtown Dubai,Mediterranean,Vegan,Lunch,Weekly,Card,Instagram,849,11,1,5,5,3,4,4,4,4,4.25,2.1
+R0923,Student_Budget,25,Female,Student,Pakistani,Sharjah,Mixed,Non-Veg,Dinner,Daily,Cash,Instagram,370,10,4,4,4,5,3,4,4,3,4.2,2.6
+R0924,ConveniencePro,25,Female,Working Professional,Indian,Sheikh Zayed Rd,Continental,Vegan,Dinner,Monthly,Card,Instagram,462,7,2,4,2,5,2,4,3,5,3.8,2.0
+R0925,Occasional,32,Male,Student,Indian,Al Nahda,Indian,Non-Veg,Dinner,Daily,Cash,Word of Mouth,306,7,2,1,2,2,5,3,2,3,1.95,4.15
+R0926,Student_Budget,20,Male,Student,Pakistani,Deira,Indian,Non-Veg,Lunch,Weekly,Card,Word of Mouth,333,13,4,5,4,4,1,4,5,3,4.4,1.65
+R0927,ConveniencePro,28,Male,Entrepreneur,Pakistani,DIFC,Continental,Veg,Both,Weekly,Digital Wallet,Instagram,596,9,3,4,5,4,3,3,3,5,3.8,2.65
+R0928,Student_Budget,24,Male,Part-time Worker,Indian,Deira,Indian,Non-Veg,Lunch,Weekly,Card,WhatsApp Group,438,11,5,4,2,4,2,5,5,3,4.05,2.25
+R0929,ConveniencePro,25,Male,Working Professional,Other,Sheikh Zayed Rd,Continental,Non-Veg,Lunch,Monthly,Card,Word of Mouth,468,9,1,5,3,5,2,4,3,5,4.25,1.5
+R0930,HealthPro,26,Female,Working Professional,Indian,Business Bay,Indian,Vegan,Dinner,Weekly,Card,Instagram,693,13,1,4,5,3,4,4,3,4,3.85,2.45
+R0931,HealthPro,25,Female,Working Professional,Indian,Business Bay,Mediterranean,Non-Veg,Both,Monthly,Digital Wallet,LinkedIn,602,11,1,4,5,3,3,5,4,5,4.2,1.95
+R0932,Student_Budget,20,Female,Part-time Worker,Indian,Sharjah,Indian,Non-Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,304,10,5,4,3,4,2,4,5,5,3.95,2.45
+R0933,Occasional,31,Female,Student,Indian,Other,Mixed,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,430,5,3,2,3,3,3,4,3,3,2.95,3.15
+R0934,HealthPro,29,Male,Working Professional,Indian,Marina,Indian,Keto,Lunch,Daily,Digital Wallet,Instagram,563,11,3,4,5,3,3,4,3,4,3.85,2.45
+R0935,ConveniencePro,26,Female,Working Professional,Pakistani,JVC,Continental,Non-Veg,Both,Monthly,Digital Wallet,Word of Mouth,526,10,2,3,3,5,1,4,4,5,3.75,2.05
+R0936,Occasional,29,Male,Other,Arab (UAE/GCC),Karama,Mixed,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,684,8,3,3,5,4,3,1,4,4,3.1,3.4
+R0937,ConveniencePro,28,Prefer not to say,Working Professional,Bangladeshi,Media City,Indian,Veg,Lunch,Weekly,Digital Wallet,Word of Mouth,630,8,5,4,2,2,2,3,3,5,2.95,2.65
+R0938,Student_Budget,20,Female,Part-time Worker,Indian,Academic City,Indian,Non-Veg,Dinner,Monthly,Card,Instagram,889,14,4,4,3,3,2,4,5,3,3.75,2.3
+R0939,HealthPro,32,Female,Working Professional,Arab (UAE/GCC),JLT,Mediterranean,Non-Veg,Both,Monthly,Card,Word of Mouth,916,10,3,3,5,4,2,5,4,4,4.1,2.3
+R0940,HealthPro,29,Male,Working Professional,Other,JLT,Keto,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,835,11,2,5,5,3,4,5,4,5,4.5,2.05
+R0941,HealthPro,26,Male,Working Professional,Other,JLT,Salads/Bowls,Vegan,Lunch,Weekly,Digital Wallet,LinkedIn,370,10,3,4,5,3,2,5,4,3,4.2,1.95
+R0942,HealthPro,36,Female,Working Professional,Pakistani,Downtown Dubai,Indian,Vegan,Both,Daily,Digital Wallet,Other,612,14,3,4,5,4,2,5,4,4,4.4,1.95
+R0943,Student_Budget,23,Female,Student,Other,Deira,Indian,Non-Veg,Dinner,Monthly,Card,Other,400,9,5,5,3,4,4,4,3,2,4.05,2.7
+R0944,Student_Budget,20,Male,Student,Other,Academic City,Indian,Veg,Lunch,Daily,Cash,Other,398,12,5,4,2,2,2,4,5,5,3.4,2.45
+R0945,Student_Budget,18,Female,Student,Filipino,Sharjah,Pakistani,Non-Veg,Dinner,Weekly,Card,Instagram,900,8,4,4,3,4,2,3,3,4,3.5,2.5
+R0946,ConveniencePro,24,Male,Freelancer,Indian,Sheikh Zayed Rd,Mixed,Vegan,Dinner,Weekly,Digital Wallet,Instagram,563,7,3,3,3,5,3,4,4,5,3.75,2.8
+R0947,Student_Budget,22,Female,Part-time Worker,Arab (UAE/GCC),Al Quoz,Sri Lankan,Non-Veg,Lunch,Weekly,Card,WhatsApp Group,409,9,5,3,4,3,3,4,4,5,3.5,3.1
+R0948,Student_Budget,22,Male,Student,Indian,Sharjah,Indian,Vegan,Lunch,Daily,Digital Wallet,WhatsApp Group,401,11,4,4,3,3,3,4,3,4,3.55,2.6
+R0949,Student_Budget,19,Female,Student,Pakistani,Sharjah,Indian,Non-Veg,Lunch,Weekly,Cash,Word of Mouth,336,8,5,4,2,4,1,4,4,4,3.7,2.15
+R0950,HealthPro,30,Female,Freelancer,Arab (UAE/GCC),JLT,Salads/Bowls,Keto,Both,Weekly,Card,Word of Mouth,713,12,1,4,5,4,3,4,4,4,4.15,2.15
+R0951,ConveniencePro,26,Male,Working Professional,Indian,DIFC,Mixed,Non-Veg,Both,Monthly,Cash,Google Search,430,8,4,2,3,5,3,5,3,4,3.6,3.1
+R0952,Student_Budget,25,Male,Part-time Worker,Indian,Academic City,Pakistani,Non-Veg,Lunch,Daily,Digital Wallet,Word of Mouth,342,10,5,5,3,3,3,3,4,3,3.7,2.6
+R0953,HealthPro,31,Female,Working Professional,Filipino,Marina,Indian,Veg,Both,Monthly,Card,LinkedIn,751,10,3,5,5,5,3,4,5,4,4.75,2.1
+R0954,HealthPro,39,Male,Student,Indian,Business Bay,Salads/Bowls,Veg,Both,Monthly,Digital Wallet,LinkedIn,623,10,3,5,5,4,1,3,4,4,4.2,1.7
+R0955,Occasional,25,Female,Student,Indian,Deira,Indian,Veg,Lunch,Daily,Cash,Word of Mouth,297,3,4,3,5,5,3,4,2,3,3.85,2.95
+R0956,Student_Budget,19,Female,Part-time Worker,Pakistani,Academic City,Sri Lankan,Non-Veg,Lunch,Weekly,Digital Wallet,WhatsApp Group,339,8,4,4,3,4,3,5,2,4,3.9,2.4
+R0957,ConveniencePro,31,Male,Working Professional,Filipino,Sheikh Zayed Rd,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,464,8,3,4,4,5,3,5,2,4,4.25,2.25
+R0958,Occasional,33,Female,Other,Arab (UAE/GCC),Karama,Indian,Veg,Dinner,Weekly,Card,Instagram,204,3,3,1,2,2,3,4,2,5,2.2,3.5
+R0959,ConveniencePro,31,Female,Working Professional,Bangladeshi,Sheikh Zayed Rd,Continental,Vegan,Dinner,Weekly,Digital Wallet,Other,666,9,3,3,3,5,2,5,3,4,3.9,2.3
+R0960,HealthPro,31,Male,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Vegan,Both,Weekly,Cash,LinkedIn,650,13,2,5,5,3,2,5,4,4,4.5,1.45
+R0961,HealthPro,28,Male,Student,Pakistani,Business Bay,Mediterranean,Veg,Both,Weekly,Card,LinkedIn,895,9,3,4,5,3,2,5,4,4,4.2,1.95
+R0962,Student_Budget,24,Prefer not to say,Part-time Worker,Arab (UAE/GCC),Deira,Mixed,Non-Veg,Lunch,Monthly,Card,Instagram,398,12,3,4,4,5,1,4,3,4,4.1,1.85
+R0963,HealthPro,24,Male,Working Professional,Indian,JLT,Indian,Vegan,Both,Weekly,Cash,Word of Mouth,919,9,2,4,5,4,3,4,4,3,4.15,2.3
+R0964,Student_Budget,22,Female,Student,Indian,Academic City,Indian,Non-Veg,Lunch,Weekly,Card,Instagram,399,6,5,4,3,3,3,5,3,3,3.8,2.55
+R0965,ConveniencePro,26,Male,Working Professional,Indian,DIFC,Indian,Non-Veg,Both,Monthly,Card,Google Search,568,9,3,3,5,5,2,5,3,4,4.2,2.3
+R0966,HealthPro,29,Male,Freelancer,Arab (UAE/GCC),JLT,Keto,Vegan,Both,Monthly,Card,Word of Mouth,713,12,3,4,5,5,3,5,4,4,4.6,2.25
+R0967,ConveniencePro,26,Male,Working Professional,Bangladeshi,DIFC,Continental,Non-Veg,Both,Monthly,Card,Instagram,672,7,2,5,3,5,2,5,3,4,4.5,1.45
+R0968,HealthPro,25,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Vegan,Both,Monthly,Digital Wallet,Other,60,12,3,4,5,4,1,5,5,4,4.5,1.65
+R0969,HealthPro,34,Female,Working Professional,Indian,Downtown Dubai,Keto,Veg,Lunch,Daily,Cash,Instagram,455,11,3,4,5,3,3,5,4,5,4.2,2.25
+R0970,Student_Budget,32,Female,Student,Indian,Academic City,Sri Lankan,Non-Veg,Dinner,Weekly,Cash,Word of Mouth,485,8,4,5,4,3,3,4,3,4,4.0,2.25
+R0971,Occasional,35,Male,Student,Filipino,Al Nahda,Other,Non-Veg,Lunch,Daily,Digital Wallet,Instagram,472,6,3,2,3,2,4,4,5,4,2.95,3.45
+R0972,Student_Budget,22,Female,Part-time Worker,Indian,Sharjah,Indian,Veg,Lunch,Weekly,Card,Instagram,222,13,5,3,5,3,1,4,5,3,3.75,2.5
+R0973,ConveniencePro,30,Male,Working Professional,Bangladeshi,Media City,Mixed,Veg,Lunch,Weekly,Card,Google Search,536,10,2,3,3,5,2,5,4,5,4.0,2.15
+R0974,HealthPro,27,Male,Freelancer,Indian,Business Bay,Indian,Keto,Dinner,Weekly,Digital Wallet,Word of Mouth,731,13,3,5,5,3,3,4,5,4,4.35,2.1
+R0975,Student_Budget,18,Male,Student,Sri Lankan,Al Quoz,Mixed,Non-Veg,Dinner,Weekly,Cash,Word of Mouth,457,9,4,3,3,4,2,5,4,4,3.8,2.45
+R0976,Occasional,38,Prefer not to say,Freelancer,Indian,Other,Arabic,Veg,Dinner,Daily,Cash,Word of Mouth,580,4,3,3,3,2,2,3,4,3,2.9,2.7
+R0977,Student_Budget,22,Male,Student,Filipino,Academic City,Sri Lankan,Veg,Lunch,Weekly,Cash,Word of Mouth,323,7,5,5,3,2,3,4,3,4,3.65,2.4
+R0978,Student_Budget,22,Male,Student,Pakistani,Sharjah,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,364,11,5,4,1,3,1,5,5,4,3.7,1.95
+R0979,Student_Budget,25,Female,Student,Arab (UAE/GCC),Academic City,Sri Lankan,Non-Veg,Lunch,Weekly,Card,Instagram,480,9,5,4,3,4,1,5,4,4,4.1,1.95
+R0980,ConveniencePro,32,Male,Freelancer,Other,DIFC,Arabic,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,567,9,3,2,3,5,2,4,3,5,3.35,2.85
+R0981,Student_Budget,26,Male,Student,Bangladeshi,Deira,Sri Lankan,Non-Veg,Lunch,Weekly,Card,Word of Mouth,291,9,4,5,4,3,2,4,4,2,4.1,1.95
+R0982,HealthPro,35,Female,Working Professional,Indian,Downtown Dubai,Salads/Bowls,Non-Veg,Both,Weekly,Digital Wallet,LinkedIn,580,13,3,4,5,4,3,5,5,4,4.5,2.25
+R0983,ConveniencePro,29,Male,Entrepreneur,Sri Lankan,JVC,Arabic,Vegan,Both,Monthly,Card,Word of Mouth,602,9,2,3,3,5,1,3,4,4,3.5,2.25
+R0984,Occasional,57,Male,Student,Pakistani,Other,Indian,Non-Veg,Dinner,Weekly,Cash,Instagram,509,3,3,2,2,4,5,1,5,3,2.45,4.35
+R0985,Student_Budget,21,Male,Student,Other,Academic City,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,341,8,5,4,2,3,2,4,3,3,3.4,2.45
+R0986,HealthPro,34,Male,Working Professional,Arab (UAE/GCC),Downtown Dubai,Indian,Keto,Dinner,Weekly,Digital Wallet,LinkedIn,1037,13,2,5,5,4,3,4,5,4,4.55,1.95
+R0987,Student_Budget,18,Female,Student,Filipino,Deira,Sri Lankan,Veg,Dinner,Monthly,Card,Instagram,2000,5,5,5,1,4,2,3,4,4,3.6,2.3
+R0988,ConveniencePro,28,Male,Freelancer,Indian,Sheikh Zayed Rd,Mixed,Veg,Lunch,Monthly,Digital Wallet,Word of Mouth,652,12,2,3,5,5,2,5,4,4,4.3,2.15
+R0989,Occasional,37,Male,Student,Pakistani,Deira,Other,Vegan,Dinner,Daily,Card,Instagram,590,2,4,2,3,4,5,2,3,3,2.65,4.3
+R0990,Student_Budget,24,Female,Student,Indian,Sharjah,Indian,Non-Veg,Lunch,Monthly,Card,Word of Mouth,436,9,5,4,3,4,3,3,4,3,3.6,2.95
+R0991,Occasional,44,Male,Student,Indian,Other,Arabic,Vegan,Dinner,Daily,Digital Wallet,Instagram,200,7,4,2,4,4,3,3,4,3,3.15,3.5
+R0992,ConveniencePro,30,Male,Working Professional,Filipino,Sheikh Zayed Rd,Mixed,Veg,Dinner,Daily,Card,Instagram,1036,8,3,4,4,5,1,4,3,4,4.1,1.85
+R0993,Student_Budget,24,Male,Student,Indian,Deira,Pakistani,Vegan,Lunch,Monthly,Card,Other,416,7,4,4,3,5,2,4,4,4,4.05,2.3
+R0994,Occasional,23,Male,Working Professional,Indian,Deira,Indian,Non-Veg,Both,Daily,Card,Instagram,421,5,4,3,3,1,3,4,3,3,2.85,2.95
+R0995,Occasional,42,Male,Working Professional,Indian,Karama,Mixed,Non-Veg,Lunch,Weekly,Digital Wallet,Instagram,567,7,4,4,4,3,4,3,4,3,3.55,3.1
+R0996,Student_Budget,19,Female,Student,Pakistani,Al Quoz,Sri Lankan,Vegan,Dinner,Weekly,Cash,Instagram,293,11,5,5,3,2,3,5,4,2,4.0,2.2
+R0997,ConveniencePro,25,Female,Working Professional,Indian,DIFC,Indian,Non-Veg,Lunch,Daily,Cash,Other,507,8,3,4,4,5,2,4,3,4,4.1,2.15
+R0998,Occasional,52,Male,Working Professional,Indian,Al Nahda,Indian,Veg,Dinner,Monthly,Cash,Word of Mouth,348,3,4,2,2,4,4,2,3,5,2.5,4.0
+R0999,ConveniencePro,28,Female,Entrepreneur,Sri Lankan,Media City,Mixed,Non-Veg,Both,Weekly,Card,Instagram,531,5,3,4,4,5,2,4,4,5,4.2,2.15
+R1000,Student_Budget,27,Male,Student,Filipino,Al Quoz,Sri Lankan,Non-Veg,Lunch,Monthly,Cash,Instagram,356,10,5,5,3,4,2,4,5,5,4.25,2.1
